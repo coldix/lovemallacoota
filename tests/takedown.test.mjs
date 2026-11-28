@@ -46,7 +46,7 @@ function submit(fields = {}, method = "POST") {
     page_url: "https://lovemallacoota.au/listing/example.html",
     description: "I am the person in the red jacket on the jetty.",
     in_video: "No",
-    i_am_shown: "yes",
+    standing: "person",
     "cf-turnstile-response": "token",
   };
   for (const [key, value] of Object.entries({ ...defaults, ...fields })) {
@@ -104,12 +104,12 @@ test("turns back a request that is missing the specifics needed to find the cont
   assert.equal((await errorOf({ user_name: null })).status, 400);
   assert.match((await errorOf({ user_name: null })).error, /name/i);
   assert.match((await errorOf({ user_email: "nope" })).error, /email/i);
-  assert.match((await errorOf({ request_type: null })).error, /removed|blurred/i);
+  assert.match((await errorOf({ request_type: null })).error, /asking for/i);
   assert.match((await errorOf({ page_url: null })).error, /exact page address/i);
   assert.match((await errorOf({ page_url: "https://lovemallacoota.au" })).error, /not just the website name/i);
   assert.match((await errorOf({ description: null })).error, /describe/i);
   assert.match((await errorOf({ in_video: null })).error, /video/i);
-  assert.match((await errorOf({ i_am_shown: null })).error, /person shown/i);
+  assert.match((await errorOf({ standing: null })).error, /person shown|parent or legal guardian/i);
 });
 
 test("a video request needs the video address and a timestamp", async () => {
@@ -159,6 +159,58 @@ test("relays a valid video request including the timestamp", async () => {
   assert.match(payload.subject, /Remove/);
   assert.match(payload.text, /2:15/);
   assert.match(payload.text, /youtube.com\/watch/);
+});
+
+test("accepts a request from a parent or legal guardian of a person under 18", async () => {
+  const calls = stubFetch();
+  const response = await handleTakedownSubmit(submit({ standing: "guardian" }), env());
+  assert.equal(response.status, 200);
+  const payload = JSON.parse(calls.find((call) => call.href === RELAY_URL).init.body);
+  assert.match(payload.text, /parent or legal guardian of the person shown, who is under 18/);
+});
+
+test("turns back a business listing request that is missing the details or authority", async () => {
+  const base = {
+    request_type: "Business listing",
+    business_name: "Example Store",
+    listing_url: "https://lovemallacoota.au/listing/example.html",
+    business_details: "Please remove the extra photographs.",
+    business_authority: "yes",
+    page_url: null,
+    description: null,
+    in_video: null,
+    standing: null,
+  };
+  assert.match((await errorOf({ ...base, business_name: null })).error, /business name/i);
+  assert.match((await errorOf({ ...base, listing_url: null })).error, /listing page/i);
+  assert.match((await errorOf({ ...base, listing_url: "https://lovemallacoota.au" })).error, /not just the website name/i);
+  assert.match((await errorOf({ ...base, business_details: null })).error, /changed/i);
+  assert.match((await errorOf({ ...base, business_authority: null })).error, /authorised representative/i);
+});
+
+test("relays a valid business listing request from an authorised representative", async () => {
+  const calls = stubFetch();
+  const response = await handleTakedownSubmit(
+    submit({
+      request_type: "Business listing",
+      business_name: "Example Store",
+      listing_url: "https://lovemallacoota.au/listing/example.html",
+      business_details: "Please remove the extra photographs.",
+      business_authority: "yes",
+      page_url: null,
+      description: null,
+      in_video: null,
+      standing: null,
+    }),
+    env()
+  );
+  assert.equal(response.status, 200);
+  const payload = JSON.parse(calls.find((call) => call.href === RELAY_URL).init.body);
+  assert.match(payload.subject, /Business listing request: Example Store/);
+  assert.match(payload.text, /Example Store/);
+  assert.match(payload.text, /extra photographs/);
+  assert.match(payload.text, /owner or an authorised representative/);
+  assert.doesNotMatch(payload.text, /In a video/);
 });
 
 test("reports a relay failure instead of claiming the request was sent", async () => {

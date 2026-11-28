@@ -542,7 +542,7 @@
       "Government"
     ],
     "schema_type": "GovernmentOrganization",
-    "description": "East Gippsland Shire waste and transfer station on Betka Road. Closed Christmas Day and Good Friday. Transfer stations close when on-site temperature reaches 38°C.",
+    "description": "East Gippsland Shire waste and transfer station on Betka Road. Closed Christmas Day and Good Friday. Transfer stations close when on-site temperature reaches 38\u00b0C.",
     "descriptionShort": "Council waste station, Betka Road.",
     "website": "https://www.eastgippsland.vic.gov.au/environment-and-waste/landfills-and-transfer-stations",
     "phone": "0427 144 002",
@@ -756,7 +756,7 @@
     "kind": "Homewares and gifts",
     "schema_type": "Store",
     "description": "Homewares and gift shop on Maurice Avenue: coast-inspired decor, clothing, jewellery, candles, soaps and artisan produce, including Mallacoota honey and East Gippsland makers.",
-    "descriptionShort": "Coast-inspired décor, clothing, jewellery, gifts and artisan products in Mallacoota.",
+    "descriptionShort": "Coast-inspired d\u00e9cor, clothing, jewellery, gifts and artisan products in Mallacoota.",
     "website": null,
     "links": [
       {
@@ -1295,37 +1295,6 @@
     },
     "verification": {
       "lastReviewedAt": "2026-09-03"
-    }
-  },
-  {
-    "id": "agent-hammond-properties",
-    "slug": "hammond-properties",
-    "name": "Hammond Properties",
-    "entityType": "professional",
-    "section": "services",
-    "categories": [
-      "Shops"
-    ],
-    "kind": "Real estate and holiday letting",
-    "schema_type": "RealEstateAgent",
-    "description": "Local agency selling and letting Mallacoota property, and managing holiday houses in the town, including Gabo Views on Allan Drive.",
-    "descriptionShort": "Local real estate agency and holiday letting manager.",
-    "website": "https://hammondproperties.com.au/",
-    "phone": "0401 825 547",
-    "related": [
-      "gabo-views"
-    ],
-    "official": false,
-    "claimable": true,
-    "locationKind": "none",
-    "serviceArea": "Mallacoota and district",
-    "source": {
-      "kind": "authoritative",
-      "name": "Hammond Properties",
-      "url": "https://hammondproperties.com.au/"
-    },
-    "verification": {
-      "lastReviewedAt": "2026-11-29"
     }
   },
   {

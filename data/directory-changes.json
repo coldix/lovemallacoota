@@ -7,9 +7,40 @@
   "listings": 122,
   "entries": [
     {
-      "commit": "3ab2668",
-      "date": "2026-11-29T08:14:18+11:00",
-      "subject": "Put Amelia Hammond's number on the Hammond Properties listing",
+      "commit": "ecc2b31",
+      "date": "2026-11-29T10:06:41+11:00",
+      "subject": "List Hammond Properties as a holiday house manager, in Stay",
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "changed": [
+        {
+          "slug": "hammond-properties",
+          "name": "Hammond Properties",
+          "section": "stay",
+          "fields": [
+            {
+              "field": "section"
+            },
+            {
+              "field": "kind",
+              "from": "Real estate and holiday letting",
+              "to": "Holiday house management"
+            },
+            {
+              "field": "summary"
+            },
+            {
+              "field": "description"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "commit": "ee3b40a",
+      "date": "2026-11-29T08:21:56+11:00",
+      "subject": "Fix the Hammond Properties phone number (#34)",
       "added": [],
       "removed": [],
       "renamed": [],

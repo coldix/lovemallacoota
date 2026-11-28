@@ -967,6 +967,45 @@
       "longitude": 149.759247,
       "source": "photo-exif"
     },
-    "opening_hours": []
+    "opening_hours": [],
+    "related": [
+      "hammond-properties"
+    ]
+  },
+  {
+    "id": "accom-hammond-properties",
+    "slug": "hammond-properties",
+    "business_name": "Hammond Properties",
+    "category_primary": "Accommodation",
+    "category_tags": [
+      "Holiday house"
+    ],
+    "kind": "Holiday house management",
+    "schema_type": "LodgingBusiness",
+    "description_short": "Holiday house manager in Mallacoota.",
+    "description_long": "Manages holiday houses in Mallacoota, including Gabo Views on Allan Drive.",
+    "phone": "0401 825 547",
+    "links": [
+      {
+        "url": "https://hammondproperties.com.au/",
+        "text": "Website"
+      }
+    ],
+    "social_links": [],
+    "related": [
+      "gabo-views"
+    ],
+    "official": false,
+    "claimable": true,
+    "locationKind": "none",
+    "serviceArea": "Mallacoota and district",
+    "source": {
+      "kind": "authoritative",
+      "name": "Hammond Properties",
+      "url": "https://hammondproperties.com.au/"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-11-29"
+    }
   }
 ]

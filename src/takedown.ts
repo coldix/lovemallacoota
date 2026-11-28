@@ -11,7 +11,7 @@
 
 const TURNSTILE_VERIFY_URL = "https://challenges.cloudflare.com/turnstile/v0/siteverify";
 
-const REQUEST_TYPES = ["Remove", "Blur", "Other", "Business listing"] as const;
+const REQUEST_TYPES = ["Remove", "Blur", "Other", "Business listing", "Business closed or retired", "Free online presence check"] as const;
 const IN_VIDEO = ["No", "Yes"] as const;
 const PHOTO_STANDING: Record<string, string> = {
   person: "I am the person shown",
@@ -30,6 +30,7 @@ const FIELDS: Array<[string, string]> = [
   ["timestamp", "Time in the video"],
   ["business_name", "Business name"],
   ["listing_url", "Listing address"],
+  ["business_website", "Website"],
   ["business_details", "What would you like changed?"],
   ["notes", "Notes"],
   ["from_page", "Submitted from"],
@@ -102,6 +103,22 @@ async function verifyTurnstile(token: string, secret: string, ip: string | null)
     console.error("turnstile rejected", JSON.stringify(outcome["error-codes"] ?? []));
   }
   return outcome.success === true;
+}
+
+export function isWebsiteUrl(value: string): { ok: true; href: string } | { ok: false; error: string } {
+  const raw = value.trim();
+  try {
+    const url = new URL(raw.includes("://") ? raw : `https://${raw}`);
+    if (url.protocol !== "http:" && url.protocol !== "https:") {
+      return { ok: false, error: "Please enter a web address for the website, or leave it blank." };
+    }
+    if (!url.hostname.includes(".")) {
+      return { ok: false, error: "Please enter a web address for the website, or leave it blank." };
+    }
+    return { ok: true, href: url.toString() };
+  } catch {
+    return { ok: false, error: "Please enter a web address for the website, or leave it blank." };
+  }
 }
 
 export async function handleTakedownSubmit(request: Request, env: Env): Promise<Response> {
@@ -180,37 +197,71 @@ export async function handleTakedownSubmit(request: Request, env: Env): Promise<
   let subject = `Photo request: ${requestType}`;
   let heading = "Photograph or video request from lovemallacoota.au";
 
-  if (requestType === "Business listing") {
+  const isClosure = requestType === "Business closed or retired";
+  const isPresenceCheck = requestType === "Free online presence check";
+  if (requestType === "Business listing" || isClosure || isPresenceCheck) {
     for (const name of ["page_url", "description", "in_video", "video_url", "timestamp"]) {
       values.delete(name);
     }
     if (!values.get("business_name")) {
       return json({ ok: false, error: "Please enter the business name." }, 400);
     }
-    const listingUrl = values.get("listing_url") || "";
-    if (!listingUrl) {
-      return json({ ok: false, error: "Please give the exact address of the listing page." }, 400);
+    if (isPresenceCheck) {
+      values.delete("listing_url");
+      values.delete("business_details");
+      const website = values.get("business_website") || "";
+      if (website) {
+        const site = isWebsiteUrl(website);
+        if (!site.ok) {
+          return json({ ok: false, error: site.error }, 400);
+        }
+        values.set("business_website", site.href);
+      }
+      pushRows();
+      subject = `Online presence check: ${values.get("business_name")}`;
+      heading = "Online presence check request from lovemallacoota.au";
+    } else {
+      values.delete("business_website");
+      const listingUrl = values.get("listing_url") || "";
+      if (!isClosure && !listingUrl) {
+        return json({ ok: false, error: "Please give the exact address of the listing page." }, 400);
+      }
+      if (listingUrl) {
+        const listing = isSpecificPageUrl(listingUrl);
+        if (!listing.ok) {
+          return json({ ok: false, error: "Please give the exact address of the listing page, not just the website name." }, 400);
+        }
+        values.set("listing_url", listing.href);
+      }
+      if (!values.get("business_details")) {
+        return json({
+          ok: false,
+          error: isClosure ? "Please add a short note so we can look into it." : "Please say what you would like changed.",
+        }, 400);
+      }
+      if (!isClosure && String(form.get("business_authority") || "").trim() !== "yes") {
+        return json({
+          ok: false,
+          error: "Please confirm that you are the owner or an authorised representative of this business. Requests made on someone else's behalf cannot be acted on.",
+        }, 400);
+      }
+      // For a closure the details field is a short note, not a change request.
+      if (isClosure) {
+        const note = values.get("business_details") as string;
+        values.delete("business_details");
+        pushRows();
+        rows.push(["Note", note]);
+        subject = `Closed or retired business: ${values.get("business_name")}`;
+        heading = "Closed or retired business report from lovemallacoota.au";
+      } else {
+        pushRows();
+        rows.push(["Confirmation", "I am the owner or an authorised representative of this business"]);
+        subject = `Business listing request: ${values.get("business_name")}`;
+        heading = "Business listing request from lovemallacoota.au";
+      }
     }
-    const listing = isSpecificPageUrl(listingUrl);
-    if (!listing.ok) {
-      return json({ ok: false, error: "Please give the exact address of the listing page, not just the website name." }, 400);
-    }
-    values.set("listing_url", listing.href);
-    if (!values.get("business_details")) {
-      return json({ ok: false, error: "Please say what you would like changed." }, 400);
-    }
-    if (String(form.get("business_authority") || "").trim() !== "yes") {
-      return json({
-        ok: false,
-        error: "Please confirm that you are the owner or an authorised representative of this business. Requests made on someone else's behalf cannot be acted on.",
-      }, 400);
-    }
-    pushRows();
-    rows.push(["Confirmation", "I am the owner or an authorised representative of this business"]);
-    subject = `Business listing request: ${values.get("business_name")}`;
-    heading = "Business listing request from lovemallacoota.au";
   } else {
-    for (const name of ["business_name", "listing_url", "business_details"]) {
+    for (const name of ["business_name", "listing_url", "business_website", "business_details"]) {
       values.delete(name);
     }
     const pageUrl = values.get("page_url") || "";

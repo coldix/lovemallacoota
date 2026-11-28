@@ -213,6 +213,105 @@ test("relays a valid business listing request from an authorised representative"
   assert.doesNotMatch(payload.text, /In a video/);
 });
 
+test("anyone can report a closed or retired business without the owner tick", async () => {
+  const base = {
+    request_type: "Business closed or retired",
+    business_name: "Example Store",
+    business_details: "They retired last winter.",
+    listing_url: null,
+    business_authority: null,
+    page_url: null,
+    description: null,
+    in_video: null,
+    standing: null,
+  };
+  assert.match((await errorOf({ ...base, business_name: null })).error, /business name/i);
+  assert.match((await errorOf({ ...base, business_details: null })).error, /short note/i);
+  assert.match((await errorOf({ ...base, listing_url: "https://lovemallacoota.au" })).error, /not just the website name/i);
+
+  const calls = stubFetch();
+  const response = await handleTakedownSubmit(submit(base), env());
+  assert.equal(response.status, 200);
+  const payload = JSON.parse(calls.find((call) => call.href === RELAY_URL).init.body);
+  assert.match(payload.subject, /Closed or retired business: Example Store/);
+  assert.match(payload.text, /retired last winter/);
+  assert.doesNotMatch(payload.text, /authorised representative/);
+  assert.doesNotMatch(payload.text, /Listing address/);
+});
+
+test("a closure report may include the listing address when it is known", async () => {
+  const calls = stubFetch();
+  const response = await handleTakedownSubmit(
+    submit({
+      request_type: "Business closed or retired",
+      business_name: "Example Store",
+      listing_url: "https://lovemallacoota.au/listing/example.html",
+      business_details: "The shop has shut.",
+      business_authority: null,
+      page_url: null,
+      description: null,
+      in_video: null,
+      standing: null,
+    }),
+    env()
+  );
+  assert.equal(response.status, 200);
+  const payload = JSON.parse(calls.find((call) => call.href === RELAY_URL).init.body);
+  assert.match(payload.text, /listing\/example\.html/);
+  assert.doesNotMatch(payload.text, /authorised representative/);
+});
+
+
+test("anyone can ask for a free online presence check without the owner tick", async () => {
+  const base = {
+    request_type: "Free online presence check",
+    business_name: "Example Store",
+    business_website: "example-store.com.au",
+    listing_url: null,
+    business_details: null,
+    business_authority: null,
+    page_url: null,
+    description: null,
+    in_video: null,
+    standing: null,
+  };
+  assert.match((await errorOf({ ...base, business_name: null })).error, /business name/i);
+  assert.match((await errorOf({ ...base, business_website: "not a website" })).error, /web address/i);
+
+  const calls = stubFetch();
+  const response = await handleTakedownSubmit(submit(base), env());
+  assert.equal(response.status, 200);
+  const payload = JSON.parse(calls.find((call) => call.href === RELAY_URL).init.body);
+  assert.match(payload.subject, /Online presence check: Example Store/);
+  assert.match(payload.text, /example-store\.com\.au/);
+  assert.match(payload.text, /visitor@example.com/);
+  assert.doesNotMatch(payload.text, /authorised representative/);
+  assert.doesNotMatch(payload.text, /Listing address/);
+  assert.doesNotMatch(payload.text, /In a video/);
+});
+
+test("an online presence check can omit the website", async () => {
+  const calls = stubFetch();
+  const response = await handleTakedownSubmit(
+    submit({
+      request_type: "Free online presence check",
+      business_name: "Example Store",
+      business_website: null,
+      business_authority: null,
+      page_url: null,
+      description: null,
+      in_video: null,
+      standing: null,
+    }),
+    env()
+  );
+  assert.equal(response.status, 200);
+  const payload = JSON.parse(calls.find((call) => call.href === RELAY_URL).init.body);
+  assert.match(payload.subject, /Online presence check: Example Store/);
+  assert.doesNotMatch(payload.text, /Website:/);
+  assert.doesNotMatch(payload.text, /authorised representative/);
+});
+
 test("reports a relay failure instead of claiming the request was sent", async () => {
   stubFetch({ relayStatus: 502 });
   const response = await handleTakedownSubmit(submit(), env());

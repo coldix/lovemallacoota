@@ -7,7 +7,7 @@ const turnstileSiteKey =
 ---
 <BaseLayout
   title="Request a change - Love Mallacoota"
-  description="Ask for a photograph or video of you to be removed or blurred, or raise a concern about a business listing. A specific page address is needed."
+  description="Ask for a photograph or video of you to be removed or blurred, raise a concern about a business listing, tell us if a business has closed or retired, or request a free online presence check."
   canonicalPath="/takedown.html"
   active=""
 >
@@ -15,7 +15,7 @@ const turnstileSiteKey =
   <PageHero
     prefix="Request a"
     accent="change"
-    lede="If you appear in a photograph or video, or you want to raise something about a business listing, this is the place to ask. A specific address is needed so the content can be found."
+    lede="If you appear in a photograph or video, you want to raise something about a business listing, you know a business has closed or retired, or you would like a free online presence check, this is the place to ask."
   />
   <main>
     <section class="glass-card sheen content-block reveal">
@@ -39,10 +39,16 @@ const turnstileSiteKey =
 
       <h3>Business listings</h3>
       <p>
-        Love Mallacoota aims to keep an accurate, comprehensive directory of local businesses. As a minimum it lists the details a business already makes public, such as what appears on Google Maps (name, address, phone, hours and website). If we show more than that and you are not happy with the extra, let us know and we will remove it. Corrections to inaccurate details are always welcome.
+        Love Mallacoota aims to keep an accurate, comprehensive directory of local businesses. Listings across the internet help people find a business, and that is a good thing. As a minimum the directory lists the details a business already makes public, such as what appears on Google Maps (name, address, phone, hours and website). If we show more than that and you are not happy with the extra, let us know and we will remove it. Corrections to inaccurate details are always welcome.
       </p>
       <p>
-        These requests need to come from the business owner or an authorised representative. A request made on someone else's behalf will not be acted on.
+        Requests to change or trim a listing need to come from the business owner or an authorised representative. A request made on someone else's behalf will not be acted on.
+      </p>
+      <p>
+        If a business or tradie has closed down or retired, please let us know so the listing can be removed. Anyone can tell us about a closure; we may check before the listing comes down.
+      </p>
+      <p>
+        If you are a local business or tradie, we are happy to offer a free online presence check. We will look over your Google listing, reviews, website and directory entries, and tell you what could help people find you. Reviews are important. Ask for a check on the form below.
       </p>
     </section>
 
@@ -63,6 +69,8 @@ const turnstileSiteKey =
             <option value="Remove">Remove the image or video</option>
             <option value="Blur">Blur the image, or blur me in it</option>
             <option value="Business listing">Business listing</option>
+            <option value="Business closed or retired">Business closed or retired</option>
+            <option value="Free online presence check">Free online presence check</option>
             <option value="Other">Something else</option>
           </select>
         </div>
@@ -114,16 +122,21 @@ const turnstileSiteKey =
             <label for="business_name">Business name</label>
             <input id="business_name" name="business_name" type="text" autocomplete="organization" />
           </div>
-          <div class="field full">
+          <div class="field full" id="listing-url-field">
             <label for="listing_url">Listing address</label>
             <input id="listing_url" name="listing_url" type="url" inputmode="url" autocomplete="off" placeholder="https://lovemallacoota.au/listing/…" />
-            <p class="field-hint">The full address of the listing page, not just the website name.</p>
+            <p class="field-hint" id="listing-url-hint">The full address of the listing page, not just the website name.</p>
           </div>
-          <div class="field full">
-            <label for="business_details">What would you like changed?</label>
+          <div class="field full" id="business-website-field" hidden>
+            <label for="business_website">Website (optional)</label>
+            <input id="business_website" name="business_website" type="url" inputmode="url" autocomplete="url" placeholder="https://" />
+            <p class="field-hint">We will reply to the email address you enter above.</p>
+          </div>
+          <div class="field full" id="business-details-field">
+            <label for="business_details" id="business-details-label">What would you like changed?</label>
             <textarea id="business_details" name="business_details" rows="4" placeholder="Tell us what is inaccurate, or what extra detail you would like removed."></textarea>
           </div>
-          <div class="field full">
+          <div class="field full" id="business-authority-field">
             <label class="check-label" for="business_authority">
               <input id="business_authority" name="business_authority" type="checkbox" value="yes" />
               I am the owner or an authorised representative of this business
@@ -188,19 +201,49 @@ const turnstileSiteKey =
         }
       }
 
-      function isBusiness() {
+      const listingUrlHint = document.getElementById("listing-url-hint");
+      const businessDetailsLabel = document.getElementById("business-details-label");
+      const businessAuthorityField = document.getElementById("business-authority-field");
+
+      function isBusinessChange() {
         return requestType.value === "Business listing";
+      }
+      function isClosure() {
+        return requestType.value === "Business closed or retired";
+      }
+      function isPresenceCheck() {
+        return requestType.value === "Free online presence check";
+      }
+      function isBusinessSection() {
+        return isBusinessChange() || isClosure() || isPresenceCheck();
       }
 
       function toggleVideoFields() {
-        const needed = !isBusiness() && inVideo.value === "Yes";
+        const needed = !isBusinessSection() && inVideo.value === "Yes";
         videoFields.hidden = !needed;
         videoUrl.required = needed;
         timestamp.required = needed;
       }
 
+      const listingUrlField = document.getElementById("listing-url-field");
+      const businessWebsiteField = document.getElementById("business-website-field");
+      const businessDetailsField = document.getElementById("business-details-field");
+      const businessWebsite = document.getElementById("business_website");
+
+      function looksLikeWebsite(value) {
+        try {
+          const url = new URL(value.includes("://") ? value : `https://${value}`);
+          return (url.protocol === "http:" || url.protocol === "https:") && url.hostname.includes(".");
+        } catch {
+          return false;
+        }
+      }
+
       function toggleSections() {
-        const business = isBusiness();
+        const business = isBusinessSection();
+        const change = isBusinessChange();
+        const closed = isClosure();
+        const check = isPresenceCheck();
         photoFields.hidden = business;
         businessFields.hidden = !business;
         pageUrlField.required = !business;
@@ -208,9 +251,26 @@ const turnstileSiteKey =
         inVideo.required = !business;
         standingPerson.required = !business;
         businessName.required = business;
-        listingUrl.required = business;
-        businessDetails.required = business;
-        businessAuthority.required = business;
+        listingUrl.required = change;
+        businessDetails.required = change || closed;
+        businessAuthority.required = change;
+        if (listingUrlField) listingUrlField.hidden = check;
+        if (businessWebsiteField) businessWebsiteField.hidden = !check;
+        if (businessDetailsField) businessDetailsField.hidden = check;
+        if (businessAuthorityField) businessAuthorityField.hidden = !change;
+        if (listingUrlHint) {
+          listingUrlHint.textContent = closed
+            ? "If you have it — the full address of the listing page, not just the website name."
+            : "The full address of the listing page, not just the website name.";
+        }
+        if (businessDetailsLabel) {
+          businessDetailsLabel.textContent = closed ? "A short note" : "What would you like changed?";
+        }
+        if (businessDetails) {
+          businessDetails.placeholder = closed
+            ? "Anything that helps us confirm it, such as when it closed or how you know."
+            : "Tell us what is inaccurate, or what extra detail you would like removed.";
+        }
         toggleVideoFields();
       }
       requestType.addEventListener("change", toggleSections);
@@ -231,13 +291,17 @@ const turnstileSiteKey =
         else if (!email) error = "Please enter your email address.";
         else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) error = "That email address does not look right.";
         else if (!kind) error = "Please choose what you are asking for.";
-        else if (kind === "Business listing") {
+        else if (kind === "Business listing" || kind === "Business closed or retired" || kind === "Free online presence check") {
           const listing = listingUrl.value.trim();
+          const closed = kind === "Business closed or retired";
+          const check = kind === "Free online presence check";
+          const site = (businessWebsite && businessWebsite.value.trim()) || "";
           if (!businessName.value.trim()) error = "Please enter the business name.";
-          else if (!listing) error = "Please give the exact address of the listing page.";
-          else if (!isSpecificPageUrl(listing)) error = "Please give the exact address of the listing page, not just the website name.";
-          else if (!businessDetails.value.trim()) error = "Please say what you would like changed.";
-          else if (!businessAuthority.checked) error = "Please confirm that you are the owner or an authorised representative of this business. Requests made on someone else's behalf cannot be acted on.";
+          else if (check && site && !looksLikeWebsite(site)) error = "Please enter a web address for the website, or leave it blank.";
+          else if (!check && !closed && !listing) error = "Please give the exact address of the listing page.";
+          else if (!check && listing && !isSpecificPageUrl(listing)) error = "Please give the exact address of the listing page, not just the website name.";
+          else if (!check && !businessDetails.value.trim()) error = closed ? "Please add a short note so we can look into it." : "Please say what you would like changed.";
+          else if (!check && !closed && !businessAuthority.checked) error = "Please confirm that you are the owner or an authorised representative of this business. Requests made on someone else's behalf cannot be acted on.";
         } else {
           const pageUrl = pageUrlField.value.trim();
           const details = description.value.trim();

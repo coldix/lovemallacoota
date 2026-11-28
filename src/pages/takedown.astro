@@ -1,0 +1,216 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHero from "../components/PageHero.astro";
+
+const turnstileSiteKey =
+  import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || "1x00000000000000000000AA";
+---
+<BaseLayout
+  title="Request a change to a photograph or video - Love Mallacoota"
+  description="Ask Colin Dixon to remove or blur a photograph or video of you that appears on Love Mallacoota or his other sites. A specific page address is needed."
+  canonicalPath="/takedown.html"
+  active=""
+>
+  <script slot="head" src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <PageHero
+    prefix="Request a change to a"
+    accent="photograph or video"
+    lede="If you appear in a photograph or video and would rather it was removed or blurred, this is the place to ask. A specific address is needed so the content can be found."
+  />
+  <main>
+    <section class="glass-card sheen content-block reveal">
+      <h2 class="section-title">How requests are handled</h2>
+      <p>
+        Photographing people in public places is lawful in Australia, and Colin is entitled to do that. It has never been his intention to embarrass anyone or cause distress. Out of consideration, he will remove or blur a particular image or video when someone shown in it asks, and gives him enough detail to find it.
+      </p>
+      <p>
+        Colin has tens of thousands of photographs and videos across this site, other websites, social media and YouTube. A request that does not say exactly where the content appears cannot be acted on, because there is no practical way to find it. Please include the specific page address, not just the name of the site. If the content is in a video, please also give the time in the video (for example 2:15).
+      </p>
+      <p>
+        Requests need to come from the person who appears in the image or video. A request made on someone else's behalf will not be acted on.
+      </p>
+      <p>
+        A general objection to Colin's photography is not something he can act on. He does, though, look at reasonable requests about particular images, and will get back to you about what he can do. There is no fixed turnaround.
+      </p>
+      <p>
+        <a href="https://www.artslaw.com.au/information-sheet/street-photographers-rights/" target="_blank" rel="noopener noreferrer">Arts Law</a> has a clear explanation of photographers' rights and privacy law in Australia.
+      </p>
+    </section>
+
+    <section class="glass-card sheen content-block reveal">
+      <form id="takedown-form" class="form-grid" method="post" action="/api/takedown" novalidate>
+        <div class="field">
+          <label for="user_name">Your name</label>
+          <input id="user_name" name="user_name" type="text" autocomplete="name" required />
+        </div>
+        <div class="field">
+          <label for="user_email">Your email</label>
+          <input id="user_email" name="user_email" type="email" autocomplete="email" required />
+        </div>
+        <div class="field full">
+          <label for="request_type">What are you asking for?</label>
+          <select id="request_type" name="request_type" required>
+            <option value="">Please choose</option>
+            <option value="Remove">Remove the image or video</option>
+            <option value="Blur">Blur the image, or blur me in it</option>
+            <option value="Other">Something else</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="page_url">Exact page address where it appears</label>
+          <input id="page_url" name="page_url" type="url" inputmode="url" autocomplete="off" placeholder="https://lovemallacoota.au/listing/example.html" required />
+          <p class="field-hint">The full address of the page, not just the website name. Copy it from your browser's address bar.</p>
+        </div>
+        <div class="field full">
+          <label for="description">What is the content, and who is in it?</label>
+          <textarea id="description" name="description" rows="4" required placeholder="Describe the photograph or video, and the person in it, so it can be recognised."></textarea>
+        </div>
+        <div class="field full">
+          <label for="in_video">Is this in a video?</label>
+          <select id="in_video" name="in_video" required>
+            <option value="">Please choose</option>
+            <option value="No">No, it is a still photograph</option>
+            <option value="Yes">Yes, it is in a video</option>
+          </select>
+        </div>
+        <div id="video-fields" hidden>
+          <div class="field full">
+            <label for="video_url">Video address</label>
+            <input id="video_url" name="video_url" type="url" inputmode="url" autocomplete="off" placeholder="https://www.youtube.com/watch?v=…" />
+          </div>
+          <div class="field full">
+            <label for="timestamp">Time in the video</label>
+            <input id="timestamp" name="timestamp" type="text" inputmode="numeric" placeholder="2:15" autocomplete="off" />
+            <p class="field-hint">Minutes and seconds, for example 2:15.</p>
+          </div>
+        </div>
+        <div class="field full">
+          <label for="notes">Anything else we should know? (optional)</label>
+          <textarea id="notes" name="notes" rows="3"></textarea>
+        </div>
+        <div class="field full">
+          <label class="check-label" for="i_am_shown">
+            <input id="i_am_shown" name="i_am_shown" type="checkbox" value="yes" required />
+            I am the person shown in this image/video
+          </label>
+        </div>
+        <input type="hidden" id="from_page" name="from_page" value="" />
+        <div class="field visually-hidden" aria-hidden="true">
+          <label for="lm_leave_blank">Leave this field empty</label>
+          <input id="lm_leave_blank" name="lm_leave_blank" type="text" tabindex="-1" autocomplete="off" data-1p-ignore data-lpignore="true" data-form-type="other" />
+        </div>
+        <div class="field full"><div class="cf-turnstile" data-sitekey={turnstileSiteKey} data-theme="auto"></div></div>
+        <div class="form-actions full">
+          <button class="btn btn-primary" type="submit" id="submit-btn">Send request</button>
+          <a href="/privacy.html" class="btn btn-ghost">Privacy policy</a>
+        </div>
+      </form>
+      <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+  <script slot="scripts" is:inline>
+    document.addEventListener("DOMContentLoaded", () => {
+      const form = document.getElementById("takedown-form");
+      const submitBtn = document.getElementById("submit-btn");
+      const statusMsg = document.getElementById("form-status");
+      const inVideo = document.getElementById("in_video");
+      const videoFields = document.getElementById("video-fields");
+      const videoUrl = document.getElementById("video_url");
+      const timestamp = document.getElementById("timestamp");
+      const fromPage = document.getElementById("from_page");
+      if (!form || !submitBtn || !statusMsg || !inVideo || !videoFields || !videoUrl || !timestamp) return;
+
+      const params = new URLSearchParams(location.search);
+      const from = params.get("from");
+      if (from && fromPage) fromPage.value = from;
+
+      function isSpecificPageUrl(value) {
+        try {
+          const url = new URL(value);
+          if (url.protocol !== "http:" && url.protocol !== "https:") return false;
+          if (!url.hostname.includes(".")) return false;
+          const path = url.pathname.replace(/\/+$/, "") || "/";
+          return path !== "/" || url.search.length > 1 || url.hash.length > 1;
+        } catch {
+          return false;
+        }
+      }
+
+      function toggleVideoFields() {
+        const needed = inVideo.value === "Yes";
+        videoFields.hidden = !needed;
+        videoUrl.required = needed;
+        timestamp.required = needed;
+      }
+      inVideo.addEventListener("change", toggleVideoFields);
+      toggleVideoFields();
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        statusMsg.className = "form-status";
+        statusMsg.textContent = "";
+
+        const name = form.user_name.value.trim();
+        const email = form.user_email.value.trim();
+        const requestType = form.request_type.value;
+        const pageUrl = form.page_url.value.trim();
+        const description = form.description.value.trim();
+        const shown = form.i_am_shown.checked;
+        let error = "";
+
+        if (!name) error = "Please enter your name.";
+        else if (!email) error = "Please enter your email address.";
+        else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) error = "That email address does not look right.";
+        else if (!requestType) error = "Please choose whether you would like the content removed, blurred, or something else.";
+        else if (!pageUrl) error = "Please give the exact page address where the image or video appears.";
+        else if (!isSpecificPageUrl(pageUrl)) error = "Please give the exact page address, not just the website name. For example https://lovemallacoota.au/listing/example.html";
+        else if (!description) error = "Please describe the image or video, and the person in it, so it can be recognised.";
+        else if (!inVideo.value) error = "Please say whether the content is in a video.";
+        else if (inVideo.value === "Yes") {
+          const v = videoUrl.value.trim();
+          const t = timestamp.value.trim();
+          if (!v) error = "Please give the address of the video.";
+          else if (!isSpecificPageUrl(v)) error = "Please give the exact address of the video, not just the website name.";
+          else if (!t) error = "Please give the time in the video, as minutes and seconds (for example 2:15).";
+          else if (!/^(?:\d{1,2}:)?[0-5]?\d:[0-5]\d$/.test(t)) error = "Please give the time in the video as minutes and seconds, for example 2:15.";
+        }
+        if (!error && !shown) {
+          error = "Please confirm that you are the person shown in the image or video. Requests made on someone else's behalf cannot be acted on.";
+        }
+        if (error) {
+          statusMsg.textContent = error;
+          statusMsg.className = "form-status error";
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Sending...";
+        try {
+          const response = await fetch("/api/takedown", {
+            method: "POST",
+            body: new FormData(form),
+          });
+          const result = await response.json().catch(() => ({}));
+          if (response.ok && result.ok) {
+            statusMsg.textContent = "Thank you, the request has been sent. Colin will look into it and get back to you.";
+            statusMsg.className = "form-status success";
+            form.reset();
+            toggleVideoFields();
+            window.turnstile?.reset();
+          } else {
+            statusMsg.textContent = result.error || "Something went wrong. Please try again.";
+            statusMsg.className = "form-status error";
+            window.turnstile?.reset();
+          }
+        } catch {
+          statusMsg.textContent = "Something went wrong. Please try again.";
+          statusMsg.className = "form-status error";
+          window.turnstile?.reset();
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Send request";
+        }
+      });
+    });
+  </script>
+</BaseLayout>

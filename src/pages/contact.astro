@@ -94,6 +94,13 @@ import { CARDS } from "../lib/social.mjs";
       const business = document.getElementById("business");
       const hint = document.getElementById("contact-hint");
       const subject = params.get("subject");
+      if (subject === "photo") {
+        const next = new URL("/takedown.html", location.origin);
+        const from = params.get("from");
+        if (from) next.searchParams.set("from", from);
+        location.replace(next.pathname + next.search);
+        return;
+      }
       business.value =
         params.get("business") ||
         (subject === "archive"
@@ -104,8 +111,6 @@ import { CARDS } from "../lib/social.mjs";
               ? "Advertising"
               : subject === "support"
                 ? "Supporting the site"
-                : subject === "photo"
-                ? "Please remove or blur a photograph"
                 : subject === "privacy"
                 ? "Privacy request"
                 : subject === "event"

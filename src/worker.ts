@@ -1,6 +1,7 @@
 import { adminUnauthorized, handleAdminApprove, handleAdminPending, handleAdminReject, isAdmin } from "./admin.ts";
 import { handleCheckoutSession } from "./checkout.ts";
 import { handleContactSubmit } from "./contact.ts";
+import { handleTakedownSubmit } from "./takedown.ts";
 import { handleEditionPdf, weekFromPath } from "./edition-pdf.ts";
 import { handleListingManage, handleListingSubmit, handleListingVerify } from "./listing.ts";
 import { handleArticleSubmit } from "./submit.ts";
@@ -66,6 +67,7 @@ const MOVED_PATHS = new Map([
   ["/do-see", "/activity.html"],
   ["/calendar", "/calendar.html"],
   ["/contact", "/contact.html"],
+  ["/takedown", "/takedown.html"],
   ["/food", "/food.html"],
   ["/accommodation", "/accom.html"],
   ["/activities", "/activity.html"],
@@ -245,6 +247,10 @@ export default {
 
     if (url.pathname === "/api/submit") {
       return applySecurityHeaders(await handleContactSubmit(request, env), url);
+    }
+
+    if (url.pathname === "/api/takedown") {
+      return applySecurityHeaders(await handleTakedownSubmit(request, env), url);
     }
 
     // Short paths to the Stripe payment links. The URLs are vars rather than

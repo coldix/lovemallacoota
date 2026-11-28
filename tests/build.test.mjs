@@ -45,6 +45,7 @@ const generatedPages = [
   "calendar.html",
   "archive.html",
   "contact.html",
+  "takedown.html",
   "emergency.html",
   "editorial-policy.html",
   "corrections.html",
@@ -885,7 +886,7 @@ test("the honeypot is not something a password manager will fill in", async () =
   // Worker discarded the submission as a bot, and the page said "Check your
   // email for a code" — a false success with nothing sent and nothing written.
   const tempting = /^(website|url|homepage|company|address|name|email|phone|first|last)/i;
-  for (const page of ["add-listing.html", "claim.html", "contact.html", "submit-event.html"]) {
+  for (const page of ["add-listing.html", "claim.html", "contact.html", "submit-event.html", "takedown.html"]) {
     const html = await readFile(new URL(`../dist/${page}`, import.meta.url), "utf8");
     const trap = html.match(/<div class="field visually-hidden"[\s\S]*?<input[^>]*name="([^"]+)"[^>]*>/);
     assert.ok(trap, `${page} has no honeypot`);

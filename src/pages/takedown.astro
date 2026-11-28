@@ -1,0 +1,361 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHero from "../components/PageHero.astro";
+
+const turnstileSiteKey =
+  import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || "1x00000000000000000000AA";
+---
+<BaseLayout
+  title="Request a change - Love Mallacoota"
+  description="Ask for a photograph or video of you to be removed or blurred, raise a concern about a business listing, tell us if a business has closed or retired, or request a free online presence check."
+  canonicalPath="/takedown.html"
+  active=""
+>
+  <script slot="head" src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <PageHero
+    prefix="Request a"
+    accent="change"
+    lede="If you appear in a photograph or video, you want to raise something about a business listing, you know a business has closed or retired, or you would like a free online presence check, this is the place to ask."
+  />
+  <main>
+    <section class="glass-card sheen content-block reveal">
+      <h2 class="section-title">How requests are handled</h2>
+      <h3>Photographs and videos</h3>
+      <p>
+        Photographing people in public places is lawful in Australia, and Colin is entitled to do that. It has never been his intention to embarrass anyone or cause distress. Out of consideration, he will remove or blur a particular image or video when someone shown in it asks, and gives him enough detail to find it.
+      </p>
+      <p>
+        Colin has tens of thousands of photographs and videos across this site, other websites, social media and YouTube. A request that does not say exactly where the content appears cannot be acted on, because there is no practical way to find it. Please include the specific page address, not just the name of the site. If the content is in a video, please also give the time in the video (for example 2:15).
+      </p>
+      <p>
+        Requests need to come from the person who appears in the image or video, or from a parent or legal guardian if that person is under 18. A request made on someone else's behalf will not be acted on.
+      </p>
+      <p>
+        A general objection to Colin's photography is not something he can act on. He does, though, look at reasonable requests about particular images, and will get back to you about what he can do. There is no fixed turnaround.
+      </p>
+      <p>
+        <a href="https://www.artslaw.com.au/information-sheet/street-photographers-rights/" target="_blank" rel="noopener noreferrer">Arts Law</a> has a clear explanation of photographers' rights and privacy law in Australia.
+      </p>
+
+      <h3>Business listings</h3>
+      <p>
+        Love Mallacoota aims to keep an accurate, comprehensive directory of local businesses. Listings across the internet help people find a business, and that is a good thing. As a minimum the directory lists the details a business already makes public, such as what appears on Google Maps (name, address, phone, hours and website). If we show more than that and you are not happy with the extra, let us know and we will remove it. Corrections to inaccurate details are always welcome.
+      </p>
+      <p>
+        Requests to change or trim a listing need to come from the business owner or an authorised representative. A request made on someone else's behalf will not be acted on.
+      </p>
+      <p>
+        If a business or tradie has closed down or retired, please let us know so the listing can be removed. Anyone can tell us about a closure; we may check before the listing comes down.
+      </p>
+      <p>
+        If you are a local business or tradie, we are happy to offer a free online presence check. We will look over your Google listing, reviews, website and directory entries, and tell you what could help people find you. Reviews are important. Ask for a check on the form below.
+      </p>
+    </section>
+
+    <section class="glass-card sheen content-block reveal">
+      <form id="takedown-form" class="form-grid" method="post" action="/api/takedown" novalidate>
+        <div class="field">
+          <label for="user_name">Your name</label>
+          <input id="user_name" name="user_name" type="text" autocomplete="name" required />
+        </div>
+        <div class="field">
+          <label for="user_email">Your email</label>
+          <input id="user_email" name="user_email" type="email" autocomplete="email" required />
+        </div>
+        <div class="field full">
+          <label for="request_type">What are you asking for?</label>
+          <select id="request_type" name="request_type" required>
+            <option value="">Please choose</option>
+            <option value="Remove">Remove the image or video</option>
+            <option value="Blur">Blur the image, or blur me in it</option>
+            <option value="Business listing">Business listing</option>
+            <option value="Business closed or retired">Business closed or retired</option>
+            <option value="Free online presence check">Free online presence check</option>
+            <option value="Other">Something else</option>
+          </select>
+        </div>
+
+        <div id="photo-fields">
+          <div class="field full">
+            <label for="page_url">Exact page address where it appears</label>
+            <input id="page_url" name="page_url" type="url" inputmode="url" autocomplete="off" placeholder="https://lovemallacoota.au/…" required />
+            <p class="field-hint">The full address of the page, not just the website name. Copy it from your browser's address bar.</p>
+          </div>
+          <div class="field full">
+            <label for="description">What is the content, and who is in it?</label>
+            <textarea id="description" name="description" rows="4" required placeholder="Describe the photograph or video, and the person in it, so it can be recognised."></textarea>
+          </div>
+          <div class="field full">
+            <label for="in_video">Is this in a video?</label>
+            <select id="in_video" name="in_video" required>
+              <option value="">Please choose</option>
+              <option value="No">No, it is a still photograph</option>
+              <option value="Yes">Yes, it is in a video</option>
+            </select>
+          </div>
+          <div id="video-fields" hidden>
+            <div class="field full">
+              <label for="video_url">Video address</label>
+              <input id="video_url" name="video_url" type="url" inputmode="url" autocomplete="off" placeholder="https://www.youtube.com/watch?v=…" />
+            </div>
+            <div class="field full">
+              <label for="timestamp">Time in the video</label>
+              <input id="timestamp" name="timestamp" type="text" inputmode="numeric" placeholder="2:15" autocomplete="off" />
+              <p class="field-hint">Minutes and seconds, for example 2:15.</p>
+            </div>
+          </div>
+          <fieldset class="field full" id="standing-fields">
+            <legend>Your relationship to this request</legend>
+            <label class="check-label" for="standing-person">
+              <input id="standing-person" name="standing" type="radio" value="person" required />
+              I am the person shown
+            </label>
+            <label class="check-label" for="standing-guardian">
+              <input id="standing-guardian" name="standing" type="radio" value="guardian" />
+              I am the parent or legal guardian of the person shown, who is under 18
+            </label>
+          </fieldset>
+        </div>
+
+        <div id="business-fields" hidden>
+          <div class="field full">
+            <label for="business_name">Business name</label>
+            <input id="business_name" name="business_name" type="text" autocomplete="organization" />
+          </div>
+          <div class="field full" id="listing-url-field">
+            <label for="listing_url">Listing address</label>
+            <input id="listing_url" name="listing_url" type="url" inputmode="url" autocomplete="off" placeholder="https://lovemallacoota.au/listing/…" />
+            <p class="field-hint" id="listing-url-hint">The full address of the listing page, not just the website name.</p>
+          </div>
+          <div class="field full" id="business-website-field" hidden>
+            <label for="business_website">Website (optional)</label>
+            <input id="business_website" name="business_website" type="url" inputmode="url" autocomplete="url" placeholder="https://" />
+            <p class="field-hint">We will reply to the email address you enter above.</p>
+          </div>
+          <div class="field full" id="business-details-field">
+            <label for="business_details" id="business-details-label">What would you like changed?</label>
+            <textarea id="business_details" name="business_details" rows="4" placeholder="Tell us what is inaccurate, or what extra detail you would like removed."></textarea>
+          </div>
+          <div class="field full" id="business-authority-field">
+            <label class="check-label" for="business_authority">
+              <input id="business_authority" name="business_authority" type="checkbox" value="yes" />
+              I am the owner or an authorised representative of this business
+            </label>
+          </div>
+        </div>
+
+        <div class="field full">
+          <label for="notes">Anything else we should know? (optional)</label>
+          <textarea id="notes" name="notes" rows="3"></textarea>
+        </div>
+        <input type="hidden" id="from_page" name="from_page" value="" />
+        <div class="field visually-hidden" aria-hidden="true">
+          <label for="lm_leave_blank">Leave this field empty</label>
+          <input id="lm_leave_blank" name="lm_leave_blank" type="text" tabindex="-1" autocomplete="off" data-1p-ignore data-lpignore="true" data-form-type="other" />
+        </div>
+        <div class="field full"><div class="cf-turnstile" data-sitekey={turnstileSiteKey} data-theme="auto"></div></div>
+        <div class="form-actions full">
+          <button class="btn btn-primary" type="submit" id="submit-btn">Send request</button>
+          <a href="/privacy.html" class="btn btn-ghost">Privacy policy</a>
+        </div>
+      </form>
+      <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+  <script slot="scripts" is:inline>
+    document.addEventListener("DOMContentLoaded", () => {
+      const form = document.getElementById("takedown-form");
+      const submitBtn = document.getElementById("submit-btn");
+      const statusMsg = document.getElementById("form-status");
+      const requestType = document.getElementById("request_type");
+      const photoFields = document.getElementById("photo-fields");
+      const businessFields = document.getElementById("business-fields");
+      const inVideo = document.getElementById("in_video");
+      const videoFields = document.getElementById("video-fields");
+      const videoUrl = document.getElementById("video_url");
+      const timestamp = document.getElementById("timestamp");
+      const fromPage = document.getElementById("from_page");
+      const standingPerson = document.getElementById("standing-person");
+      const standingGuardian = document.getElementById("standing-guardian");
+      const businessName = document.getElementById("business_name");
+      const listingUrl = document.getElementById("listing_url");
+      const businessDetails = document.getElementById("business_details");
+      const businessAuthority = document.getElementById("business_authority");
+      const pageUrlField = document.getElementById("page_url");
+      const description = document.getElementById("description");
+      if (!form || !submitBtn || !statusMsg || !requestType || !photoFields || !businessFields || !inVideo || !videoFields || !videoUrl || !timestamp || !standingPerson || !standingGuardian || !businessName || !listingUrl || !businessDetails || !businessAuthority || !pageUrlField || !description) return;
+
+      const params = new URLSearchParams(location.search);
+      const from = params.get("from");
+      if (from && fromPage) fromPage.value = from;
+
+      function isSpecificPageUrl(value) {
+        try {
+          const url = new URL(value);
+          if (url.protocol !== "http:" && url.protocol !== "https:") return false;
+          if (!url.hostname.includes(".")) return false;
+          const path = url.pathname.replace(/\/+$/, "") || "/";
+          return path !== "/" || url.search.length > 1 || url.hash.length > 1;
+        } catch {
+          return false;
+        }
+      }
+
+      const listingUrlHint = document.getElementById("listing-url-hint");
+      const businessDetailsLabel = document.getElementById("business-details-label");
+      const businessAuthorityField = document.getElementById("business-authority-field");
+
+      function isBusinessChange() {
+        return requestType.value === "Business listing";
+      }
+      function isClosure() {
+        return requestType.value === "Business closed or retired";
+      }
+      function isPresenceCheck() {
+        return requestType.value === "Free online presence check";
+      }
+      function isBusinessSection() {
+        return isBusinessChange() || isClosure() || isPresenceCheck();
+      }
+
+      function toggleVideoFields() {
+        const needed = !isBusinessSection() && inVideo.value === "Yes";
+        videoFields.hidden = !needed;
+        videoUrl.required = needed;
+        timestamp.required = needed;
+      }
+
+      const listingUrlField = document.getElementById("listing-url-field");
+      const businessWebsiteField = document.getElementById("business-website-field");
+      const businessDetailsField = document.getElementById("business-details-field");
+      const businessWebsite = document.getElementById("business_website");
+
+      function looksLikeWebsite(value) {
+        try {
+          const url = new URL(value.includes("://") ? value : `https://${value}`);
+          return (url.protocol === "http:" || url.protocol === "https:") && url.hostname.includes(".");
+        } catch {
+          return false;
+        }
+      }
+
+      function toggleSections() {
+        const business = isBusinessSection();
+        const change = isBusinessChange();
+        const closed = isClosure();
+        const check = isPresenceCheck();
+        photoFields.hidden = business;
+        businessFields.hidden = !business;
+        pageUrlField.required = !business;
+        description.required = !business;
+        inVideo.required = !business;
+        standingPerson.required = !business;
+        businessName.required = business;
+        listingUrl.required = change;
+        businessDetails.required = change || closed;
+        businessAuthority.required = change;
+        if (listingUrlField) listingUrlField.hidden = check;
+        if (businessWebsiteField) businessWebsiteField.hidden = !check;
+        if (businessDetailsField) businessDetailsField.hidden = check;
+        if (businessAuthorityField) businessAuthorityField.hidden = !change;
+        if (listingUrlHint) {
+          listingUrlHint.textContent = closed
+            ? "If you have it — the full address of the listing page, not just the website name."
+            : "The full address of the listing page, not just the website name.";
+        }
+        if (businessDetailsLabel) {
+          businessDetailsLabel.textContent = closed ? "A short note" : "What would you like changed?";
+        }
+        if (businessDetails) {
+          businessDetails.placeholder = closed
+            ? "Anything that helps us confirm it, such as when it closed or how you know."
+            : "Tell us what is inaccurate, or what extra detail you would like removed.";
+        }
+        toggleVideoFields();
+      }
+      requestType.addEventListener("change", toggleSections);
+      inVideo.addEventListener("change", toggleVideoFields);
+      toggleSections();
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        statusMsg.className = "form-status";
+        statusMsg.textContent = "";
+
+        const name = form.user_name.value.trim();
+        const email = form.user_email.value.trim();
+        const kind = requestType.value;
+        let error = "";
+
+        if (!name) error = "Please enter your name.";
+        else if (!email) error = "Please enter your email address.";
+        else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) error = "That email address does not look right.";
+        else if (!kind) error = "Please choose what you are asking for.";
+        else if (kind === "Business listing" || kind === "Business closed or retired" || kind === "Free online presence check") {
+          const listing = listingUrl.value.trim();
+          const closed = kind === "Business closed or retired";
+          const check = kind === "Free online presence check";
+          const site = (businessWebsite && businessWebsite.value.trim()) || "";
+          if (!businessName.value.trim()) error = "Please enter the business name.";
+          else if (check && site && !looksLikeWebsite(site)) error = "Please enter a web address for the website, or leave it blank.";
+          else if (!check && !closed && !listing) error = "Please give the exact address of the listing page.";
+          else if (!check && listing && !isSpecificPageUrl(listing)) error = "Please give the exact address of the listing page, not just the website name.";
+          else if (!check && !businessDetails.value.trim()) error = closed ? "Please add a short note so we can look into it." : "Please say what you would like changed.";
+          else if (!check && !closed && !businessAuthority.checked) error = "Please confirm that you are the owner or an authorised representative of this business. Requests made on someone else's behalf cannot be acted on.";
+        } else {
+          const pageUrl = pageUrlField.value.trim();
+          const details = description.value.trim();
+          const standing = form.standing && form.standing.value;
+          if (!pageUrl) error = "Please give the exact page address where the image or video appears.";
+          else if (!isSpecificPageUrl(pageUrl)) error = "Please give the exact page address, not just the website name. For example https://lovemallacoota.au/listing/example.html";
+          else if (!details) error = "Please describe the image or video, and the person in it, so it can be recognised.";
+          else if (!inVideo.value) error = "Please say whether the content is in a video.";
+          else if (inVideo.value === "Yes") {
+            const v = videoUrl.value.trim();
+            const t = timestamp.value.trim();
+            if (!v) error = "Please give the address of the video.";
+            else if (!isSpecificPageUrl(v)) error = "Please give the exact address of the video, not just the website name.";
+            else if (!t) error = "Please give the time in the video, as minutes and seconds (for example 2:15).";
+            else if (!/^(?:\d{1,2}:)?[0-5]?\d:[0-5]\d$/.test(t)) error = "Please give the time in the video as minutes and seconds, for example 2:15.";
+          }
+          if (!error && standing !== "person" && standing !== "guardian") {
+            error = "Please say whether you are the person shown, or the parent or legal guardian of a person under 18 who is shown.";
+          }
+        }
+        if (error) {
+          statusMsg.textContent = error;
+          statusMsg.className = "form-status error";
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Sending...";
+        try {
+          const response = await fetch("/api/takedown", {
+            method: "POST",
+            body: new FormData(form),
+          });
+          const result = await response.json().catch(() => ({}));
+          if (response.ok && result.ok) {
+            statusMsg.textContent = "Thank you, the request has been sent. Colin will look into it and get back to you.";
+            statusMsg.className = "form-status success";
+            form.reset();
+            toggleSections();
+            window.turnstile?.reset();
+          } else {
+            statusMsg.textContent = result.error || "Something went wrong. Please try again.";
+            statusMsg.className = "form-status error";
+            window.turnstile?.reset();
+          }
+        } catch {
+          statusMsg.textContent = "Something went wrong. Please try again.";
+          statusMsg.className = "form-status error";
+          window.turnstile?.reset();
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Send request";
+        }
+      });
+    });
+  </script>
+</BaseLayout>

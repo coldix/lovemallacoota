@@ -148,8 +148,9 @@
       "country": "Australia"
     },
     "geo": {
-      "latitude": -37.57391,
-      "longitude": 149.74215
+      "latitude": -37.5607147,
+      "longitude": 149.7552032,
+      "source": "google-maps"
     },
     "opening_hours": [
       {
@@ -261,8 +262,9 @@
       "country": "Australia"
     },
     "geo": {
-      "latitude": -37.55745,
-      "longitude": 149.75344
+      "latitude": -37.5569115,
+      "longitude": 149.7554154,
+      "source": "google-maps"
     },
     "opening_hours": [
       {
@@ -303,7 +305,7 @@
     ],
     "social_links": [],
     "address": {
-      "street": null,
+      "street": "29 Mirrabooka Rd",
       "locality": "Mallacoota",
       "state": "VIC",
       "postcode": "3892",
@@ -372,8 +374,9 @@
       "country": "Australia"
     },
     "geo": {
-      "latitude": -37.51868,
-      "longitude": 149.71887
+      "latitude": -37.4782673,
+      "longitude": 149.6785759,
+      "source": "google-maps"
     },
     "opening_hours": [
       {
@@ -421,8 +424,9 @@
       "country": "Australia"
     },
     "geo": {
-      "latitude": -37.56061,
-      "longitude": 149.75508
+      "latitude": -37.5570859,
+      "longitude": 149.7559998,
+      "source": "google-maps"
     },
     "opening_hours": [
       {
@@ -470,8 +474,9 @@
       "country": "Australia"
     },
     "geo": {
-      "latitude": -37.57582,
-      "longitude": 149.73976
+      "latitude": -37.5598745,
+      "longitude": 149.7559946,
+      "source": "google-maps"
     },
     "opening_hours": [
       {
@@ -588,8 +593,9 @@
       "country": "Australia"
     },
     "geo": {
-      "latitude": -37.56138,
-      "longitude": 149.75549
+      "latitude": -37.5570053,
+      "longitude": 149.7573541,
+      "source": "google-maps"
     },
     "opening_hours": [
       {
@@ -630,15 +636,16 @@
     ],
     "social_links": [],
     "address": {
-      "street": null,
+      "street": "8 Mortimer St",
       "locality": "Mallacoota",
       "state": "VIC",
       "postcode": "3892",
       "country": "Australia"
     },
     "geo": {
-      "latitude": -37.56,
-      "longitude": 149.756
+      "latitude": -37.5664946,
+      "longitude": 149.7583774,
+      "source": "google-maps"
     },
     "opening_hours": [
       {
@@ -656,7 +663,10 @@
       }
     ],
     "notes_seasonal": "Bookings required.",
-    "kind": "Holiday house"
+    "kind": "Holiday house",
+    "related": [
+      "mallacoota-real-estate-holiday-rentals"
+    ]
   },
   {
     "id": "accom-013",
@@ -812,8 +822,9 @@
       "country": "Australia"
     },
     "geo": {
-      "latitude": -37.556,
-      "longitude": 149.752
+      "latitude": -37.5532417,
+      "longitude": 149.7425842,
+      "source": "google-maps"
     },
     "opening_hours": [
       {
@@ -863,8 +874,9 @@
       "country": "Australia"
     },
     "geo": {
-      "latitude": -37.55621,
-      "longitude": 149.75739
+      "latitude": -37.5588867,
+      "longitude": 149.754906,
+      "source": "google-maps"
     },
     "opening_hours": [
       {
@@ -1007,5 +1019,366 @@
     "verification": {
       "lastReviewedAt": "2026-11-29"
     }
+  },
+  {
+    "id": "accom-mallacoota-log-cabins",
+    "slug": "mallacoota-log-cabins",
+    "business_name": "Mallacoota Log Cabins",
+    "category_primary": "Accommodation",
+    "category_tags": [
+      "Motel & units"
+    ],
+    "kind": "Cabins",
+    "schema_type": "LodgingBusiness",
+    "description_short": "Log cabins in town, a short walk from the shops and the water.",
+    "description_long": "Self-contained log cabins on Rasmus Avenue, close to the town centre, the jetty and the walks to the beach.",
+    "phone": "03 5158 0233",
+    "links": [],
+    "social_links": [],
+    "address": {
+      "street": "62 Rasmus Ave",
+      "locality": "Mallacoota",
+      "state": "VIC",
+      "postcode": "3892",
+      "country": "Australia"
+    },
+    "geo": {
+      "latitude": -37.5611103,
+      "longitude": 149.7575824,
+      "source": "google-maps"
+    },
+    "opening_hours": [],
+    "source": {
+      "kind": "google-maps",
+      "name": "Google Maps"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-11-29"
+    }
+  },
+  {
+    "id": "accom-mallacoota-beach-houses",
+    "slug": "mallacoota-beach-houses",
+    "business_name": "Mallacoota Beach Houses",
+    "category_primary": "Accommodation",
+    "category_tags": [
+      "Holiday house"
+    ],
+    "kind": "Holiday houses",
+    "schema_type": "LodgingBusiness",
+    "description_short": "Holiday houses on Maurice Avenue, in walking distance of town.",
+    "description_long": "Holiday houses at the town end of Maurice Avenue, in walking distance of the shops, the pub and the inlet.",
+    "phone": "0429 383 573",
+    "links": [],
+    "social_links": [],
+    "address": {
+      "street": "5 Maurice Ave",
+      "locality": "Mallacoota",
+      "state": "VIC",
+      "postcode": "3892",
+      "country": "Australia"
+    },
+    "geo": {
+      "latitude": -37.559115,
+      "longitude": 149.75132,
+      "source": "google-maps"
+    },
+    "opening_hours": [],
+    "source": {
+      "kind": "google-maps",
+      "name": "Google Maps"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-11-29"
+    }
+  },
+  {
+    "id": "accom-lees-road-holiday-unit",
+    "slug": "lees-road-holiday-unit",
+    "business_name": "Luxury Holiday Unit, Lees Road",
+    "category_primary": "Accommodation",
+    "category_tags": [
+      "Holiday house"
+    ],
+    "kind": "Holiday unit",
+    "schema_type": "LodgingBusiness",
+    "description_short": "Holiday unit on Lees Road, a few minutes' walk from town.",
+    "description_long": "A self-contained holiday unit on Lees Road, a few minutes' walk from the town centre, with parking for a boat or trailer.",
+    "phone": "0422 760 870",
+    "links": [],
+    "social_links": [],
+    "address": {
+      "street": "36A Lees Rd",
+      "locality": "Mallacoota",
+      "state": "VIC",
+      "postcode": "3892",
+      "country": "Australia"
+    },
+    "geo": {
+      "latitude": -37.5598822,
+      "longitude": 149.7511706,
+      "source": "google-maps"
+    },
+    "opening_hours": [],
+    "source": {
+      "kind": "google-maps",
+      "name": "Google Maps"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-11-29"
+    }
+  },
+  {
+    "id": "accom-mallacoota-real-estate-holiday-rentals",
+    "slug": "mallacoota-real-estate-holiday-rentals",
+    "business_name": "Mallacoota Real Estate holiday rentals",
+    "category_primary": "Accommodation",
+    "category_tags": [
+      "Holiday house"
+    ],
+    "kind": "Holiday letting agent",
+    "schema_type": "LodgingBusiness",
+    "description_short": "Local real estate agency that also lets holiday houses.",
+    "description_long": "Mallacoota Real Estate on Mirrabooka Road manages a range of holiday rentals in and around town, including Lin Cottage.",
+    "phone": "03 5158 0600",
+    "links": [],
+    "social_links": [],
+    "address": {
+      "street": "159 Mirrabooka Rd",
+      "locality": "Mallacoota",
+      "state": "VIC",
+      "postcode": "3892",
+      "country": "Australia"
+    },
+    "geo": {
+      "latitude": -37.5463838,
+      "longitude": 149.7409061,
+      "source": "google-maps"
+    },
+    "opening_hours": [],
+    "source": {
+      "kind": "google-maps",
+      "name": "Google Maps"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-11-29"
+    },
+    "related": [
+      "lin-cottage"
+    ],
+    "serviceArea": "Mallacoota and district"
+  },
+  {
+    "id": "accom-lyrebird-cottage",
+    "slug": "lyrebird-cottage",
+    "business_name": "Lyrebird Cottage",
+    "category_primary": "Accommodation",
+    "category_tags": [
+      "Holiday house"
+    ],
+    "kind": "Holiday cottage",
+    "schema_type": "LodgingBusiness",
+    "description_short": "Cottage for two at Karbeethong, looking over the inlet.",
+    "description_long": "A modern cottage on Karbeethong Road, set up for a couple, with a view over the inlet.",
+    "phone": "0438 580 396",
+    "links": [],
+    "social_links": [],
+    "address": {
+      "street": "Karbeethong Rd",
+      "locality": "Mallacoota",
+      "state": "VIC",
+      "postcode": "3892",
+      "country": "Australia"
+    },
+    "geo": {
+      "latitude": -37.5348882,
+      "longitude": 149.7366837,
+      "source": "google-maps"
+    },
+    "opening_hours": [],
+    "source": {
+      "kind": "google-maps",
+      "name": "Google Maps"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-11-29"
+    }
+  },
+  {
+    "id": "accom-riverbed-on-the-water",
+    "slug": "riverbed-on-the-water",
+    "business_name": "Riverbed on the water",
+    "category_primary": "Accommodation",
+    "category_tags": [
+      "Holiday house"
+    ],
+    "kind": "B&B",
+    "schema_type": "BedAndBreakfast",
+    "description_short": "Bed and breakfast on the water at Gipsy Point.",
+    "description_long": "A bed and breakfast at Gipsy Point, on the Wallagaraugh and Genoa river arms of the lakes.",
+    "links": [],
+    "social_links": [],
+    "address": {
+      "locality": "Gipsy Point",
+      "state": "VIC",
+      "postcode": "3891",
+      "country": "Australia"
+    },
+    "geo": {
+      "latitude": -37.4790065,
+      "longitude": 149.6833861,
+      "source": "google-maps"
+    },
+    "opening_hours": [],
+    "source": {
+      "kind": "google-maps",
+      "name": "Google Maps"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-11-29"
+    }
+  },
+  {
+    "id": "accom-shipwreck-creek-campground",
+    "slug": "shipwreck-creek-campground",
+    "business_name": "Shipwreck Creek Campground",
+    "category_primary": "Accommodation",
+    "category_tags": [
+      "Camping & caravan"
+    ],
+    "kind": "National park campground",
+    "schema_type": "Campground",
+    "description_short": "Small bush campground in Croajingolong National Park, south of Mallacoota.",
+    "description_long": "A small Parks Victoria campground in Croajingolong National Park at the end of Betka Road, with a few sites, drop toilets and a short walk to the beach. Book with Parks Victoria before you go. The road in is unsealed and slow.",
+    "phone": "13 1963",
+    "links": [],
+    "social_links": [],
+    "address": {
+      "locality": "Croajingolong National Park",
+      "state": "VIC",
+      "postcode": "3891",
+      "country": "Australia"
+    },
+    "geo": {
+      "latitude": -37.6451443,
+      "longitude": 149.6985308,
+      "source": "google-maps"
+    },
+    "opening_hours": [],
+    "source": {
+      "kind": "google-maps",
+      "name": "Google Maps"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-11-29"
+    },
+    "serviceArea": "Croajingolong National Park"
+  },
+  {
+    "id": "accom-gabo-island-lightstation",
+    "slug": "gabo-island-lightstation",
+    "business_name": "Gabo Island Lightstation accommodation",
+    "category_primary": "Accommodation",
+    "category_tags": [
+      "Holiday house"
+    ],
+    "kind": "Lighthouse keepers' cottage",
+    "schema_type": "LodgingBusiness",
+    "description_short": "Stay overnight in the lighthouse keepers' quarters on Gabo Island.",
+    "description_long": "Overnight stays in the old keepers' quarters beside the Gabo Island lighthouse, managed by Parks Victoria. Access is by boat or light plane only and depends on the weather.",
+    "phone": "13 1963",
+    "links": [],
+    "social_links": [],
+    "address": {
+      "locality": "Gabo Island",
+      "state": "VIC",
+      "postcode": "3892",
+      "country": "Australia"
+    },
+    "geo": {
+      "latitude": -37.5679328,
+      "longitude": 149.9163661,
+      "source": "google-maps"
+    },
+    "opening_hours": [],
+    "source": {
+      "kind": "google-maps",
+      "name": "Google Maps"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-11-29"
+    },
+    "serviceArea": "Gabo Island"
+  },
+  {
+    "id": "accom-genoa-campground",
+    "slug": "genoa-campground",
+    "business_name": "Genoa campground",
+    "category_primary": "Accommodation",
+    "category_tags": [
+      "Camping & caravan"
+    ],
+    "kind": "Donation campground",
+    "schema_type": "Campground",
+    "description_short": "Grassy donation campground beside the highway at Genoa.",
+    "description_long": "A grassy campground at Genoa, by the Princes Highway, run on donations. It has toilets, a barbecue area and a playground, and the Genoa pub is a short walk away.",
+    "links": [],
+    "social_links": [],
+    "address": {
+      "street": "2A Princes Hwy",
+      "locality": "Genoa",
+      "state": "VIC",
+      "postcode": "3891",
+      "country": "Australia"
+    },
+    "geo": {
+      "latitude": -37.47271,
+      "longitude": 149.5914112,
+      "source": "google-maps"
+    },
+    "opening_hours": [],
+    "source": {
+      "kind": "google-maps",
+      "name": "Google Maps"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-11-29"
+    }
+  },
+  {
+    "id": "accom-wingan-inlet-campground",
+    "slug": "wingan-inlet-campground",
+    "business_name": "Wingan Inlet Campground",
+    "category_primary": "Accommodation",
+    "category_tags": [
+      "Camping & caravan"
+    ],
+    "kind": "National park campground",
+    "schema_type": "Campground",
+    "description_short": "Remote Parks Victoria campground on Wingan Inlet in Croajingolong National Park.",
+    "description_long": "A Parks Victoria campground on Wingan Inlet, reached by a long unsealed road off the Princes Highway. It has a small boat ramp and walks to the beach. There is no drinking water, so bring your own, and book with Parks Victoria before you go.",
+    "phone": "13 1963",
+    "links": [],
+    "social_links": [],
+    "address": {
+      "locality": "Croajingolong National Park",
+      "state": "VIC",
+      "postcode": "3890",
+      "country": "Australia"
+    },
+    "geo": {
+      "latitude": -37.7421205,
+      "longitude": 149.4978335,
+      "source": "google-maps"
+    },
+    "opening_hours": [],
+    "source": {
+      "kind": "google-maps",
+      "name": "Google Maps"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-11-29"
+    },
+    "serviceArea": "Croajingolong National Park"
   }
 ]

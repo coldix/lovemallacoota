@@ -377,7 +377,11 @@
       "postcode": "3892",
       "country": "Australia"
     },
-    "geo": null,
+    "geo": {
+      "latitude": -37.558124,
+      "longitude": 149.757825,
+      "source": "openstreetmap"
+    },
     "opening_hours": [
       {
         "dayOfWeek": [

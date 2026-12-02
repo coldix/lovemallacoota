@@ -385,6 +385,24 @@
     "opening_hours": [
       {
         "dayOfWeek": [
+          "Tuesday"
+        ],
+        "opens": "09:00",
+        "closes": "15:00"
+      },
+      {
+        "dayOfWeek": [
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "09:30",
+        "closes": "15:00"
+      },
+      {
+        "dayOfWeek": [
           "Tuesday",
           "Wednesday",
           "Thursday",
@@ -392,11 +410,11 @@
           "Saturday",
           "Sunday"
         ],
-        "opens": "17:00",
-        "closes": "21:00"
+        "opens": "17:30",
+        "closes": "20:00"
       }
     ],
-    "notes_seasonal": "Typically open for dinner, closed Mondays. Hours may vary seasonally.",
+    "notes_seasonal": "Open for lunch and dinner, closed Mondays. Hours as listed on Google Maps (December 2026) and may vary seasonally.",
     "kind": "Chinese restaurant",
     "menu": {
       "note": "Transcribed from the restaurant's printed menu. Prices and availability may change. Most dishes can be gluten-free; please inform staff when placing your order. Order at the counter or phone for takeaway. Rice noodles are available in a bowl or takeaway box.",

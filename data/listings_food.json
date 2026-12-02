@@ -361,7 +361,7 @@
         "is_hero": true
       }
     ],
-    "phone": "03 5158 0198",
+    "phone": "03 5158 0666",
     "email": null,
     "links": [],
     "social_links": [
@@ -371,18 +371,36 @@
       }
     ],
     "address": {
-      "street": "44 Maurice Ave",
+      "street": "64 Maurice Avenue",
       "locality": "Mallacoota",
       "state": "VIC",
       "postcode": "3892",
       "country": "Australia"
     },
     "geo": {
-      "latitude": -37.558006,
-      "longitude": 149.757689,
-      "source": "photo-exif"
+      "latitude": -37.558124,
+      "longitude": 149.757825,
+      "source": "openstreetmap"
     },
     "opening_hours": [
+      {
+        "dayOfWeek": [
+          "Tuesday"
+        ],
+        "opens": "09:00",
+        "closes": "15:00"
+      },
+      {
+        "dayOfWeek": [
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "09:30",
+        "closes": "15:00"
+      },
       {
         "dayOfWeek": [
           "Tuesday",
@@ -392,12 +410,502 @@
           "Saturday",
           "Sunday"
         ],
-        "opens": "17:00",
-        "closes": "21:00"
+        "opens": "17:30",
+        "closes": "20:00"
       }
     ],
-    "notes_seasonal": "Typically open for dinner, closed Mondays. Hours may vary seasonally.",
-    "kind": "Chinese restaurant"
+    "notes_seasonal": "Open for lunch and dinner, closed Mondays. Hours as listed on Google Maps (December 2026) and may vary seasonally.",
+    "kind": "Chinese restaurant",
+    "menu": {
+      "note": "Transcribed from the restaurant's printed menu. Prices and availability may change. Most dishes can be gluten-free; please inform staff when placing your order. Order at the counter or phone for takeaway. Rice noodles are available in a bowl or takeaway box.",
+      "asAt": "2026-12-02",
+      "groups": [
+        {
+          "name": "Yum Cha",
+          "items": [
+            {
+              "name": "Scallop Gou dumplings (3, gluten-free)",
+              "price": "$9"
+            },
+            {
+              "name": "Prawn Har Gou dumplings (3, gluten-free)",
+              "price": "$9"
+            },
+            {
+              "name": "Prawn & pork Sui Mai (3)",
+              "price": "$9"
+            },
+            {
+              "name": "Chicken & prawn Sui Mai (3)",
+              "price": "$9"
+            },
+            {
+              "name": "Gow Cho Gow vegetable & prawn dumplings (3, gluten-free)",
+              "price": "$9"
+            },
+            {
+              "name": "Sticky rice chicken (1)",
+              "price": "$6"
+            },
+            {
+              "name": "Hun Shui Kwok deep-fried pork dim sim (1)",
+              "price": "$4"
+            },
+            {
+              "name": "Chicken dim sim",
+              "price": "$3 each or 4 for $10"
+            },
+            {
+              "name": "Pork dim sim",
+              "price": "$3 each or 4 for $10"
+            },
+            {
+              "name": "BBQ pork bun",
+              "price": "$3 each or 4 for $10"
+            },
+            {
+              "name": "Lucy's special deep-fried wontons (8)",
+              "price": "$8"
+            },
+            {
+              "name": "Lucy's special dumpling",
+              "price": "$2 each or 6 for $10"
+            },
+            {
+              "name": "Lucy's special spring roll",
+              "price": "$3"
+            }
+          ]
+        },
+        {
+          "name": "Soups and starters",
+          "items": [
+            {
+              "name": "Wonton soup",
+              "price": "$9"
+            },
+            {
+              "name": "Chicken & corn soup",
+              "price": "$9"
+            },
+            {
+              "name": "Salt & pepper chicken wings",
+              "price": "$15"
+            },
+            {
+              "name": "Salt & pepper whitebait",
+              "price": "Small $15 / large $22"
+            },
+            {
+              "name": "Salt & pepper squid",
+              "price": "Small $15 / large $22"
+            },
+            {
+              "name": "Salt & pepper fish",
+              "price": "$22"
+            }
+          ]
+        },
+        {
+          "name": "Main dishes",
+          "items": [
+            {
+              "name": "Crispy duck with plum sauce",
+              "price": "$35"
+            },
+            {
+              "name": "Satay mixed vegetables",
+              "price": "$20"
+            },
+            {
+              "name": "Satay chicken with vegetables",
+              "price": "$26"
+            },
+            {
+              "name": "Satay beef with vegetables",
+              "price": "$26"
+            },
+            {
+              "name": "Satay combination",
+              "price": "$30"
+            },
+            {
+              "name": "Sichuan chicken or beef with mixed vegetables (spicy)",
+              "price": "$25"
+            },
+            {
+              "name": "Chicken stir-fried with vegetables and cashews",
+              "price": "$25"
+            },
+            {
+              "name": "Beef stir-fried with vegetables and cashews",
+              "price": "$25"
+            },
+            {
+              "name": "Asian-style stir-fried vegetables",
+              "price": "$18"
+            },
+            {
+              "name": "Sizzling beef with black pepper sauce",
+              "price": "$26"
+            },
+            {
+              "name": "Sizzling chicken with black pepper sauce",
+              "price": "$26"
+            },
+            {
+              "name": "Sizzling beef with oyster sauce",
+              "price": "$26"
+            },
+            {
+              "name": "Sizzling chicken with oyster sauce",
+              "price": "$26"
+            },
+            {
+              "name": "Mongolian beef",
+              "price": "$26"
+            },
+            {
+              "name": "Mongolian chicken",
+              "price": "$26"
+            },
+            {
+              "name": "Mongolian lamb",
+              "price": "$32"
+            },
+            {
+              "name": "Cumin lamb with dried chilli",
+              "price": "$32"
+            },
+            {
+              "name": "Rainbow beef strips",
+              "price": "$28"
+            },
+            {
+              "name": "Hot & spicy beef strips",
+              "price": "$28"
+            },
+            {
+              "name": "Spicy chicken nugget",
+              "price": "$20"
+            },
+            {
+              "name": "Beef with black bean sauce",
+              "price": "$25"
+            },
+            {
+              "name": "Chicken with black bean sauce",
+              "price": "$25"
+            },
+            {
+              "name": "Sweet & sour pork",
+              "price": "$20"
+            },
+            {
+              "name": "Lemon, honey or sweet & sour chicken",
+              "price": "$20"
+            },
+            {
+              "name": "Homemade BBQ pork with rice",
+              "price": "$24"
+            }
+          ]
+        },
+        {
+          "name": "Seafood",
+          "items": [
+            {
+              "name": "Scallops in garlic sauce with mixed vegetables",
+              "price": "$35"
+            },
+            {
+              "name": "Satay seafood combination",
+              "price": "$35"
+            },
+            {
+              "name": "Seafood combination with mixed vegetables",
+              "price": "$35"
+            },
+            {
+              "name": "Scallops stir-fried with ginger and shallot",
+              "price": "$35"
+            },
+            {
+              "name": "Prawns stir-fried with ginger and shallot",
+              "price": "$30"
+            },
+            {
+              "name": "Fish fillet stir-fried with ginger and shallot",
+              "price": "$26"
+            },
+            {
+              "name": "Squid stir-fried with ginger and shallot",
+              "price": "$26"
+            },
+            {
+              "name": "Sizzling prawn with butter and garlic",
+              "price": "$30"
+            },
+            {
+              "name": "Sweet & sour fish",
+              "price": "$24"
+            },
+            {
+              "name": "Honey prawns",
+              "price": "$30"
+            }
+          ]
+        },
+        {
+          "name": "Noodles",
+          "items": [
+            {
+              "name": "Combination chow mein",
+              "price": "$30"
+            },
+            {
+              "name": "Singapore noodles",
+              "price": "$18"
+            },
+            {
+              "name": "Country-style fried noodles",
+              "price": "$22"
+            },
+            {
+              "name": "Hokkien noodles combination",
+              "price": "$30"
+            },
+            {
+              "name": "Beef or chicken pad Thai",
+              "price": "$22"
+            },
+            {
+              "name": "Tom yum noodle soup",
+              "price": "$24"
+            },
+            {
+              "name": "Laksa noodle soup",
+              "price": "$24"
+            }
+          ]
+        },
+        {
+          "name": "Rice noodles (all served with vegetables)",
+          "items": [
+            {
+              "name": "Vegetarian with tofu",
+              "price": "Small $10 / large $12"
+            },
+            {
+              "name": "Chicken",
+              "price": "Small $10 / large $14"
+            },
+            {
+              "name": "Beef",
+              "price": "Small $10 / large $14"
+            },
+            {
+              "name": "Cha-siu pork (barbecued)",
+              "price": "Small $11 / large $15"
+            },
+            {
+              "name": "Squid",
+              "price": "Small $11 / large $15"
+            },
+            {
+              "name": "Prawns",
+              "price": "Small $11 / large $16"
+            },
+            {
+              "name": "Prawns and squid",
+              "price": "Small $15 / large $20"
+            },
+            {
+              "name": "Prawns and local abalone",
+              "price": "Small $18 / large $25"
+            },
+            {
+              "name": "Squid and local abalone",
+              "price": "Small $18 / large $25"
+            },
+            {
+              "name": "Local abalone",
+              "price": "Small $20 / large $30"
+            },
+            {
+              "name": "Prawns, local abalone and squid",
+              "price": "Small $22 / large $32"
+            }
+          ]
+        },
+        {
+          "name": "Rice",
+          "items": [
+            {
+              "name": "Lucy's special fried rice",
+              "price": "Small $9 / large $13"
+            },
+            {
+              "name": "Vegetarian fried rice",
+              "price": "Small $9 / large $13"
+            },
+            {
+              "name": "Steamed rice",
+              "price": "Small $3 / large $5"
+            }
+          ]
+        },
+        {
+          "name": "Desserts",
+          "items": [
+            {
+              "name": "Cheesecake",
+              "price": "$10 ($12 with ice cream or cream)"
+            },
+            {
+              "name": "Macadamia slice",
+              "price": "$8 ($10 with ice cream or cream)"
+            },
+            {
+              "name": "Lemon tart",
+              "price": "$8 ($10 with ice cream or cream)"
+            },
+            {
+              "name": "Deep-fried banana with ice cream or cream",
+              "price": "$10"
+            }
+          ]
+        },
+        {
+          "name": "Drinks",
+          "items": [
+            {
+              "name": "Coffee",
+              "price": "Regular $5 / large $6 / extra-large $7"
+            },
+            {
+              "name": "Decaf extra",
+              "price": "$0.50"
+            },
+            {
+              "name": "Soy extra",
+              "price": "$0.50"
+            },
+            {
+              "name": "Iced coffee",
+              "price": "$9"
+            },
+            {
+              "name": "Soft drinks",
+              "price": "$5"
+            },
+            {
+              "name": "Orange or apple juice",
+              "price": "$4.50"
+            },
+            {
+              "name": "Sparkling mineral water",
+              "price": "$5"
+            }
+          ]
+        },
+        {
+          "name": "White wine",
+          "items": [
+            {
+              "name": "Villa Maria Private Bin Sauvignon Blanc",
+              "price": "Bottle $40 / glass $16"
+            },
+            {
+              "name": "Lulu Le Francais Sauvignon Blanc",
+              "price": "Bottle $30 / glass $10"
+            },
+            {
+              "name": "Amiri Marlborough Sauvignon Blanc",
+              "price": "Bottle $28 / glass $10"
+            },
+            {
+              "name": "Billy Shadow Chardonnay",
+              "price": "Bottle $26 / glass $9"
+            },
+            {
+              "name": "Jamiesons Run Grazier Chardonnay",
+              "price": "Bottle $26 / glass $9"
+            },
+            {
+              "name": "Minchinbury Chardonnay",
+              "price": "Bottle $20 / glass $8"
+            },
+            {
+              "name": "Silver Moki Marlborough Sauvignon Blanc",
+              "price": "Bottle $20 / glass $8"
+            },
+            {
+              "name": "Cleanskin Chardonnay",
+              "price": "Bottle $18 / glass $7"
+            },
+            {
+              "name": "Bottega Gold Brut (200 ml)",
+              "price": "$10"
+            }
+          ]
+        },
+        {
+          "name": "Red wine",
+          "items": [
+            {
+              "name": "Arrogant Frog Cabernet Sauvignon Merlot",
+              "price": "Bottle $40 / glass $16"
+            },
+            {
+              "name": "Grant Burge Classic Shiraz",
+              "price": "Bottle $28 / glass $12"
+            },
+            {
+              "name": "Billy's Shadow Shiraz",
+              "price": "Bottle $26 / glass $9"
+            },
+            {
+              "name": "Baily & Baily Shiraz",
+              "price": "Bottle $26 / glass $9"
+            },
+            {
+              "name": "Cleanskin Cabernet Merlot",
+              "price": "Bottle $18 / glass $7"
+            }
+          ]
+        },
+        {
+          "name": "Beer, cider and spirits",
+          "items": [
+            {
+              "name": "Cascade Light",
+              "price": "$6.50"
+            },
+            {
+              "name": "Carlton Draught",
+              "price": "$6.50"
+            },
+            {
+              "name": "Various premium beers & ciders",
+              "price": "$7.50"
+            },
+            {
+              "name": "Bacardi rum & Coca-Cola (can)",
+              "price": "$8"
+            },
+            {
+              "name": "Jim Beam & cola (bottle)",
+              "price": "$10"
+            },
+            {
+              "name": "Corkage",
+              "price": "$8"
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "food-010",

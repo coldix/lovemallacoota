@@ -1,44 +1,44 @@
 {
   "project": "lovemallacoota.au",
   "version": "v1.95",
-  "generatedAt": "2026-12-02 10:42:07 AEDT (Melbourne)",
+  "generatedAt": "2026-12-03 15:49:50 AEDT (Melbourne)",
   "timezone": "Australia/Melbourne",
   "generator": "tools/update-version.mjs",
   "files": [
     {
       "path": "404.html",
       "bytes": 19541,
-      "sha256": "3a4ac0fbdd10e4b5b52655294fb7fc97dd0f575bf67998f9fd7b86a982abbcd0"
+      "sha256": "be87393b9e7f561be14c5498e5862fcfcd2ad1e2d4b6d9297a3f589fef401185"
     },
     {
       "path": "accessibility.html",
       "bytes": 20691,
-      "sha256": "11a9f4672ae23f94795f0876d105d2267fbafd830322acdcd913d54ea77d57b7"
+      "sha256": "0b72d0b80d8da4f61295298e4d1beaa7a4e9dbadff657cb27751d79950dced51"
     },
     {
       "path": "accom.html",
       "bytes": 102610,
-      "sha256": "9007b56b60e1016975f8713643ebf3eec7b10f8f9e81a668feeff52f3bbfb771"
+      "sha256": "097d29da4b498f76942efacb2ef8b72a598117e80ebeab84e425a49f05090361"
     },
     {
       "path": "activity.html",
       "bytes": 51567,
-      "sha256": "5d4e0947a1f425bb8b6cf1f1527f5803ec189ea5082925e6dc3582ab5043ad4d"
+      "sha256": "7fb29efaedc61593fd1dd4d8ab7c003f7dcfb5b363ca7599f8df335666e890de"
     },
     {
       "path": "add-listing.html",
       "bytes": 28348,
-      "sha256": "d97255292f836e083deecff39c85b52793e785cc8a12101bfa7db602f046f5aa"
+      "sha256": "d1d578b2089a161a6e7984e3f8fc53c93ccadf4a661c2e857ca737a0d717f552"
     },
     {
       "path": "admin.html",
       "bytes": 26425,
-      "sha256": "2263e178c6a3c3773fd50246e2dd05d1c9bc308a13565ec301b463c5e8f4cdcb"
+      "sha256": "64f0ffe18f64f4c16ff2d314c5e1fe359a1e8a43e225c8499db252082208b9da"
     },
     {
       "path": "archive.html",
       "bytes": 22348,
-      "sha256": "a288823fa50e564520449f76e8a389f9cfef2ddbb3c3bda7874a95aa53ae8129"
+      "sha256": "ed5b02d2c485b6918fc17bb0828a6651d44accefc717ad215a814c343a1e4af1"
     },
     {
       "path": "assets/css/adnet.css",
@@ -112,28 +112,28 @@
     },
     {
       "path": "calendar.html",
-      "bytes": 39663,
-      "sha256": "f55e20b4088a51d83935f5f736bd6a4aa8da78a7f3bcd843f9fc6fa69411e3e2"
+      "bytes": 39486,
+      "sha256": "0ab5c31e752a8aab167f832f0bf4727f150b58c9aebed1e74192015d8a7ff89c"
     },
     {
       "path": "claim.html",
       "bytes": 51899,
-      "sha256": "87484e5910a215a98cde73ad07d5aa0f4d04323be018a176a51246e775310286"
+      "sha256": "6ff35fdc7d13d79d823b731c330c516a3ce1e1c28ea78a48a00829a08b968b6d"
     },
     {
       "path": "community.html",
       "bytes": 120025,
-      "sha256": "262f4fda227072bd12ab727db82fd4b8fe118a1123d804681803676a7fc18476"
+      "sha256": "43ac1c76f03a585325c6a00a48507fbac65ee6910f9c625cc6b82e28839f5134"
     },
     {
       "path": "contact.html",
       "bytes": 36362,
-      "sha256": "c95952fe6139aa09555f9faceabd07bd990d4c75ec4d2b6d6f659627d53cb46b"
+      "sha256": "4833fa7c6c9493277b7adc773d46dab7e97e8a002352a45224d69380662d635f"
     },
     {
       "path": "corrections.html",
       "bytes": 21285,
-      "sha256": "a25f6188e0afce96c740604910611bc547c7b97d4805ef72f6cb6dd31464e270"
+      "sha256": "ca74ca8fd78124296161b2c622cb829906c23bdaee1e4de02e103b3b4355ae7f"
     },
     {
       "path": "data/archive-index.json",
@@ -182,8 +182,8 @@
     },
     {
       "path": "data/listings_food.json",
-      "bytes": 26289,
-      "sha256": "2fd70760d7af014847f2d478ce208b8ac85b5b2edb4f6f7c41ba71420f11047b"
+      "bytes": 40299,
+      "sha256": "237423f860abf7e079a26e21719501e79158fc387f43fe4c927ea6ac56b4959b"
     },
     {
       "path": "data/listings_services.json",
@@ -192,398 +192,398 @@
     },
     {
       "path": "directory-changes.html",
-      "bytes": 85228,
-      "sha256": "15a032e9b3ed385be7dd389078737cfee1e34195677ce681b85753795b1885c2"
+      "bytes": 85806,
+      "sha256": "6e21be4486cb172bb9e243ca04d858bcd16b352067580484e4c0b2194836bc17"
     },
     {
       "path": "directory.html",
-      "bytes": 347417,
-      "sha256": "661b1274a6e1174a9b20b474314ee28849d6af8f8c412ab4aa6a01f6c5fbbed6"
+      "bytes": 347654,
+      "sha256": "fc4125f1e1fd002ea3f063ddcb267221635a6b9fa2ab64ed156c72feaa39a747"
     },
     {
       "path": "edition.html",
-      "bytes": 78557,
-      "sha256": "36dbcc6e551c2c22c9361a73dee3f1b00c5b582a0ace5dea79702f38647d17f5"
+      "bytes": 78437,
+      "sha256": "8db1e69d83eddc8c9ea7d63d22418c582be58f8ecf57aa3a551016e8b4f513b3"
     },
     {
       "path": "edition/2026-09.html",
       "bytes": 137651,
-      "sha256": "4ef30c5db417a6aee5a76b9c9261ae93aa544e79067eacd104fb09e093258501"
+      "sha256": "001a2e2fee2f5ba8151d9b115718bb191dfa1007fef24bee5bc1f7a4b59a6fe1"
     },
     {
       "path": "edition/2026-09/2026-09-classifieds-buy-swap-sell.html",
       "bytes": 22366,
-      "sha256": "7d8f637f079f872dd5032c63c69273fec1ffedd5292a6f5ba08fd28b87c49eb5"
+      "sha256": "8c198a787b6247b1fde34d901ae5f711d85cf65e0e4113a7f19f696deedb69b3"
     },
     {
       "path": "edition/2026-09/2026-09-community-careplan-au-a-simple-tool-for-independent-care-workers.html",
       "bytes": 23551,
-      "sha256": "4f7588ff96792a8989faff8845f734316604b8cc4a67fcf202503d9d8a86f2b0"
+      "sha256": "cc84c6a516177a361083031f4793e80545c9884d0f0052e9c37dc5a634e98ca0"
     },
     {
       "path": "edition/2026-09/2026-09-community-gabo-island-in-three-songs.html",
       "bytes": 26568,
-      "sha256": "1a2679e2222b255b7461a2d640218aa4b94f543df05a0775bf3dfc28396574d9"
+      "sha256": "989027d738f777ce7e16879971596ba9d2356ecb77243a2e18ba47c0386e5567"
     },
     {
       "path": "edition/2026-09/2026-09-community-mallacoota-cares-local-support-to-stay-at-home.html",
       "bytes": 24210,
-      "sha256": "4e500a0427bc3cd99a963eea31dfb156d83cb1a2857f6b43dae21738bb931aee"
+      "sha256": "912c68268b13dfa047e2c893ae889ca5690c02c60fc0e7c8bccdd4b8318bdcdf"
     },
     {
       "path": "edition/2026-09/2026-09-community-sand-dam-busting.html",
       "bytes": 23070,
-      "sha256": "19d569dee35ab1f6e2a5dd638435a5ea62e3076e89b71c25dcfe382b03447df0"
+      "sha256": "cc59a5f8d0132f0cf1a24bff3d81af6186079d6276d8169f404a018137bdb0c3"
     },
     {
       "path": "edition/2026-09/2026-09-community-upgrades-set-for-mallacoota-genoa-road-to-boost-safety-and-r.html",
       "bytes": 26532,
-      "sha256": "adce0d20b09277b9821edfe9785ed283114d2e861d467c79587ad3fb2c2618ca"
+      "sha256": "9084ab40fdae1eaba57ecfe62564db112684b40ade2600bc2c05fd93004f32b8"
     },
     {
       "path": "edition/2026-09/2026-09-history-when-mallacoota-east-had-a-hotel.html",
       "bytes": 26483,
-      "sha256": "9f24ff6af1629aa9e8191589b203b35d1b11e4fb426938bfb14bc57af104f519"
+      "sha256": "6e78dc3fe42e8202f4384dc0fcbf8322427d36a0d0421e5a79ffe577c434f0b4"
     },
     {
       "path": "edition/2026-09/2026-09-region-burn-off-escapes-at-maramingo-fire-crews-called-in.html",
       "bytes": 23606,
-      "sha256": "65a4a27048d8169a188fbc31d22b70a6bad693033ebcae0f8d05343533545d05"
+      "sha256": "4c6a6bd3201967173226a97e30d0b13a2b115b63a89269a24695a2eaf57ca444"
     },
     {
       "path": "edition/2026-09/2026-w36-history-bringing-mallacoota-s-literary-history-to-life-henry-lawson-.html",
       "bytes": 26030,
-      "sha256": "feb6c3196f01778e0fe8c1c053d8e73d870a8d9c26c803a7bfa290c815edffa9"
+      "sha256": "1b346975100b7405a5bd5d0ceb9dc057e383200e4473140f30b83e3921586d0a"
     },
     {
       "path": "edition/2026-09/2026-w36-history-frederick-and-helena-buckland-karbeethong-lodge.html",
       "bytes": 27261,
-      "sha256": "692eed08feddc6b2977ce5ca7c33c518c960a0febb1f5aca814857626d27ae33"
+      "sha256": "253f78bd3782ffcdea28b3222510789f1d7b94da57f833b43577cfb8629ca266"
     },
     {
       "path": "edition/2026-09/2026-w36-history-the-bar-henry-lawson-poem.html",
       "bytes": 24835,
-      "sha256": "20c9bb37dd15ec3d4eccf68b13627cef79e30baa6cc6ae53a881a0bb2837e297"
+      "sha256": "6fe198078dfaab21e01a5125973648a5b25a91273be3cf5f1f74d1c6dc16ab5b"
     },
     {
       "path": "edition/2026-09/w35-bdm-example.html",
       "bytes": 21752,
-      "sha256": "19e188d8835e4fcea8cf55206f0c21db9fa5fd89bbac0ef4a424963fdba95594"
+      "sha256": "04f6b39ee2e214dbfd89135748c8d9c8b0d1712a3f114b874563b6e8de4a949d"
     },
     {
       "path": "edition/2026-09/w35-community-shirley-90.html",
       "bytes": 24894,
-      "sha256": "5010dee9dab5ca051fad8a241bc9b1101c4339cf06051edcff71fdbe8c958c87"
+      "sha256": "fc3ab918927d6ab6b6937b74af51ef0705af12d2b266837c0ed7836813d57f8b"
     },
     {
       "path": "edition/2026-09/w35-editorial.html",
       "bytes": 21965,
-      "sha256": "26ebad861f6e9cf3f4e792cbbc35c3211482a334b1a162d9d9f6186bf76b2e47"
+      "sha256": "a6204cd632238379a0c1fe4d810e88a4949cc5428826eb48efc800430dcc87f6"
     },
     {
       "path": "edition/2026-09/w35-local-frank-stokes.html",
       "bytes": 26457,
-      "sha256": "f46cedef236d22412c7f00239812928ce324ddb900eb3403ed8ec1f31f527822"
+      "sha256": "dd8001146718edf69bd16997c91a06536ecbf586df374ef5a08583af2f753ce8"
     },
     {
       "path": "edition/2026-09/w35-notice-archive.html",
       "bytes": 22025,
-      "sha256": "88c33e08933f1c1fb41fbe49777d4829ab342d8a7517cd5a838405cc59994b21"
+      "sha256": "6391c2c401e67e0ae1217f10c87467971b61909e0d2ddbaa41c0fd935b5794b3"
     },
     {
       "path": "edition/2026-09/w35-notice-formatting.html",
       "bytes": 22478,
-      "sha256": "1efa662feb81e9d05c62e3f0b708b7e9be2ac87d80b2c91c8fb92ea4e3b39794"
+      "sha256": "f9d28fc788130e624e2b29eaf8d58eb5ad14783f566833e191063a8f83e78940"
     },
     {
       "path": "edition/2026-09/w36-classified-gardener.html",
       "bytes": 22127,
-      "sha256": "277e074c0f42f56997f65a15be95393cd7d09fb01d5156703d425284f31a57fb"
+      "sha256": "3d558ff6b90ad94ad970a9940f271060bc2fa51a3b22cf8294a4237539b80bcf"
     },
     {
       "path": "edition/2026-09/w36-community-farewell-to-barbara.html",
       "bytes": 25272,
-      "sha256": "c0bb57ba91807a7b49ec16851566ffd07e23a0b86dfe4dc04b25859c660c7688"
+      "sha256": "6be8dcfe05d17fc4785dcfaef8e3b5c250a637f06a40d6d5b105d8c7a29adfe7"
     },
     {
       "path": "edition/2026-09/w36-community-mallacoota-now.html",
       "bytes": 25050,
-      "sha256": "fa802523ba7b272bf29128cb8bc048e0e271d723aa75953c97b4f60913d524f5"
+      "sha256": "a2b986899601a3dae3b5449a47046ead2a7b23f6ff9803064dcf704565c33f05"
     },
     {
       "path": "edition/2026-09/w36-notice-madra-survey.html",
       "bytes": 23212,
-      "sha256": "86464912f48680328f22b5ef2c6cba7b991d7e61b948420b8c27550f666179df"
+      "sha256": "091a67d9dd34ab108bffef9da140cb3bee72b9e8d17eb3c6accfb4c9bb7202f0"
     },
     {
       "path": "edition/2026-09/w36-notice-mallacoota-from-the-air.html",
       "bytes": 22664,
-      "sha256": "7a987bb0679b078e1f6dd80404d04a72e694d1c7632e54967c101d76ebaa266f"
+      "sha256": "b206baf1e01e7fda2ab5f653433a0b2ec6a91ddcda565faeaa6111b3a64dbb76"
     },
     {
       "path": "edition/2026-09/w36-quote-of-the-week.html",
       "bytes": 21940,
-      "sha256": "1d03d494c6727317e455c0d07277b663910fb82fdd0e71039f91365f25ec913d"
+      "sha256": "8ab580dac280aae47caa7c3048458ea41318fd493aaaedd7aa576675c808c5bd"
     },
     {
       "path": "edition/2026-10.html",
       "bytes": 138755,
-      "sha256": "8756b36c2a53bc853353477948c2169d9891d8f7cf9c174072de314e517d8c18"
+      "sha256": "827375782cc6ae6211de0fe7fcc5fa4bb38fa95b2b93ca1670a5283e3042ea29"
     },
     {
       "path": "edition/2026-10/2026-10-community-4-years-of-careplan-au-fresh-look-same-job.html",
       "bytes": 24267,
-      "sha256": "c7cf95af4a52390f48825c98e4fcba3da057f4511386d87d5dc33f3f5a0115fa"
+      "sha256": "d103c6cdfb9efd608a1b33e2c780d2ba63af2956887d546470caa34b856e650f"
     },
     {
       "path": "edition/2026-10/2026-10-community-a-good-listener-at-any-hour-using-ai-to-think-things-through.html",
       "bytes": 25402,
-      "sha256": "5a088ad0440025e7a6288c62e478d7700d846b5313a44b6780c2c93e7e01ce47"
+      "sha256": "af142a37d62c136cdb7c2e7e4385c8942c6c9f250914fef64f7ba7d879a4fc32"
     },
     {
       "path": "edition/2026-10/2026-10-community-better-internet-in-mallacoota.html",
       "bytes": 24639,
-      "sha256": "63922085ba60992ae592b99735ea81ad82a6c7279e6d3c715b71f9e13644caf5"
+      "sha256": "4be5f7e2ad14c2ba7f5816bbbb2dd800fa10f2e501e92c5a649455fb9cf454d3"
     },
     {
       "path": "edition/2026-10/2026-10-community-colins-coota-bread.html",
       "bytes": 27818,
-      "sha256": "358df9d794605fc4dad0a0bf2d9c5a33441f66fdd50e5eb3e8d471813b0eba6a"
+      "sha256": "fd0e12972a33b3ca50ac5d6a8a507e4bf38e95a4f0b95b8671be58b1ee8a124b"
     },
     {
       "path": "edition/2026-10/2026-10-community-fire-danger-period-starts-today-in-east-gippsland.html",
       "bytes": 23423,
-      "sha256": "d670240330dcad72d780b4f1e6fc57ef2486b984988df1e3135860ef113392a2"
+      "sha256": "6fcf6a1c635168eb80a565756ff1a0d06da52f81924bebd4d657002a85dddcb3"
     },
     {
       "path": "edition/2026-10/2026-10-community-five-mallacoota-inlet-jetties-to-be-rebuilt-works-likely-nea.html",
       "bytes": 23888,
-      "sha256": "67d2d456affbc090d9748e70e0a6058e365149ddc30efd2bf58f0dcc32e2192a"
+      "sha256": "b83fb2c2d2b825b7c02a2b287e357934e8a9ddf87c333a7e3af76c0989ede7ef"
     },
     {
       "path": "edition/2026-10/2026-10-community-free-tourism-workshop-coming-to-mallacoota-on-14-october.html",
       "bytes": 23677,
-      "sha256": "a9ffbe3c7636cd324ed61f6f2fa37793642f70f95b264e86d57a35dbda20dd2e"
+      "sha256": "f9d9cd097e77b1744abea83ea325bc5c0b6ed2ed9795b22726e58cf309392cba"
     },
     {
       "path": "edition/2026-10/2026-10-community-genoa-history-park-opens-on-19-october.html",
       "bytes": 24126,
-      "sha256": "1d2af07ea8cf32d64c4a13d37a4aed8a60977fbff5e487a3e5cf9cf67dfb9054"
+      "sha256": "d38e53a9cc7cc10a992d999f4f6717ddbcac1cdf62bd55c113f8f41f76346d55"
     },
     {
       "path": "edition/2026-10/2026-10-community-hooded-plover-patrols-return-to-mallacoota-beaches.html",
       "bytes": 24317,
-      "sha256": "7a27feaa9318ba3505e0197f245e760bb8847b294f46545112186eff2a13fb76"
+      "sha256": "9af3c81d101c808da8a56c248ac4bbdfadcb60e968fd593f71b2975deba6dd94"
     },
     {
       "path": "edition/2026-10/2026-10-community-house-sitting-and-care-work.html",
       "bytes": 24090,
-      "sha256": "7bfb6d9c316ba2fba01fc859162e9f75d26e6eea8eaa80145164c71b6fcaa8de"
+      "sha256": "c0d49ecefaaf3cf9386fd700dc2532b02b31832b266b91a1d5ac10cc62becca1"
     },
     {
       "path": "edition/2026-10/2026-10-community-madra-community-catchup-on-26-october-asks-what-makes-commun.html",
       "bytes": 23989,
-      "sha256": "32430e17c5fc14baa66a634375fc6f8e70caadb819ef2f3dd2e3b5e6d9c50ce5"
+      "sha256": "4b4049bfd1fb96c690902cca694f0ebe819d788b7a224b2df70c02a5a921a898"
     },
     {
       "path": "edition/2026-10/2026-10-community-mallacoota-coast-guard-and-ses-win-new-equipment-grants.html",
       "bytes": 22888,
-      "sha256": "285c2b196f39a1f57df68b5fa3aac16c2f6dc04b533d66b7569703a35ad9e7d5"
+      "sha256": "d939ddebce95c8db58a21050ab1c6c58e55d415988c8516608d85e58dc72d0ee"
     },
     {
       "path": "edition/2026-10/2026-10-community-phones-can-now-use-another-network-when-disaster-strikes.html",
       "bytes": 24767,
-      "sha256": "549758eeab17c2ef814dc1e63a70f57f9c8d888ee1ce85e7addac07c333f0ae5"
+      "sha256": "8cc2ca167df6a128b7640c692920c7303c25153b392e345e2a605bc065478d51"
     },
     {
       "path": "edition/2026-10/2026-10-community-recycling-champions-win-tidy-towns-litter-award.html",
       "bytes": 24458,
-      "sha256": "61d55f76d7db5c56faac902fe7253bf355543f03d3c6942514f79dbfa59d7293"
+      "sha256": "17685a2217edd31cf70c68b1a8ab7f453f5694194d470f358fe33c88661aa30b"
     },
     {
       "path": "edition/2026-10/2026-10-community-sunday-storm-drops-37mm-on-mallacoota-in-an-afternoon.html",
       "bytes": 24463,
-      "sha256": "7ac3cb097fd0159e853b67765e55f1c249b0542a475b62ab81e5c592ad56fd5c"
+      "sha256": "930fcc991efe8b2e050df8eff1e27a9a43f193e21007a173d2a3ba2b1d30f0d3"
     },
     {
       "path": "edition/2026-10/2026-10-community-wildlife-vets-sent-to-mallacoota-as-suspected-bird-flu-repor.html",
       "bytes": 24854,
-      "sha256": "33501a0e57f62c45b838a20bf6c1233180881693120137f6f2a3c0b4c5afa336"
+      "sha256": "5a930cd5ce9cae971a8319bd86e217afece800a01242b6c798ee5dea19745ad1"
     },
     {
       "path": "edition/2026-10/2026-10-fishing-adam-lalor-wins-hobie-series-finale-at-mallacoota.html",
       "bytes": 23405,
-      "sha256": "4d0016fddc2c3a4200f983a7a4e322a3cef438c5687a0c106f40f2777667b682"
+      "sha256": "be6cc06303c7c3f5bf5e0aec912f8af81e0f0986250dc0ca38a0d4e6063e8f5c"
     },
     {
       "path": "edition/2026-10/2026-10-fishing-flatty-classic-sold-out-for-23-25-october.html",
       "bytes": 23914,
-      "sha256": "c5aaea720c396d8a8fd8e19dfb2bd0991b5b116d663b4235615848eb400cbd44"
+      "sha256": "f8d4b51e456f4c2d2dd425fc2b8790e96b155642caefe3e598f545f558ecec3f"
     },
     {
       "path": "edition/2026-10/2026-10-fishing-flatty-classic-starts-friday-with-live-online-leaderboard.html",
       "bytes": 23656,
-      "sha256": "c768e628e801aca2ea0a65931bf387f7092bdb563e9d816533e6a967ca61a996"
+      "sha256": "b8ba934429848e856e3c347abcc6848e6364b7903defcfb6d4fa5ddff4691c11"
     },
     {
       "path": "edition/2026-10/2026-10-fishing-hobie-kayak-anglers-head-to-mallacoota-for-series-finale.html",
       "bytes": 24216,
-      "sha256": "a8b147081dc7087bd32bf34ac0e5aeaad14914a2f8ac7ff566f13543a9928c23"
+      "sha256": "41a51c2d60df4ec4b0426a8e6aa011e34f311e66881b8c5c9481714752b19b06"
     },
     {
       "path": "edition/2026-10/2026-10-fishing-joseph-gardner-takes-hobie-angler-of-the-year-after-mallacoo.html",
       "bytes": 23617,
-      "sha256": "f7da8ea4ccc3ddb8301d72bfeed20f90014c63d9c56c6b5ca2886c7fa2516f1e"
+      "sha256": "ed4ebc7047a8c8e3fb90203f179b3a04eccca795bd777595fd8572738f6f7b7b"
     },
     {
       "path": "edition/2026-10/2026-10-fishing-october-fishing-tips-for-mallacoota-s-lakes.html",
       "bytes": 23265,
-      "sha256": "67bfabb77c9f3b9e9af0113ee51a06bdc914b33c57b15915b7bdbedc0a22ccae"
+      "sha256": "e3873db86496aa8c31ee49821a78d67b3a3d16a9cdfc80080bfca873e1c9d218"
     },
     {
       "path": "edition/2026-10/2026-10-history-over-she-goes-a-logging-truck-near-nadgee.html",
       "bytes": 23815,
-      "sha256": "5254265208c56de4b75c04e062d4309062dd41b697d2576c2290fbbaa8219530"
+      "sha256": "1cef3a13fb804bb7c519f85e552df8df643b3226c6246d00976c0f99d50bc72f"
     },
     {
       "path": "edition/2026-10/2026-10-school-mallacoota-p-12-students-visit-parliament-house.html",
       "bytes": 23258,
-      "sha256": "c4fe966c3d92a115bfc9a07586ce3ffcc9bcf894653081a3518f581965d2e133"
+      "sha256": "17fafc28164aaff40a67ff0df312d84fb41cfef09edbd4bde0bba94ec5a015a2"
     },
     {
       "path": "edition/2026-11.html",
-      "bytes": 78305,
-      "sha256": "3782459403a0c7eee009be2639f39d84e8f3d68be31b672e461cde4ef34b3373"
+      "bytes": 78185,
+      "sha256": "7d06ec1d88c7ffa20eca00df3d94bea2e99ed6167072a386bca843f34e4fad9e"
     },
     {
       "path": "edition/2026-11/2026-11-community-167-bird-species-in-october-a-district-first-and-new-hooded-.html",
       "bytes": 22951,
-      "sha256": "f434d08d161165b72dc4731b0f663af9bb7b79774527d0eb31d7ec07c0fb8999"
+      "sha256": "806ed46082ee5f6eff6be0808ac31fc03e415e55b0b680617ffdae2e357f8fbc"
     },
     {
       "path": "edition/2026-11/2026-11-community-east-gippsland-and-bega-valley-councils-meet-in-mallacoota.html",
       "bytes": 23116,
-      "sha256": "1cc3c0fa3c5bb348b55838b131f528ae9dc80747d317f0a16fa006a4570080a6"
+      "sha256": "1f71f20a50ce4d39b58d5ffdf6648b4eed275ac38137532b4fe7f2a5de3e1497"
     },
     {
       "path": "edition/2026-11/2026-11-community-greencape-road-closed-for-bridge-repairs.html",
       "bytes": 23234,
-      "sha256": "3a84240487a261b2c2387ee9a7253cb7c7f046210d1412af4d9314db99f4a22b"
+      "sha256": "fa747f26eae071b454babc0ff6ce0b62da98eef41520511984bc91dc73c5d478"
     },
     {
       "path": "edition/2026-11/2026-11-community-wet-warm-october-128mm-of-rain-and-a-1-8-c-anomaly.html",
       "bytes": 24108,
-      "sha256": "d548028d67f9ad323109b0955037f63a7abf01f353cff5bec2c0c7f003f9a77a"
+      "sha256": "1c6927404dbeadab44625a7b377dfed57a19fbefc06fa0ddb78e39a4ade0103f"
     },
     {
       "path": "edition/2026-11/2026-11-fishing-big-pappy-wins-the-2026-mallacoota-flathead-challenge.html",
       "bytes": 22918,
-      "sha256": "c6e1e06e2ff2efe525f89244fe2f7dd4d8831f65aef21b7c1d26bdaadf4f1360"
+      "sha256": "c7c07de577307274417e398dd225b79e355f0dcdf5b35a6b4592baab2c4ada0a"
     },
     {
       "path": "edition/2026-11/2026-11-fishing-flathead-on-the-move-and-bream-biting-in-mallacoota-s-top-la.html",
       "bytes": 23706,
-      "sha256": "25064817c6adb1b84fea4860fa70488c853ab862920a8916492afca9d7bff2c7"
+      "sha256": "8f4da36ce3f1f1ca14c7dc124462e699e05a143329fc5927e4666d1f5939fdbb"
     },
     {
       "path": "edition/2026-11/2026-11-fishing-mallacoota-flatty-classic-top-10-leaderboard-nickbar-on-top.html",
       "bytes": 22813,
-      "sha256": "cc1dde33ed6a60e5011f21b1dc7936e2b9c74d569bbe1cee2ad7e9e44921d16d"
+      "sha256": "5b0ea0879f4254e19315c0be6d40ec1029674ccded756d12eec3ba4d534e37de"
     },
     {
       "path": "edition/2026-11/2026-11-fishing-reel-it-in-flathead-challenge-returns-to-mallacoota-13-15-no.html",
       "bytes": 23424,
-      "sha256": "51708fd89811fe192c92bf65f45a5ed3ab525f7ff81e526b7f23e31a4ce271dc"
+      "sha256": "8af244a247faa165e7e88b4a46c7d7a5e5a7fb1685e99e732a97a3a5372d7731"
     },
     {
       "path": "edition/2026-w36.html",
       "bytes": 107942,
-      "sha256": "fa5cd95e1682224af53700059bb66dc0d69cb3e59c610b5fe3ffc75397b3ab0c"
+      "sha256": "6d2fe340ae91399d88abca47f2fdb0bd258d0613a6f50e3a94f5c35fd0b69bec"
     },
     {
       "path": "edition/2026-w36/2026-w36-history-bringing-mallacoota-s-literary-history-to-life-henry-lawson-.html",
       "bytes": 26165,
-      "sha256": "b52dea9979d19a654cd70b7f9192b93850e14db7ae67c1971e2edebef95640dd"
+      "sha256": "3fc0879f500d0d3e37de9d9cf9d6088f5e2fe886baf34e9bf61711933d73b9ae"
     },
     {
       "path": "edition/2026-w36/2026-w36-history-frederick-and-helena-buckland-karbeethong-lodge.html",
       "bytes": 27326,
-      "sha256": "92525652488af3b756bf1954b6047946a065d4752db5ce557ebaa8c28dc03440"
+      "sha256": "caabf3f871831f173f6a5d3c687a71c584d673326b3bdd4ed9276e26e8274fca"
     },
     {
       "path": "edition/2026-w36/2026-w36-history-the-bar-henry-lawson-poem.html",
       "bytes": 24920,
-      "sha256": "58bdd1417ec71ec1f8444fffbb8a6fd3bcf27e13546b139152ce59b211ca802c"
+      "sha256": "187a09a7e39d4bae4d64ff6f80c035e09f083457902c4666e34e7d0a28fd1419"
     },
     {
       "path": "edition/2026-w36/w35-bdm-example.html",
       "bytes": 21888,
-      "sha256": "996e8d02319d7f17f7df78ed40b0c0de10f74ff14e7dea2588e221dcb5456e76"
+      "sha256": "417ad429f294828a394855353b3b4e78a59d3635bca0b8d369b55460d7296772"
     },
     {
       "path": "edition/2026-w36/w35-community-shirley-90.html",
       "bytes": 25027,
-      "sha256": "6d19379bb9f7a11bb49042ca4a6adcd90301885752559a78e7256d8b6913f650"
+      "sha256": "2d2e294ab5a36818967d185f24705e7d367eb4ffb7d5370f669f9697f96f5797"
     },
     {
       "path": "edition/2026-w36/w35-editorial.html",
       "bytes": 22072,
-      "sha256": "8be10f1e22fbcf5cb702dc1423bf42da9a1a1b4fdab23e119affb5d1047a39fd"
+      "sha256": "755042c7eb899978e9f9b3e1c9dfc8da868c850a2df1f43254f09ee8eb2ca4e5"
     },
     {
       "path": "edition/2026-w36/w35-local-frank-stokes.html",
       "bytes": 26435,
-      "sha256": "4671deafc6d24860a3ff51e10ba5dda15deb8ca4b0370dde4322628ac0a8262a"
+      "sha256": "5532253aa877496ce2105cdb5385f561f60a93c0ed9ff40cba8257a93ba1ffe5"
     },
     {
       "path": "edition/2026-w36/w35-notice-archive.html",
       "bytes": 22197,
-      "sha256": "0e73482b414c7a19b70d76559c51a37a767a59a8b30d1e1893a05b359b2ac239"
+      "sha256": "b7f1747bba7907b7583b2cfb72a69bda5cc36a545536fab3bede4d9c9cc478b0"
     },
     {
       "path": "edition/2026-w36/w35-notice-formatting.html",
       "bytes": 22613,
-      "sha256": "c25cb9ad50acf77e74560f32bfbcd09ae6f6c430e3631acea367a6e86fb634c9"
+      "sha256": "054aaac8acc8fd1e3ff8d94501c87c1981cbe4148bb27fbfd035461139203d98"
     },
     {
       "path": "edition/2026-w36/w36-classified-gardener.html",
       "bytes": 21904,
-      "sha256": "b66025752a5fb54f61da015e4dba38199e7ab31c7d3a3da14ecc2262448d5594"
+      "sha256": "36f8fbe940363c095894f209e3940eebc5a6aaedff0a5f472ba89d9f6e10eced"
     },
     {
       "path": "edition/2026-w36/w36-community-farewell-to-barbara.html",
       "bytes": 25387,
-      "sha256": "f2def0bd7da706fe5d007541b5dace9b2e9ef4fe3ed6289fdd14df9cc764487a"
+      "sha256": "02c4169fc8eb75165c13aca8c08d3426ae391ee23df899211022e1fb284d65d3"
     },
     {
       "path": "edition/2026-w36/w36-community-mallacoota-now.html",
       "bytes": 25007,
-      "sha256": "a43155e0906c4fdf433827968b65b4f00e17f1872790b02b655531f026fcdfeb"
+      "sha256": "91d3c1b98cd31e548a3869e27a4dab9850b2c6018f5db31b4c58b5e22c88c17d"
     },
     {
       "path": "edition/2026-w36/w36-notice-madra-survey.html",
       "bytes": 23306,
-      "sha256": "08daafae1aab8c8aa98ec6f5b6c70135c211d41cbeff1d4308a50a69c0d1e215"
+      "sha256": "dc5f86e08105072f02cf2c951ba4efd19c4c5fcf0bf4a4ae07b98354f78a0098"
     },
     {
       "path": "edition/2026-w36/w36-notice-mallacoota-from-the-air.html",
       "bytes": 22746,
-      "sha256": "fed7376e0db6abe7236941a8db1a345c31e9f79ec76334ff4fce4f9b7179813a"
+      "sha256": "45a6b40a3e1eeb05b0e9314d6e48d7182c26f4bc1fb5e17b730985764e8c7524"
     },
     {
       "path": "edition/2026-w36/w36-quote-of-the-week.html",
       "bytes": 22045,
-      "sha256": "40e25049223a85abc72575678faaafff1f057f5a068facd982c9a70329951550"
+      "sha256": "465e51140fa42228ba0b84285dae5e002315c73705d3ac049be7c783497d1501"
     },
     {
       "path": "editorial-policy.html",
       "bytes": 24047,
-      "sha256": "bd13c78fe9a7ef26e6e38d720e070d0ba91e71c9b5e6be7d1dd61c35d6083853"
+      "sha256": "f7f982d78b7581c3c4c301747727be776f2177098639bb20cc1adb8b14e12741"
     },
     {
       "path": "emergency.html",
-      "bytes": 21811,
-      "sha256": "ed9fb1bcde6401130accc013aba34477a748b35155ee6f9bcd606f48c09b367e"
+      "bytes": 22105,
+      "sha256": "19932190adbf37d4fa6b65239a3483b5b6629efdb594fe1c74817e62a96f36c9"
     },
     {
       "path": "favicon.ico",
@@ -592,8 +592,8 @@
     },
     {
       "path": "food.html",
-      "bytes": 70856,
-      "sha256": "011ad00031589ce35cdd8c36bacbb6e8350f986893d211375ec99568892c325d"
+      "bytes": 71094,
+      "sha256": "016615ce4005ad03b1704888d79d7627e96bebecc595bf39cf44cffcdffe7df9"
     },
     {
       "path": "images/ColinA.webp",
@@ -1793,667 +1793,667 @@
     {
       "path": "index.html",
       "bytes": 36108,
-      "sha256": "f3d10eb3f875fc3e063af822f9332c870359364e518ae856b3bdd929996fb08b"
+      "sha256": "c98794fb895e825ced1ae646f2b5990df3eb5283bcd200ee637b24da85c4eeea"
     },
     {
       "path": "listing/3mgb-wilderness-radio.html",
       "bytes": 25435,
-      "sha256": "0f6eeee34cd47fcdb8f9510450501666813dd650086bd8c37184b851e2c4ae5e"
+      "sha256": "1ab9a7cccd2a79972adf7e21ff105dd1cec6bfd4436c974360ee5503de3f82b0"
     },
     {
       "path": "listing/adobe-abodes.html",
       "bytes": 23868,
-      "sha256": "281111a0505cb78f7bdf8b0da074d5e725f9266d5e6a3ed0d0c7ff06bb216238"
+      "sha256": "5be309436d32d6a38cc7ee3f2296d00b0d75848c92c5cb627a051a286ed60483"
     },
     {
       "path": "listing/adobe-mudbrick-holiday-flats.html",
       "bytes": 24261,
-      "sha256": "2657deb648b8f99efc7810a7549547981f0d03de6a0c91b0c354727f7ebc98a3"
+      "sha256": "6f9308712af833ec3c734661aa17ee6b14d08d25e3f75e95e078ec1b818dc9ad"
     },
     {
       "path": "listing/alfs-pizza.html",
       "bytes": 23934,
-      "sha256": "96a8b2d184571cb50bd910e4821c56f3578ce51f014607f2d6e2c29fd1a39d46"
+      "sha256": "ad78be0a58ec4a50942d1302fcd24a8e7def98c828ed44fbf5c848877cf18dd5"
     },
     {
       "path": "listing/ambulance-victoria.html",
       "bytes": 24529,
-      "sha256": "eb1f5b08991c5674f1c81347c410634e89f281b44b867cb93848a61107f87868"
+      "sha256": "14e49c243b03e77a853590dba60bf5482dd2895ea43cc51181277c033318a2ce"
     },
     {
       "path": "listing/ampol-mallacoota.html",
       "bytes": 23979,
-      "sha256": "8394069d45fae15dd57c5a4599be93f8d7a486f1baec3b5c2250c3dc66298789"
+      "sha256": "0139d4d7550b4060636ab1f5171e3776a442e6237e561c918dc9163c3cb8be41"
     },
     {
       "path": "listing/ausnet-electricity-faults.html",
       "bytes": 23452,
-      "sha256": "6c8db5f0e41b9c337029e9fc8dd484bdfc346da3349f0dfa0671732ed6d9b697"
+      "sha256": "622fb00e8a0d02bc4f66a8998cd73ee8cc1bfabb7b0dbbced6fcd78a22028fde"
     },
     {
       "path": "listing/australian-volunteer-coast-guard-vf15.html",
       "bytes": 24760,
-      "sha256": "bb72b58ef6cd8e7ea44954a7ebe024b96ca2c71c23eff69f74b1c12cd8144212"
+      "sha256": "6198312f7d8950505edf84f0d9604b27e2e7deed9fd9b352aa75e4f3d81b4474"
     },
     {
       "path": "listing/awangralea-caravan-park.html",
       "bytes": 24201,
-      "sha256": "b62e3d3bfe898ee5dc3b40c64fe3f524ca0ee237655c5d87f3d1d0f7134dd9ea"
+      "sha256": "baf63cc591a8077f217817d2902edec56aa190eb7acc4c8fb87ab27fff7a41a1"
     },
     {
       "path": "listing/beachcomber-caravan-park.html",
       "bytes": 24310,
-      "sha256": "f8095cff7dda783f9500e71b36d4ba014704b52e92e6a01fdf4b4bde542628f1"
+      "sha256": "ff9289f7b26adbc8b23326a6fd80e99be3096463fb16be84782e21010dcf5036"
     },
     {
       "path": "listing/beanie-coffee-van.html",
       "bytes": 24357,
-      "sha256": "431064113957bc35454591b756ce4f2013ec56b406f82421ca17f64dc7f61dbf"
+      "sha256": "f5544625b596e67a57d8aa4a7a6ce987e656310716c164ce473b7e3ee21c0f01"
     },
     {
       "path": "listing/bega-valley-garage-doors.html",
       "bytes": 23923,
-      "sha256": "987a63d223d010adf7edf407e3d79e96dc3719ac8290c015684b05cc10a34101"
+      "sha256": "d2a59da7a5af62633ab3dd4363ece7ba4f954b049249034811878a774239f646"
     },
     {
       "path": "listing/bp-mallacoota.html",
       "bytes": 24677,
-      "sha256": "ce57f29158dd29a3076c961d80e3b17d6d3d815bdb4118d0e4925b6092a79eee"
+      "sha256": "ec7a39331fae33f4ce3ceff834e797ed61e67073881d8702f1152c5c1725881d"
     },
     {
       "path": "listing/bridge-cards-club.html",
       "bytes": 24584,
-      "sha256": "08e8f20e74bab140598323cbe0e9424460c800b4ee4faa62c9d2600b601f1d46"
+      "sha256": "7d9269d2e7cbda33d10b6bede6762aa0b649255d2576ab8f64d7011dadc1a5d7"
     },
     {
       "path": "listing/bruces-waterside-units.html",
       "bytes": 23980,
-      "sha256": "8117a938cd75bf8be026d32f4610c59362842774de5ddcb9cf9954b3d6d045a1"
+      "sha256": "3466bc0d071ebdc507de919c1f92dd6a850df8777770e3d0608820c58bf5e3ee"
     },
     {
       "path": "listing/buckland-jetty-boat-hire.html",
       "bytes": 24430,
-      "sha256": "cf1c75c510ddada622abc1e9279fd06d495ef70a29639d547726159f1374252e"
+      "sha256": "c2697c2150b468b482f4b3c7915d735cd8e5b6380b1691644fe14f12feca12bd"
     },
     {
       "path": "listing/bureau-of-meteorology.html",
       "bytes": 23011,
-      "sha256": "c8c45158d75d0e12627684b26f0072c80ebcf918f3a69bdd1cddd1626459cb8d"
+      "sha256": "687f105c0571a2254b9c59c2583faa9f8d777f320a76a429925da10e57743cfd"
     },
     {
       "path": "listing/cafe-54.html",
       "bytes": 23979,
-      "sha256": "86c14e9f51423c0ccfd0396659c607985f0e171e207ce99eb1012ae368137c04"
+      "sha256": "02009fd898b7a897c3609e1da3f1754b8adbcfaba8c193759740bc573c45538f"
     },
     {
       "path": "listing/cfa-mallacoota-fire-brigade.html",
       "bytes": 24191,
-      "sha256": "7531ff181e263e156be6911ee7cd03ddba41f45a3545fdf01935a3d9b7b1fe82"
+      "sha256": "ddff1d7d7188ccabb1199c66cd8ab924a0951ec65f1496247d9887d5f21b9672"
     },
     {
       "path": "listing/chirf.html",
       "bytes": 24505,
-      "sha256": "7fa42cc8f0e7d147f9742ab22c96481062be5713b521ffeb604d8e47a47073c9"
+      "sha256": "301b21d12fb65b93c850bc23a4ec92fabc77dd8a6841bd9744a3251da99aa2b3"
     },
     {
       "path": "listing/coffee-and-quiz.html",
       "bytes": 23439,
-      "sha256": "ff3f168fcee0881b691e0326dbab0ee090fab740a65682a89b5e8804c4a4ba2f"
+      "sha256": "a8f2fc1baef2d958de5b9c85ed7273de593e0c2c6a1088fdd8e28580d0d14495"
     },
     {
       "path": "listing/colin-dixon.html",
       "bytes": 25054,
-      "sha256": "efb5ad23309232601f356db87462e74edba7e1f33d015dd7d925a07c75cefc86"
+      "sha256": "7264d66547d8d1c251d89f8d382a055a736c003f449d7199201e083c13a415f7"
     },
     {
       "path": "listing/community-bank-mallacoota.html",
       "bytes": 24625,
-      "sha256": "6078d4d20743a0ff86f8c5de86e6fe80b84cbf3a8ea5483fbf3d3ef684dbaf68"
+      "sha256": "ddbce6c55a77c1aa1f974870e3b0a10fc6949e16fc189357b5dd65eeeb60f0a5"
     },
     {
       "path": "listing/eagle-view-stay.html",
       "bytes": 24291,
-      "sha256": "5399d9b4d6e9dcf7f37bd565ec512db96c4ac076f37076ff81ce5afe3707af5a"
+      "sha256": "c1f7b459b4f30621eb21b1dbf27210796487b950e6e60f89bc61e27d6aa74355"
     },
     {
       "path": "listing/east-gippsland-shire-council.html",
       "bytes": 25204,
-      "sha256": "198be85eb8413a2d0194fc42665b33042d2052b5c9891159b0b411dcbfcbf357"
+      "sha256": "1f0faaf8568dc5786a82acb2e112f2d062c9792d195f3104c994e461409cbbc4"
     },
     {
       "path": "listing/east-gippsland-water.html",
       "bytes": 23607,
-      "sha256": "d6e8ac682b56c067d07f29085ab8f86e0f688017fcc0dc7017c14c0d55ae22be"
+      "sha256": "e6878ab263e36d5a26e2b482f860638913a1ed5b2ca1f15fbc1a8fc2c873cc0d"
     },
     {
       "path": "listing/fably-photography.html",
       "bytes": 25050,
-      "sha256": "0012ad7f4d0fcc6885c1346edd4426ebad1544076fa82487a25d081d5b47d31d"
+      "sha256": "e619d41494042318e258c32c57c8bb857d9ee072963a68a84cb1478503a91960"
     },
     {
       "path": "listing/friends-of-mallacoota.html",
       "bytes": 24566,
-      "sha256": "1bcd9eec7d1f8351f066c82f33f07f1291d595b8c4ce33e4632edc75fecd5e55"
+      "sha256": "a916003bedd46d46d74f21ef2098616d72b9df167ef746f459c300d2517407dd"
     },
     {
       "path": "listing/gabo-island-lightstation.html",
       "bytes": 23438,
-      "sha256": "5801596e147bfb6eea23c12a6ffaa2846fcb9ef9445ceaf83e8c2a106e91cd13"
+      "sha256": "5ff3c90b5847db337974b4f226160d37fb9b1980f6e9af06698eb1760ac77aa8"
     },
     {
       "path": "listing/gabo-views.html",
       "bytes": 24205,
-      "sha256": "74c8510b4214ccc3f28f80d4b4c11d2517dabf090c0cd61823e8b8e12fc464bd"
+      "sha256": "0b0e891a70e80f8f0148d4ff6dbed8e600fc8557c1e1490fbd796fd6049eb21e"
     },
     {
       "path": "listing/genoa-campground.html",
       "bytes": 23225,
-      "sha256": "af476084e0a2dd51cc614de7cfdf206c81d205627f44ec101ba49e6c2ca9105f"
+      "sha256": "85b2e4e43ae4a598256ac09ef07dbf63e2ffb68d6ce1e4bc9f710a235568cf96"
     },
     {
       "path": "listing/gipsy-point-lodge-cafe-restaurant.html",
       "bytes": 24388,
-      "sha256": "734116839f508958c7fb4830f4f5a7e387ccea5696b1266701303e912f67c6b6"
+      "sha256": "7f3ff9eea994dd14f69846e10425aad4d82cda91019dd850d15beba28aaee328"
     },
     {
       "path": "listing/gipsy-point-lodge.html",
       "bytes": 24493,
-      "sha256": "8bce074ec9aa097dfd867e272276f4bf0191c9d1c857eea8eaed1f9627c5bde6"
+      "sha256": "b47353219ffe8cd451c4fdbbd6307df16a956a6f33ffbbffc90f1e11403c59b0"
     },
     {
       "path": "listing/gowings-of-mallacoota-holiday-units.html",
       "bytes": 24505,
-      "sha256": "be1be5190d61221130b096142282343a8bce58f38c1d84636564f1b6adf3f31e"
+      "sha256": "689ffb5479dd01001ab6a96a22039a9d4f4f6bf4553f40ed2b2049351c497e77"
     },
     {
       "path": "listing/hammond-properties.html",
       "bytes": 23810,
-      "sha256": "58425e28ef162591565c1d54252548360b29053d56da5c3f41fbb2ef5b13a921"
+      "sha256": "33b9262c10eed5ed800b639c5ffaff7c2def4089d958037e52e35bf39667551b"
     },
     {
       "path": "listing/harbour-lights-holiday-flats.html",
       "bytes": 24736,
-      "sha256": "ec7b98afd45c6ae1030fd07074c7569855a2a5545524767bb84575dc7281bb12"
+      "sha256": "98dc8ca24fb10a5f2dc808877ef52ad3f16097c328c0efde599641282c1cb0ed"
     },
     {
       "path": "listing/iga-local-grocer-mallacoota.html",
       "bytes": 24814,
-      "sha256": "2a8d52d4a6165135bb7770d43b1586346bf26298b8c6815049084d615b7bb578"
+      "sha256": "2f4035b6403328d275a805584013644c3c97e80ce021ab253a9ee6993421d39e"
     },
     {
       "path": "listing/karbeethong-lodge.html",
       "bytes": 25066,
-      "sha256": "1b5edc4b6dcd842af969272bfaa426307f7f2ba999d340f8ec649b7023ddb752"
+      "sha256": "211fba26e57b03fb59514ee62f78727b7068926bc0f4328c65e003dbfcbee335"
     },
     {
       "path": "listing/kelpys-seafood.html",
       "bytes": 23737,
-      "sha256": "12a51f5929a2affdd386354bda4203c1c8d93c3257314af77cd63056a3a7f84f"
+      "sha256": "aeca2b7435a92dee824e971c9de6c270037f5fbf15d1624733b6f57e0901f36f"
     },
     {
       "path": "listing/lakeside-at-mallacoota.html",
       "bytes": 24077,
-      "sha256": "82dd0bd837dfcdd4dd7441e2acc90490e9939fa3f137acd25b81dc05836ea228"
+      "sha256": "1c3d4dbe51aa4aee6160d98a57c481165b3183f9f616c11fe6b005429eb98940"
     },
     {
       "path": "listing/larrys-coffee-van.html",
       "bytes": 23493,
-      "sha256": "8f4ed297e5e84f8f018c0529078ad51e1c9a0e9cb19731aeee6df5fd449f6692"
+      "sha256": "7c184e9b498182c6a33686bd7609236104287a4456e48751fe456bc077541ce2"
     },
     {
       "path": "listing/lees-pizza-take-away.html",
       "bytes": 24340,
-      "sha256": "eee5bc594db66d290dadbb6b6b3efa0c7ec40b0f2f6d76ecf9aefba3df3faab3"
+      "sha256": "eac9ec8af48efa2870be93c6e55fb2ad5fbe774d2cc8837b1117c7574f7a90fc"
     },
     {
       "path": "listing/lees-road-holiday-unit.html",
       "bytes": 23418,
-      "sha256": "42f808d044f19bd89d4006579ae5cc714845d1fcacc68f6b3918b5ed5a8321ef"
+      "sha256": "51daa9e7d7f68f4778d74da118be0dc6d83b593732665d8ed727a66402ef77e2"
     },
     {
       "path": "listing/lin-cottage.html",
       "bytes": 24597,
-      "sha256": "95db9495c44276e979f654c1c0b085742965856fa8d753b51ea5c7c521e93489"
+      "sha256": "62dbac032c816a802bf6c3264a96f26805fd61870883c3e203adc0c22589d853"
     },
     {
       "path": "listing/lions-club-of-mallacoota-and-district.html",
       "bytes": 24856,
-      "sha256": "e0149fba59c98036ae9c474c63346e08da45db7d375a07008656d07f59ec835b"
+      "sha256": "da15756c6587216e68e0ca426ba0575d1f7a407a7ef672ad8c2cdc3d5a646a37"
     },
     {
       "path": "listing/lucys-chinese-restaurant.html",
-      "bytes": 24432,
-      "sha256": "29ed3daaa868bd824b4fdd3c398978792bbe9faace69aa5e77f5ce3d63d00125"
+      "bytes": 42716,
+      "sha256": "71b88ba9980f978c54ce98aa0bae68315fac1663281558703055aece2359f291"
     },
     {
       "path": "listing/lyrebird-cottage.html",
       "bytes": 23209,
-      "sha256": "55e40c74fd9553a52e4a55076f7186e300dcf51ebc7297242e91552d25b3714a"
+      "sha256": "8a306ef59bd9bb24a8f8b2a8a4edd6b78ee831eb7edd1a89901b69c21890bffb"
     },
     {
       "path": "listing/madra.html",
       "bytes": 24391,
-      "sha256": "4fbf0eb3a07c88b82a8bb0646477bc1ebf0b85ab23900abf97c4e2a830415e29"
+      "sha256": "9ff9a65d3e1ad3aa678e189210a0a07533467856a589a4fa7ccf6515d392dc41"
     },
     {
       "path": "listing/mallacoota-airport.html",
       "bytes": 24256,
-      "sha256": "6ef3dc9699ecaa9b81ca9719172cae1c093b029041b5483f9fcbe7e557754825"
+      "sha256": "e76462e4d5548089fa238237f0878a21d5cc074073d7e2cfdaa6c42d04f6eb78"
     },
     {
       "path": "listing/mallacoota-and-district-angling-club.html",
       "bytes": 25042,
-      "sha256": "378aeb468a79ee3fcc23990a53dc6a3bb2bd2647597353ba2e25da801f720cf4"
+      "sha256": "1f5c1106e80b0c005813e3d882ec6444582d8e8804df0c9940ea1c8530986f94"
     },
     {
       "path": "listing/mallacoota-and-district-car-and-bike-club.html",
       "bytes": 24313,
-      "sha256": "a87926736645f8855852e4512fd4b045898d26ce3be2741483809af9b765c162"
+      "sha256": "75e4c19a8ba7d114b12a2a81932a49efa0f4310d874d3d7a171881eded1fb930"
     },
     {
       "path": "listing/mallacoota-and-district-historical-society.html",
       "bytes": 25280,
-      "sha256": "5f42abcfb9dc70ec84606cd7dc860d1c98a362e8c86ac46f4a11dcb3310ecdc3"
+      "sha256": "4a91faa6d5f2589b0c6d85f602358862d7e8db404ef347e91a6f24c1f33588ba"
     },
     {
       "path": "listing/mallacoota-and-district-kids.html",
       "bytes": 24099,
-      "sha256": "7419097d6d76f6afa626039e9c5950fcc8026efbeb588a641af9adba4fb0002a"
+      "sha256": "52a7f0a7094c3e28b5587ee315e64053bfae3266afc9a5f78f681a85ff9868b5"
     },
     {
       "path": "listing/mallacoota-and-district-tool-library-madtl.html",
       "bytes": 26125,
-      "sha256": "bc05ff389366b771c333c9b21c423f25106b45328ccd7e55e476d8faaed136e7"
+      "sha256": "82a888b00304711693c2d3e6740779d987ab946378b9decc51138aae0314105e"
     },
     {
       "path": "listing/mallacoota-arts-council.html",
       "bytes": 25048,
-      "sha256": "9228014c971fb7b3a64f42a40343aa61e3d26bde9e5c8a1be5cd1633ffec5df6"
+      "sha256": "32f2a88079e1e1b43716d2853b40e933be6f579506c821914265af3370c60ecf"
     },
     {
       "path": "listing/mallacoota-automotive-and-towing.html",
       "bytes": 24331,
-      "sha256": "a432332d7cbf858d8af0ddf02fb7716e9169bd403c391405a36ef6f335b34232"
+      "sha256": "8548b04f974fe89b78eada8312ae75aeae8ba22d8c6c425a35ce0601c68a9229"
     },
     {
       "path": "listing/mallacoota-bakery.html",
       "bytes": 24325,
-      "sha256": "9dc4b955947ac6f987e903096f89cfc0d5aa32b7845b6fe19f75ca07898b1e88"
+      "sha256": "6c44945560c79a3c4377cc169179322268b55e7e655b51f3b8b480af91fb45d3"
     },
     {
       "path": "listing/mallacoota-beach-houses.html",
       "bytes": 23313,
-      "sha256": "d479ba33409e6cc18621ce05564953a3f3d748f18e59a660827dc0d87cb82f2b"
+      "sha256": "3d2c04e527bd586ed6d1a403c146b678846030412a761541df8b86683081b1ae"
     },
     {
       "path": "listing/mallacoota-boardriders.html",
       "bytes": 23906,
-      "sha256": "1eb2b2907bf16520217543a8dae6003b957c3c5a9274652ee4765b1859f7e6c2"
+      "sha256": "8317d360cfc3ff278a04b81682fa2a3d9122403ef8e19f812fbad6b92fa01684"
     },
     {
       "path": "listing/mallacoota-cemetery.html",
       "bytes": 24666,
-      "sha256": "26868fbc8bd25858d105683c7408c557ee8dea5a6579daa1aa1563cc4de954bb"
+      "sha256": "063da8f01b1e738776427345e5f5df14ff8b88726f8e530bfd4d7fb27ed5ca97"
     },
     {
       "path": "listing/mallacoota-community-bookshop.html",
       "bytes": 24109,
-      "sha256": "684ef7dbc329936469c1e10c94b6eef400015125113dffab32d82665ac8414be"
+      "sha256": "8bf5e2884a83cb38e60aadd3b487a6bc71b972f20a11f4041394bbdf6d359786"
     },
     {
       "path": "listing/mallacoota-community-opportunity-shop.html",
       "bytes": 25558,
-      "sha256": "6cb9d937465d59fdbb4584208b4edc17b5f7013bef0e96537a2e798281b7ccb4"
+      "sha256": "7ba9753bc313ac4bde077f90809fa1a899bc570917d1fa653788c581514ae827"
     },
     {
       "path": "listing/mallacoota-district-business-and-tourism-association-mdbta.html",
       "bytes": 24242,
-      "sha256": "ffe1d45531f31b72232fe206777c8ae5a4c12868c816d59ad678cda3dc5b7ba2"
+      "sha256": "31619e4d764534b8f5e189edd0c914ef687da86fcebc8253d3fdb47c0e69c2c1"
     },
     {
       "path": "listing/mallacoota-district-health-and-support-service.html",
       "bytes": 26010,
-      "sha256": "0422b8bc6d42261ea62ee50488120de8c6e2fe2236520c292e589853b68c2a48"
+      "sha256": "d33ce3173c5aa95c61cc76a30a74f44b275ef3878f450d6e1e27bf96549fe6de"
     },
     {
       "path": "listing/mallacoota-district-senior-citizens-club.html",
       "bytes": 24204,
-      "sha256": "03c8d3cbe2a7e4cdbbda6dc8b66091038550b66dc1b41712d8b2c9a39a24145f"
+      "sha256": "35fed03542ee9c74a568d89fe8dd21fdc27933ed7f99ef1c1a368d24e4b8dcfe"
     },
     {
       "path": "listing/mallacoota-ev-charging.html",
       "bytes": 24247,
-      "sha256": "ab98459b3b20216fced270a925b1c783d2d60106e552cfac192324a021eb48ee"
+      "sha256": "320a928ff96469d04afb64e40d42e08ecac79d6065c444cb2db8b4250f1934eb"
     },
     {
       "path": "listing/mallacoota-events.html",
       "bytes": 23893,
-      "sha256": "65e2a732cb9ea6213800413afa88b75ca770db7b39d1efe7d363a6cb772c9e8c"
+      "sha256": "6bac89edb76c88eb21248272836ac8a50963b210bfac89519f666be2a8fdde84"
     },
     {
       "path": "listing/mallacoota-food-chariot.html",
       "bytes": 27558,
-      "sha256": "a2028f042e10a5835c91fbed5ff6b76ec120d2bdbed2b286b501f74e850841b5"
+      "sha256": "a3764eed235148b765672ac05db8356fad7589ea601f6d1310259c91c4d8b80e"
     },
     {
       "path": "listing/mallacoota-foodworks.html",
       "bytes": 25150,
-      "sha256": "4b338ba4f236c6256a43858d004598c2c62e66062220c3ce65699fad3a582416"
+      "sha256": "c451d13954653fbc3d92511723d6c5e4cf109962e4d3f8f02b182022e22682cc"
     },
     {
       "path": "listing/mallacoota-foreshore-holiday-park.html",
       "bytes": 24682,
-      "sha256": "ea30d1236bfb9e87a07840b2f7970c7b1152f4ea31c5dc63e54810bcc4865b22"
+      "sha256": "563e09a56b652584b88cb46d63e1b993522b4696d0d475ada87aaa1c2810dfeb"
     },
     {
       "path": "listing/mallacoota-golf-and-country-club.html",
       "bytes": 25673,
-      "sha256": "c09a19172194a07d334a44c8158c3b0abfe447bd204056d79461dce1401c5db0"
+      "sha256": "8cb2e52586142dfb8cffa535444a24188a82e9969d9ae3ec3c8c282b9d4896ca"
     },
     {
       "path": "listing/mallacoota-golf-club-bistro.html",
       "bytes": 24755,
-      "sha256": "e072d23774ed72676db77cfbfb1d76f5336fc8dfbf21a32c38c786ba82763916"
+      "sha256": "b3502808574126ad2db439b1f3d92f078df1576b66fd681be7a85549e41b50a8"
     },
     {
       "path": "listing/mallacoota-gun-club.html",
       "bytes": 24041,
-      "sha256": "3c2bb624ef9bf51d16ab1ecdbc93c62e70377ea10879d7a7132e8de91fff7636"
+      "sha256": "adaf9e8fc7e15fcede6d854c19f05f6f5deb006ab8f908704958adcd2b765a07"
     },
     {
       "path": "listing/mallacoota-halls-and-recreation-community-precinct-gum.html",
       "bytes": 26636,
-      "sha256": "8a64748487223c692dd7761424b0c956bf0d4b513273d1f99fdcc006db03a6b2"
+      "sha256": "a1f2629244ece457c3d88f132ba8f238c5155ab9855577b73166637520435dba"
     },
     {
       "path": "listing/mallacoota-hireboats.html",
       "bytes": 24229,
-      "sha256": "ca9b48435d48fa96b3a57845758c0218be37b36d795cec4691fe723144e5aca2"
+      "sha256": "47df6dd8df6b7732834f4c569ff91950b8a70f96333d8416601840a454bde107"
     },
     {
       "path": "listing/mallacoota-hotel-motel-bistro.html",
       "bytes": 26080,
-      "sha256": "0ebd27a5f17d6e62509a1520b7f1e420dd743817d6054353535b7dfc6bcd6494"
+      "sha256": "1a7f0955e4778474d85b65a7d9451b8648bc670949351e6c801f381fc0ba29b4"
     },
     {
       "path": "listing/mallacoota-inlet-aged-care-miac.html",
       "bytes": 24238,
-      "sha256": "1d6aa31ee86bfbb062ba8d2e5ac58aecb830338e1fcdce35c4e5b5f339885b07"
+      "sha256": "a23e0f02d1a7fc760ef19ed20f30caf2e73f0cfc04fe8569900125cbc3a2d595"
     },
     {
       "path": "listing/mallacoota-inlet-bowling-club.html",
       "bytes": 25237,
-      "sha256": "7dc84caec4c90ff0f9066786c197ace663dd567f05926d92dcdc9c8dcdad1106"
+      "sha256": "02e6f88568f66169db79d1cc2c210fd643442204a027ef5d2c148eaabb629f1e"
     },
     {
       "path": "listing/mallacoota-laundromat.html",
       "bytes": 23707,
-      "sha256": "cc35dcfca387138784c16b24af2dd5221bc6c6c642b8dca1563cfd678ca4c213"
+      "sha256": "862f597eaf1c2323f06355b0e78dbd20d0ac487729585b98d0a1d8d3917bee44"
     },
     {
       "path": "listing/mallacoota-lions-park-playground.html",
       "bytes": 25197,
-      "sha256": "33ae938554c5fc6b22c3d4fb5e331687197eef7801700b3159815c186f268971"
+      "sha256": "83ad0b4b524d091775f80dcb22017cdc46bdffe4f16983f5d991aec9a037e9d7"
     },
     {
       "path": "listing/mallacoota-log-cabins.html",
       "bytes": 23248,
-      "sha256": "edee87bb2e86fda67096edfa16da73eb593aee41be190701ca260c5ff7f4998d"
+      "sha256": "309d6778d7f7d18f0567a4f31d80c4f69b3da432eb84b4109acd66976ceaeb20"
     },
     {
       "path": "listing/mallacoota-lpo.html",
       "bytes": 24772,
-      "sha256": "8ef17872c10e92ada0d3944154d24c95f523439a975454103169d819680807f6"
+      "sha256": "c52a69ee3cb23a97a9402b00e938464078b4c259d5c781ef27cbb78c175f856d"
     },
     {
       "path": "listing/mallacoota-marine-search-and-rescue.html",
       "bytes": 24830,
-      "sha256": "512d8ca2721b712296009f45d6513b5492a82333769f17f5a181edbead1f2091"
+      "sha256": "3e7867f7fb16c6e99ad08ae68f952d4f19de76e8065a652cfe287243888d2d1c"
     },
     {
       "path": "listing/mallacoota-meats.html",
       "bytes": 23940,
-      "sha256": "a8393f7487eb5d17141f971d88814e35637dae26684f360454f1b425e4b16db0"
+      "sha256": "fd278b7b31f18772f5aacec61d59dba23e3c72f66f5e66e2bd407b4137ee0ab6"
     },
     {
       "path": "listing/mallacoota-medical-centre.html",
       "bytes": 23993,
-      "sha256": "19f6e45b7524ac6261289bea899e1900efe32eb19b51a17d711f35d9a77823bb"
+      "sha256": "e3bd0e5b10e2f65f347d1c02869655d7addcb311a69212b7117ebea7ffbb197b"
     },
     {
       "path": "listing/mallacoota-mens-shed.html",
       "bytes": 25729,
-      "sha256": "f57cc71206c90e36b1eb897820f11b11076378e4c51e06e3b83efc07f3085610"
+      "sha256": "fc8960c6d59313d3caa000699ed5f40cebe41c6f53405ac1b9d74488517c2ed0"
     },
     {
       "path": "listing/mallacoota-p-12-college.html",
       "bytes": 23843,
-      "sha256": "7146df144528d359328c33e8bbfbd7156580140900fcca8debf5ea1b4c3c8665"
+      "sha256": "61ee1c58662407290bd921603aa038b04e1c30cc49689b6228bc7930017d3635"
     },
     {
       "path": "listing/mallacoota-park-toilet-block.html",
       "bytes": 23689,
-      "sha256": "4ed59d896d5f2985a3b6806fcd249ede6930270c27b80c1defb49948ab07b006"
+      "sha256": "c086b473717e291b6aa65d4fcb3b3cd6d933f8216facbdd2a97a74cc00be10c2"
     },
     {
       "path": "listing/mallacoota-pharmacy.html",
       "bytes": 24427,
-      "sha256": "dba17efdb99378435529857e40a03b0b4eec4870654f7778d8324f9de700c781"
+      "sha256": "3880b191b8e4cbbba41181f16b7c1d32a305a1a5f26205668f1f228ee14de9ce"
     },
     {
       "path": "listing/mallacoota-police-station.html",
       "bytes": 23956,
-      "sha256": "927a8bbbd3e5766cfb95cb4c4e626d875f57b3cd17ef13f284f7037595a63a64"
+      "sha256": "2506b669bce3e8e2bf255c1e402f1e102a23738089b43fab6570981f8e4eab86"
     },
     {
       "path": "listing/mallacoota-pony-club.html",
       "bytes": 24467,
-      "sha256": "be0e687646f0ad3c3a47311b9ef6dfc4ff553b2b20f2a414ddf47aae84891cef"
+      "sha256": "da47e79c630923cd49323487aee697cd9fb78d884ca0b7fe73599ed5f23e347b"
     },
     {
       "path": "listing/mallacoota-progress-association-mpa.html",
       "bytes": 24288,
-      "sha256": "8fef3a51a934de648c3c9654707ebe1d053e4875b1a3b501dd4349cb5e2fcd7b"
+      "sha256": "7a5a6f91035ef91cf0596dd70d77b6c10517094ff19084474523c6678d23d163"
     },
     {
       "path": "listing/mallacoota-real-estate-holiday-rentals.html",
       "bytes": 23827,
-      "sha256": "0702a7e85700c6ffe0fd7d17ff60fc4cd6b1d49d37ec5cc8efb5dbcf5b3eee5a"
+      "sha256": "b837732f6f21056eec36c4783e4d66282521fc8b51101293ef7a00c575f05fd4"
     },
     {
       "path": "listing/mallacoota-rsl-bunker-museum.html",
       "bytes": 24812,
-      "sha256": "a46d739a325cdb8f2770fd0026a13f5f3ef3013866d6fa3e48e46bb0bcceb67a"
+      "sha256": "86d7a08bd43f7d4a97be042412b48910be0f5ef782eabb83bca02cc8fe127834"
     },
     {
       "path": "listing/mallacoota-sea-eagles-dragon-boat-club.html",
       "bytes": 24390,
-      "sha256": "f84a86563cef6c1bb0b58d4de06b77a74cd9588524ca85b803656ccf71e9e1ff"
+      "sha256": "9e6d43dbb92bc2c8772f5548a963ee8f8149880dcdc83a4d958494eb28d93518"
     },
     {
       "path": "listing/mallacoota-service-centre-and-library.html",
       "bytes": 24968,
-      "sha256": "f781ba8fece7730f1a8245e19f00812ec62b5e2943f458e1bd3be5e7518cc1d1"
+      "sha256": "3dbc690c525cf4258e25a216809d0325aac78114259db97ad6dc4c421c22673d"
     },
     {
       "path": "listing/mallacoota-skatepark.html",
       "bytes": 24770,
-      "sha256": "e84e3f413b6cf3e177a71837abc6a40bc5eec433aeff71eb85a1a3c419f63e3c"
+      "sha256": "27e0a7408430af707e6c14a4503a3af005259df2493c3bce8f531105d6245d1d"
     },
     {
       "path": "listing/mallacoota-soccer-club.html",
       "bytes": 23676,
-      "sha256": "bd5398cf4f8ebf7be51a2e4f4ad660c5a83392410a573e3940cc40246edc5ee1"
+      "sha256": "3ab41b42d1e7b7da296985d49829933e182e9398385a3a8d8a1cf684d13d84f3"
     },
     {
       "path": "listing/mallacoota-surf-lifesaving-club.html",
       "bytes": 24731,
-      "sha256": "00c6b05a9e509fd209172dc4378f3fe0e4295abb065b1f973fdc1a8d816a7831"
+      "sha256": "9e411e51d8cb782f38f06ba436ec69861cec0ddeb560bd11db9f34fa48997bf1"
     },
     {
       "path": "listing/mallacoota-surf-shack.html",
       "bytes": 24891,
-      "sha256": "954e9b44f9e316e175edff7b688c92bfe2b3212d5eed9355552bfe4d1bb3194f"
+      "sha256": "f04e67e01bdc16cf9ca798e8eb6ba19d05cc0ab471bbef469ec76ad38b1b0b86"
     },
     {
       "path": "listing/mallacoota-tennis-club.html",
       "bytes": 24199,
-      "sha256": "0c60589bf248b29629bb297fe5132c5ad59551785b427fa66ce7cf945550f32c"
+      "sha256": "c878a242c4d6470896d49a8809e80d89ec9c15fc925417ddb11db8add7d680f8"
     },
     {
       "path": "listing/mallacoota-transfer-station.html",
       "bytes": 25163,
-      "sha256": "a896671f65840232923ae4e1fefecbcbb5849cbbbfe80f5afb1af124a2ef120a"
+      "sha256": "d4d5c975329cb6a8f00ab42f7161db519c1890824ad6f178114da28890b09af2"
     },
     {
       "path": "listing/mallacoota-visitor-information.html",
       "bytes": 25560,
-      "sha256": "6d1eb5fbd2d29ae075cb19fecf0a20e021816823df90ec86752c962396fccf12"
+      "sha256": "8ef5d5633c7f5c99f42ce73bf93e46d49034feb2a6144f2a66cb0fa8b3c9e3c7"
     },
     {
       "path": "listing/mallacoota-volunteer-fire-fighters-fund.html",
       "bytes": 24539,
-      "sha256": "29d42b34f65518f94466c785996d17a8d3ed7610ba5d0731979a59fa9ed70c74"
+      "sha256": "1bc49b4ca788201fd8e2e87c6c6f22d627d9610a235256bb782d25ec234eb69d"
     },
     {
       "path": "listing/mallacoota-youth-and-sports-club.html",
       "bytes": 25931,
-      "sha256": "492c857219dbdde86b4613cb8a2a117a03adcc3cb237ec20c9b76fad40063150"
+      "sha256": "6ffdbdeb862e055bd001c9f0040635aa324a30fdf09802700ef082409f4637b5"
     },
     {
       "path": "listing/mapa-pearls.html",
       "bytes": 23054,
-      "sha256": "a1e4453a5d3d6db183032f2176057d11e756fded5faf7f0cf3c88502f6fa9080"
+      "sha256": "2c5fd399f7a625b31381964c79090dad07c4992b947e37b0106e7406333858ef"
     },
     {
       "path": "listing/morning-melodies.html",
       "bytes": 24254,
-      "sha256": "40983a8a070919d781369082a22925469f9757af8b7e1e2195e32329846d5584"
+      "sha256": "d351db1685f85688e4c13adad995a28561aba08d9d792ecc6e8f75b2d8e684ae"
     },
     {
       "path": "listing/mudbrick-hall.html",
       "bytes": 25062,
-      "sha256": "9a1abed6ebe1cea9d2fbbb01271916de2625424a4779d108d38f2283ab18f1dc"
+      "sha256": "e703da9ffbf52782db649990eb9493e867c7368ea29e622af53bc842047b755c"
     },
     {
       "path": "listing/mv-loch-ard-dale-winward.html",
       "bytes": 24123,
-      "sha256": "68c75e25e2f1bc3f6610fa7494412169f4461a50194c6d274862efc3055a7fbc"
+      "sha256": "6e9f861cc0d839d12d691c7c82d0d6180c375dc80c6951bca18900da013e66ed"
     },
     {
       "path": "listing/origami-coffee.html",
       "bytes": 23928,
-      "sha256": "c59c6d32de642f8bff96aab4327373c8a08b897f31aeffc5df59d7856bfc0973"
+      "sha256": "30aaf06b9b38c6a3b32a164a3437b65735d21f782f2e4e7f6eee9adbfa0a4b5a"
     },
     {
       "path": "listing/parks-victoria-croajingolong.html",
       "bytes": 24104,
-      "sha256": "fb1d3d525b3af88a3a0a35ad880821ab83de398233ec3b76f39bb72cef72d356"
+      "sha256": "7692119484890abe57834e5f23b9389fbe422d8613cfcf0ea5c90de0e0140430"
     },
     {
       "path": "listing/pizza-lunch.html",
       "bytes": 24379,
-      "sha256": "48a3a5ec7ef9c82ad828cd959ec6c9f549f31fcddca8c0219d3f7573440d2820"
+      "sha256": "1fee7e0a172a194d9a4fb75779b36801334cfe76a9755ca457b58c8d4db1c1f2"
     },
     {
       "path": "listing/riverbed-on-the-water.html",
       "bytes": 22989,
-      "sha256": "679b20d92df7e8c9e3ac3205b1a01c0a3d4e75cc1b582bced4d5f5bcaf571182"
+      "sha256": "586ad55e01a478703c2fcddef5e44b559bee811e0f8c270944c6a17699dab912"
     },
     {
       "path": "listing/salt-home-living.html",
       "bytes": 24321,
-      "sha256": "e0112dda82df1f46b715b14d28c13043219a81560f6fe58704bb4c83996f7263"
+      "sha256": "5082b3a3694f9da5a41c180aec906628c4c3abb261393c8f3423e14c13042b28"
     },
     {
       "path": "listing/scallywags-seafood-winebar.html",
       "bytes": 24420,
-      "sha256": "6d7138c595f0b5be725ba8f28f6a43e2a013464b69ddbc83a18ffafc7a0c7254"
+      "sha256": "a14d22c92a62b0d0dd7336cd3c959ca1ba6bf54710e307492198d05347166ee5"
     },
     {
       "path": "listing/shady-gully-caravan-park.html",
       "bytes": 24165,
-      "sha256": "eb821048e9b0740fac16338204eccfd33b416a52b1f88d507739ce096f4422bb"
+      "sha256": "496371a2c768ecf42cc856766d739ccb6a17f53eee9ca43d56444d599f629d46"
     },
     {
       "path": "listing/shipwreck-creek-campground.html",
       "bytes": 23554,
-      "sha256": "d5e143f4f2294e76ed15b7fdca97fa14e4d7d839405d9c034d6dadd596abf160"
+      "sha256": "c457bcee3ed8cdcd89f7e2368744946570cea7a70516db5b3390b4ebd818c72e"
     },
     {
       "path": "listing/silver-bream-motel-flats.html",
       "bytes": 23981,
-      "sha256": "8c975990ab4977d3925063ff247118a1e511a14311ec8e485168eb77e464f830"
+      "sha256": "5903042b613d81c3f82ab9fadf8639d63cdfd76fc3c51c8ca804e4fa3ef4273b"
     },
     {
       "path": "listing/south-eastern-home-hardware.html",
       "bytes": 24753,
-      "sha256": "625f8213f0ff844acee26154f7346dd22094db2a78c5ff8d443b601ce2ad1bc3"
+      "sha256": "4f96bde3d60546c61ae2c28919fa9db2308ea3cef81aa869699532b91b23af59"
     },
     {
       "path": "listing/st-peters-mallacoota.html",
       "bytes": 25580,
-      "sha256": "7a8174146b01c25170c8df6644fa9e846f315f950e52839dad1c19d45f9af99b"
+      "sha256": "0a92ad827459cbe75e6c2a068334ace7565c205ad189d6729e9afe6200a9ded7"
     },
     {
       "path": "listing/st-peters-op-shop.html",
       "bytes": 25252,
-      "sha256": "ebac05968e8c7d63210ec1ac57fa7d18175bec9ca2e5388b5b43ec4c8cac8c62"
+      "sha256": "dff646060674e25c489f5f291b9a428e8935b5fa97641a5d334a27eff6a15e81"
     },
     {
       "path": "listing/sues-bribes.html",
       "bytes": 25669,
-      "sha256": "8455872e65529059914f5a464aa61ef13f5050750d1dd77e10b79dd3c236962a"
+      "sha256": "b641ac19a80f6bc024e599c5c39876285d7d6d0633d3c1cd180e5c32661d52cf"
     },
     {
       "path": "listing/sundayss.html",
       "bytes": 23971,
-      "sha256": "4571fb1466a19789b55b559abe5bf18e9ced48818680c4e1dd2cd3dcaddb67d3"
+      "sha256": "13390ecd470699ec9838ac12eb9542d1fbc9d4ad85bf6a4622a400d4ae35b133"
     },
     {
       "path": "listing/surf-shack-mini-golf.html",
       "bytes": 24228,
-      "sha256": "df4b4fbf4b1f92bc08dbf0ed32350814c76971e69f00e8cec7b3e4f098df117f"
+      "sha256": "261257c7a638664434c9d0381d902880fcd5a39285867c89c7df1679000fc8ed"
     },
     {
       "path": "listing/the-mallacoota-sanctuary-youth-group.html",
       "bytes": 24323,
-      "sha256": "e51e6c9e6d84e1945d46502eb857635ae2b1a80d63e9033b8d0590eef94f1295"
+      "sha256": "f2af2c7561b0e6444f510e3e6b85c454252ec528af0bf7cefb0ee240e5ace2f7"
     },
     {
       "path": "listing/the-wave-oasis-self-contained-b-and-b.html",
       "bytes": 24708,
-      "sha256": "d82c244fc5861b1e69f40467d93d1b9244741b914feb58494a4903bb2fd05277"
+      "sha256": "32c0f16f18c84f5491ccc351ad6c44417b066e67647499b049625c09952833b2"
     },
     {
       "path": "listing/the-wilderness-collective.html",
       "bytes": 25698,
-      "sha256": "f33aab5c6960ad824bc3394ee297fed7db2dca254df606c50a98db9bdbbaf181"
+      "sha256": "79e290a60cdbd63a9bd480388454985c85e1d281d0e0f7fccc64704b3ad880e5"
     },
     {
       "path": "listing/u3a-mallacoota.html",
       "bytes": 24367,
-      "sha256": "15726bf7e79b2e1443b27054a829199920385edc5e3c3c3bf79be79dc68da614"
+      "sha256": "caaa1ae47446b3b7c5b37cd27caa5dba072f5b0e9870ae3b3c0e43063dccc9ef"
     },
     {
       "path": "listing/vicemergency.html",
       "bytes": 23306,
-      "sha256": "451414f64c4a5af83146d089b480420599cc5832f3cc674470a7e198927fbcdb"
+      "sha256": "835ad364d646e0c6a1f9fe8a658992540eb9a2db030ae2e15c57c771a5f289a2"
     },
     {
       "path": "listing/victoria-state-emergency-service.html",
       "bytes": 24913,
-      "sha256": "6dc13d49008bd2b6e234146a37d8539408b45e3a42bd5859876f69e97851aead"
+      "sha256": "ab97cdd20f356a5a8e80b0a8bf90d7cbcbffc2c7312168e526029820006ed045"
     },
     {
       "path": "listing/wilderness-coast-candles.html",
       "bytes": 23555,
-      "sha256": "93fdec67f1914432e35066d3e0db54f3dfe2e8730130d62236de1400a7fb4bbe"
+      "sha256": "59bc9ce59c7698125afe25491c5205f2fb33f7de4191a659b11976244a4d03ec"
     },
     {
       "path": "listing/wingan-inlet-campground.html",
       "bytes": 23566,
-      "sha256": "36b4f2b539a3903b356c10eb4592db1e3c28a6bec75f9cb52fbcee9034d9aeba"
+      "sha256": "20f8cd557e80090cd6c911c860e8c902953d0c5bff09a0559234ddac32efab9e"
     },
     {
       "path": "llms.txt",
@@ -2463,12 +2463,12 @@
     {
       "path": "manage.html",
       "bytes": 25485,
-      "sha256": "6a2f0ce195a53adeba46ec0a112f5df6efcfda4ab4bb1e43a1f61685c8fd09a1"
+      "sha256": "240942bd3e6e1d72eb7137c5eba860f2fdea5edc28affa85c37877f1b9c4dbe5"
     },
     {
       "path": "mouth.html",
       "bytes": 141534,
-      "sha256": "1ed07bb483632949a60a56c5e5e5bc41c6c8f24c0a25b4a6b3d6c5354ae4cb23"
+      "sha256": "fc22c30c070cf2affb813a8cf3d70380854ce519de805dc7c560e68724d40c86"
     },
     {
       "path": "pdf/crossword-2-solution.pdf",
@@ -2483,7 +2483,7 @@
     {
       "path": "privacy.html",
       "bytes": 24778,
-      "sha256": "1e9b130f6bf2967fc21a0c3ebffb9ace0a7b178155cf1c62e5707abe0510dfb8"
+      "sha256": "c43c3a7e04951dd44c3cfb0ce94524ee4b0444de0f519788f6bc98e93588732a"
     },
     {
       "path": "robots.txt",
@@ -2493,12 +2493,12 @@
     {
       "path": "services.html",
       "bytes": 142211,
-      "sha256": "292ff56c55ae0c61a6dc2e0bed8818f3670bbf3586405b8b800081dc29a1e6c4"
+      "sha256": "f588d400aefb0e590ecd2a1baccf4df4b5991bf7dde9cf77610bd0b7218fccba"
     },
     {
       "path": "shop.html",
       "bytes": 27998,
-      "sha256": "21606bd63205b22e1790ee37a6e1ba8d0628c8f65a47fe5320a5e7041f1dc01b"
+      "sha256": "b27981a944c4ca6dace59ce4d81d00fbaaaae1ad8243086e026f0c5a76133702"
     },
     {
       "path": "site.webmanifest",
@@ -2508,37 +2508,37 @@
     {
       "path": "sitemap.xml",
       "bytes": 41480,
-      "sha256": "b8563890e0950d3f655a26d9fd26ef7577c6d6d8a0024fbb34bc023a1961a748"
+      "sha256": "3e6b6c3e12247dde8c656986b46b69446093f512a6a0e432078e73dd7272a262"
     },
     {
       "path": "submit-event.html",
       "bytes": 53483,
-      "sha256": "9d604d2ed41f2b1358c4ef55202b3a8b50c869e17000090b3c2bee520446023f"
+      "sha256": "9efb30c3f24f11395fe31979f4d675589c67543be2750818519d6f8a081a5dab"
     },
     {
       "path": "submit.html",
       "bytes": 29033,
-      "sha256": "1c886fea34bb1fc3c2b67a6c44db67d85ad3d68b9d371bf8a3b2ea489c52d64b"
+      "sha256": "34b0b7b48396f330551022cabc02dd555e36d0bc2e4db5a828ce8f3bd24e26fb"
     },
     {
       "path": "takedown.html",
       "bytes": 38281,
-      "sha256": "3ee00f87b4f519537ff4e448df9f348a6d52b8f052ed25fa5a6d7a8e054c6f70"
+      "sha256": "f26edc981dc14ef8429fc795c9cabb74d9a9d7e5bd3c5cfad3974cc3f69e7080"
     },
     {
       "path": "terms.html",
       "bytes": 24844,
-      "sha256": "5c3f232a7c551792248d09e16f139c3eb4e331a119d8a51d40881d5dd1659dc4"
+      "sha256": "d8b66360ae13023dc2d54c8c9616c4380a7c2ff83e8bb8dee10392f372669970"
     },
     {
       "path": "thanks.html",
       "bytes": 21378,
-      "sha256": "cef4b1c76a93aaa5e1340a11fe8135d56303af2615db57057ca5473704a15565"
+      "sha256": "7802f714bc44710aa984698a5ed34fdc4c401f1ec2712ee581b2af754fd41da0"
     },
     {
       "path": "verify.html",
       "bytes": 21711,
-      "sha256": "b84c36d5e27a149e94afd7ebbe0a7a8bdfb4e8772850c99f8e7a09ece57eaea5"
+      "sha256": "5e2e554dada0d639dfe233a78493b5b59473ac0e2dee6e17478bd30cb1f9342a"
     }
   ]
 }

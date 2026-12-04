@@ -7,6 +7,27 @@
   "listings": 133,
   "entries": [
     {
+      "commit": "be7e2e3",
+      "date": "2026-12-04T09:06:19Z",
+      "subject": "Convert submitted photographs",
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "changed": [
+        {
+          "slug": "knead-to-relax",
+          "name": "Knead to relax",
+          "section": "services",
+          "fields": [
+            {
+              "field": "photographs",
+              "added": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
       "commit": "8b2442e",
       "date": "2026-12-04T06:21:15+11:00",
       "subject": "Add directory listing Knead to relax",

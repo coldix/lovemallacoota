@@ -1,12 +1,12 @@
 {
   "start": "2026-12-04",
   "end": "2026-12-10",
-  "generatedAt": "2026-12-04T09:04:00.918Z",
+  "generatedAt": "2026-12-04T09:24:28.418Z",
   "weather": {
     "source": "Open-Meteo",
     "sourceUrl": "https://open-meteo.com/",
     "licence": "CC BY 4.0",
-    "fetchedAt": "2026-12-04T09:03:59.925Z",
+    "fetchedAt": "2026-12-04T09:24:27.085Z",
     "days": [
       {
         "date": "2026-12-04",
@@ -73,7 +73,7 @@
     "station": "model point near -37.54, 149.79",
     "datum": "mean sea level",
     "modelled": true,
-    "fetchedAt": "2026-12-04T09:04:00.032Z",
+    "fetchedAt": "2026-12-04T09:24:27.197Z",
     "extremes": [
       {
         "time": "2026-12-04T05:00",
@@ -972,13 +972,19 @@
     {
       "date": "Sun 6 Dec",
       "time": "9:00 am",
-      "title": "Church Service - St Peters",
-      "location": "St Peters Church"
+      "title": "Social Tennis",
+      "location": "Mallacoota Tennis Club"
     },
     {
       "date": "Sun 6 Dec",
       "time": "9:00 am",
-      "title": "Social Tennis",
+      "title": "Church Service - St Peters",
+      "location": "St Peters Church"
+    },
+    {
+      "date": "Mon 7 Dec",
+      "time": "10:00 am",
+      "title": "Pickleball",
       "location": "Mallacoota Tennis Club"
     },
     {
@@ -986,12 +992,6 @@
       "time": "10:00 am",
       "title": "Toddler Music and Movement (Reclink)",
       "location": ""
-    },
-    {
-      "date": "Mon 7 Dec",
-      "time": "10:00 am",
-      "title": "Pickleball",
-      "location": "Mallacoota Tennis Club"
     },
     {
       "date": "Tue 8 Dec",
@@ -1020,14 +1020,14 @@
     {
       "date": "Thu 10 Dec",
       "time": "9:30 am",
-      "title": "Bushcare Weeding Group",
-      "location": ""
+      "title": "Wilderness Collective (CCR)",
+      "location": "The Oval"
     },
     {
       "date": "Thu 10 Dec",
       "time": "9:30 am",
-      "title": "Wilderness Collective (CCR)",
-      "location": "The Oval"
+      "title": "Bushcare Weeding Group",
+      "location": ""
     }
   ],
   "trail": {
@@ -1049,13 +1049,13 @@
     }
   },
   "business": {
-    "slug": "mallacoota-bakery",
-    "name": "Mallacoota Bakery",
-    "description": "Iconic sausage rolls, breads, and fresh pastries.",
+    "slug": "lucys-chinese-restaurant",
+    "name": "Lucy's Chinese Restaurant",
+    "description": "Vibrant Chinese fare, homemade noodles, and house specials.",
     "category": "Food & Drink",
     "locality": "Mallacoota",
-    "url": "https://www.facebook.com/mallacootabakery/",
-    "photo": "/images/listings/mallacoota-bakery.webp",
-    "photoAlt": "The Mallacoota Bakery shopfront with its hand-lettered sign, steps up to the open door and people at the tables behind the picket fence."
+    "url": "https://www.facebook.com/lucysmallacoota/",
+    "photo": "/images/listings/lucys-chinese-restaurant.webp",
+    "photoAlt": "Lucy's Chinese Restaurant behind its red and white striped awnings, with timber benches either side of the door."
   }
 }

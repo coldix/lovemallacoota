@@ -1,67 +1,67 @@
 {
   "start": "2026-12-04",
   "end": "2026-12-10",
-  "generatedAt": "2026-12-04T05:51:07.333Z",
+  "generatedAt": "2026-12-04T09:24:28.418Z",
   "weather": {
     "source": "Open-Meteo",
     "sourceUrl": "https://open-meteo.com/",
     "licence": "CC BY 4.0",
-    "fetchedAt": "2026-12-04T05:51:06.060Z",
+    "fetchedAt": "2026-12-04T09:24:27.085Z",
     "days": [
       {
         "date": "2026-12-04",
-        "code": 51,
-        "summary": "Light drizzle",
-        "maxC": 23.2,
+        "code": 3,
+        "summary": "Overcast",
+        "maxC": 23.6,
         "minC": 15.6,
-        "rainMm": 0.2
+        "rainMm": 0
       },
       {
         "date": "2026-12-05",
         "code": 3,
         "summary": "Overcast",
-        "maxC": 21.1,
-        "minC": 15.2,
+        "maxC": 21.4,
+        "minC": 15.1,
         "rainMm": 0
       },
       {
         "date": "2026-12-06",
         "code": 45,
         "summary": "Fog",
-        "maxC": 28.7,
-        "minC": 16.8,
+        "maxC": 28.9,
+        "minC": 17,
         "rainMm": 0
       },
       {
         "date": "2026-12-07",
         "code": 55,
         "summary": "Heavy drizzle",
-        "maxC": 19.7,
-        "minC": 12.7,
-        "rainMm": 3
+        "maxC": 19.8,
+        "minC": 13.2,
+        "rainMm": 2.3
       },
       {
         "date": "2026-12-08",
         "code": 3,
         "summary": "Overcast",
-        "maxC": 19,
-        "minC": 10,
+        "maxC": 19.2,
+        "minC": 9.3,
         "rainMm": 0
       },
       {
         "date": "2026-12-09",
         "code": 3,
         "summary": "Overcast",
-        "maxC": 19.8,
-        "minC": 13,
+        "maxC": 19.3,
+        "minC": 13.2,
         "rainMm": 0
       },
       {
         "date": "2026-12-10",
         "code": 3,
         "summary": "Overcast",
-        "maxC": 20.9,
-        "minC": 12.4,
+        "maxC": 20.8,
+        "minC": 12.9,
         "rainMm": 0
       }
     ]
@@ -73,7 +73,7 @@
     "station": "model point near -37.54, 149.79",
     "datum": "mean sea level",
     "modelled": true,
-    "fetchedAt": "2026-12-04T05:51:06.178Z",
+    "fetchedAt": "2026-12-04T09:24:27.197Z",
     "extremes": [
       {
         "time": "2026-12-04T05:00",
@@ -984,14 +984,14 @@
     {
       "date": "Mon 7 Dec",
       "time": "10:00 am",
-      "title": "Toddler Music and Movement (Reclink)",
-      "location": ""
+      "title": "Pickleball",
+      "location": "Mallacoota Tennis Club"
     },
     {
       "date": "Mon 7 Dec",
       "time": "10:00 am",
-      "title": "Pickleball",
-      "location": "Mallacoota Tennis Club"
+      "title": "Toddler Music and Movement (Reclink)",
+      "location": ""
     },
     {
       "date": "Tue 8 Dec",
@@ -1002,8 +1002,8 @@
     {
       "date": "Tue 8 Dec",
       "time": "10:00 am",
-      "title": "Strength and Balance (a bit more support)",
-      "location": ""
+      "title": "Library - Rhyme time",
+      "location": "Mallacoota Service Centre and Library"
     },
     {
       "date": "Wed 9 Dec",
@@ -1049,13 +1049,13 @@
     }
   },
   "business": {
-    "slug": "mallacoota-bakery",
-    "name": "Mallacoota Bakery",
-    "description": "Iconic sausage rolls, breads, and fresh pastries.",
+    "slug": "lucys-chinese-restaurant",
+    "name": "Lucy's Chinese Restaurant",
+    "description": "Vibrant Chinese fare, homemade noodles, and house specials.",
     "category": "Food & Drink",
     "locality": "Mallacoota",
-    "url": "https://www.facebook.com/mallacootabakery/",
-    "photo": "/images/listings/mallacoota-bakery.webp",
-    "photoAlt": "The Mallacoota Bakery shopfront with its hand-lettered sign, steps up to the open door and people at the tables behind the picket fence."
+    "url": "https://www.facebook.com/lucysmallacoota/",
+    "photo": "/images/listings/lucys-chinese-restaurant.webp",
+    "photoAlt": "Lucy's Chinese Restaurant behind its red and white striped awnings, with timber benches either side of the door."
   }
 }

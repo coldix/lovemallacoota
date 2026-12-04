@@ -4,12 +4,267 @@
     "date": "2025-10-23T14:11:21+11:00",
     "listings": 41
   },
-  "listings": 122,
+  "listings": 133,
   "entries": [
     {
-      "commit": "ecc2b31",
-      "date": "2026-11-29T10:06:41+11:00",
-      "subject": "List Hammond Properties as a holiday house manager, in Stay",
+      "commit": "8b2442e",
+      "date": "2026-12-04T06:21:15+11:00",
+      "subject": "Add directory listing Knead to relax",
+      "added": [
+        {
+          "slug": "knead-to-relax",
+          "name": "Knead to relax",
+          "section": "services",
+          "kind": null
+        }
+      ],
+      "removed": [],
+      "renamed": [],
+      "changed": []
+    },
+    {
+      "commit": "ec1c5f5",
+      "date": "2026-12-02T20:37:46+11:00",
+      "subject": "Add Lucy's Chinese Restaurant menu (#38)",
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "changed": [
+        {
+          "slug": "lucys-chinese-restaurant",
+          "name": "Lucy's Chinese Restaurant",
+          "section": "eat-drink",
+          "fields": [
+            {
+              "field": "phone",
+              "from": "03 5158 0198",
+              "to": "03 5158 0666"
+            },
+            {
+              "field": "note"
+            },
+            {
+              "field": "address",
+              "from": "44 Maurice Ave, Mallacoota",
+              "to": "64 Maurice Avenue, Mallacoota"
+            },
+            {
+              "field": "map pin",
+              "moved": 18
+            },
+            {
+              "field": "opening hours"
+            },
+            {
+              "field": "menu",
+              "added": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "commit": "d75a8a6",
+      "date": "2026-11-29T22:27:07+11:00",
+      "subject": "Add 10 local stays to Stay and fix rough map pins (#37)",
+      "added": [
+        {
+          "slug": "gabo-island-lightstation",
+          "name": "Gabo Island Lightstation accommodation",
+          "section": "stay",
+          "kind": "Lighthouse keepers' cottage"
+        },
+        {
+          "slug": "genoa-campground",
+          "name": "Genoa campground",
+          "section": "stay",
+          "kind": "Donation campground"
+        },
+        {
+          "slug": "lees-road-holiday-unit",
+          "name": "Luxury Holiday Unit, Lees Road",
+          "section": "stay",
+          "kind": "Holiday unit"
+        },
+        {
+          "slug": "lyrebird-cottage",
+          "name": "Lyrebird Cottage",
+          "section": "stay",
+          "kind": "Holiday cottage"
+        },
+        {
+          "slug": "mallacoota-beach-houses",
+          "name": "Mallacoota Beach Houses",
+          "section": "stay",
+          "kind": "Holiday houses"
+        },
+        {
+          "slug": "mallacoota-log-cabins",
+          "name": "Mallacoota Log Cabins",
+          "section": "stay",
+          "kind": "Cabins"
+        },
+        {
+          "slug": "mallacoota-real-estate-holiday-rentals",
+          "name": "Mallacoota Real Estate holiday rentals",
+          "section": "stay",
+          "kind": "Holiday letting agent"
+        },
+        {
+          "slug": "riverbed-on-the-water",
+          "name": "Riverbed on the water",
+          "section": "stay",
+          "kind": "B&B"
+        },
+        {
+          "slug": "shipwreck-creek-campground",
+          "name": "Shipwreck Creek Campground",
+          "section": "stay",
+          "kind": "National park campground"
+        },
+        {
+          "slug": "wingan-inlet-campground",
+          "name": "Wingan Inlet Campground",
+          "section": "stay",
+          "kind": "National park campground"
+        }
+      ],
+      "removed": [],
+      "renamed": [],
+      "changed": [
+        {
+          "slug": "awangralea-caravan-park",
+          "name": "A'Wangralea Caravan Park",
+          "section": "stay",
+          "fields": [
+            {
+              "field": "map pin",
+              "moved": 1867
+            }
+          ]
+        },
+        {
+          "slug": "bruces-waterside-units",
+          "name": "Bruces Waterside Units",
+          "section": "stay",
+          "fields": [
+            {
+              "field": "map pin",
+              "moved": 184
+            }
+          ]
+        },
+        {
+          "slug": "eagle-view-stay",
+          "name": "Eagle View Stay",
+          "section": "stay",
+          "fields": [
+            {
+              "field": "address",
+              "from": "Mallacoota",
+              "to": "29 Mirrabooka Rd, Mallacoota"
+            }
+          ]
+        },
+        {
+          "slug": "gipsy-point-lodge",
+          "name": "Gipsy Point Lodge",
+          "section": "stay",
+          "fields": [
+            {
+              "field": "map pin",
+              "moved": 5736
+            }
+          ]
+        },
+        {
+          "slug": "gipsy-point-lodge-cafe-restaurant",
+          "name": "Gipsy Point Lodge Café-Restaurant",
+          "section": "eat-drink",
+          "fields": [
+            {
+              "field": "map pin",
+              "moved": 5736
+            }
+          ]
+        },
+        {
+          "slug": "gowings-of-mallacoota-holiday-units",
+          "name": "Gowings of Mallacoota Holiday Units",
+          "section": "stay",
+          "fields": [
+            {
+              "field": "map pin",
+              "moved": 401
+            }
+          ]
+        },
+        {
+          "slug": "harbour-lights-holiday-flats",
+          "name": "Harbour Lights Holiday Flats",
+          "section": "stay",
+          "fields": [
+            {
+              "field": "map pin",
+              "moved": 2281
+            }
+          ]
+        },
+        {
+          "slug": "lakeside-at-mallacoota",
+          "name": "Lakeside at Mallacoota",
+          "section": "stay",
+          "fields": [
+            {
+              "field": "map pin",
+              "moved": 514
+            }
+          ]
+        },
+        {
+          "slug": "lin-cottage",
+          "name": "Lin Cottage",
+          "section": "stay",
+          "fields": [
+            {
+              "field": "address",
+              "from": "Mallacoota",
+              "to": "8 Mortimer St, Mallacoota"
+            },
+            {
+              "field": "map pin",
+              "moved": 753
+            }
+          ]
+        },
+        {
+          "slug": "shady-gully-caravan-park",
+          "name": "Shady Gully Caravan Park",
+          "section": "stay",
+          "fields": [
+            {
+              "field": "map pin",
+              "moved": 886
+            }
+          ]
+        },
+        {
+          "slug": "silver-bream-motel-flats",
+          "name": "Silver Bream Motel & Flats",
+          "section": "stay",
+          "fields": [
+            {
+              "field": "map pin",
+              "moved": 370
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "commit": "764de8b",
+      "date": "2026-11-29T10:10:31+11:00",
+      "subject": "List Hammond Properties as a holiday house manager, in Stay (#36)",
       "added": [],
       "removed": [],
       "renamed": [],

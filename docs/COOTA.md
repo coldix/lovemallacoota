@@ -159,3 +159,20 @@ follow the open month and the banner's own closing date, so the next roll
   2's solution already appeared in October.
 - Still needed for November, by hand: a cover photograph, any new crossword, and
   the stories.
+
+## Third month-end roll: November closed, December opened (4 December 2026)
+
+`node tools/roll-month.mjs` was run by hand on a branch on 4 December 2026
+(Melbourne), then `node tools/refresh-weekly.mjs` for the automatic sections.
+Not through `month.yml`, which would have committed and deployed straight to
+production.
+
+- `data/editions/2026-11.json` is `frozen` with all 8 stories and its cover
+  ("Mallacoota Inlet and the ocean, looking out to Gabo Island"). Its
+  permanent page `/edition/2026-11.html`, story pages and PDF keep their URLs.
+- `data/editions/2026-12.json` is open and empty. `featuredBusiness`
+  (`mallacoota-bakery`) was carried over by hand. The script does not copy it;
+  Colin can pick a different business of the month.
+- No crossword solution carries over: November ran no new puzzle.
+- Still needed for December, by hand: a cover photograph, any new crossword, and
+  the stories.

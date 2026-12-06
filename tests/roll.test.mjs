@@ -140,6 +140,8 @@ test("the featured business in the cool months is not a summer-only operator", (
   const featured = pickBusiness("2026-w37");
   assert.equal(featured.slug, "lucys-chinese-restaurant");
   assert.equal(featured.rotation, undefined);
+  assert.equal(featured.hasMenu, true);
+  assert.equal(featured.url, undefined);
   assert.doesNotMatch(featured.description || "", /seasonal/i);
 });
 

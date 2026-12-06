@@ -262,8 +262,9 @@ export function pickBusiness(week) {
     description: business.description_short || business.description_long || "",
     category: business.category_primary || null,
     locality: business.address?.locality || null,
-    url: link?.url || null,
+    ...(link?.url ? { url: link.url } : {}),
     ...(photo ? { photo: photo.url, photoAlt: photo.alt } : {}),
+    ...(business.menu?.groups?.length ? { hasMenu: true } : {}),
     ...(overrideSlug && business.slug === overrideSlug
       ? {}
       : { rotation: { position: (rotationIndex(week) % businesses.length) + 1, of: businesses.length } }),

@@ -386,6 +386,9 @@ const statusLabel =
         <h3>{section.auto.data.name}</h3>
         {section.auto.data.category && <p class="edition-feature-meta">{section.auto.data.category}{section.auto.data.locality ? ` · ${section.auto.data.locality}` : ""}</p>}
         <p>{section.auto.data.description}</p>
+        {section.auto.data.hasMenu && section.auto.data.slug && (
+          <p>The <a href={`/listing/${section.auto.data.slug}.html#menu`}>listing</a> has the menu.</p>
+        )}
         <p>
           {section.auto.data.url && (
             <a class="btn btn-primary" href={section.auto.data.url} rel="noopener noreferrer" target="_blank">Visit</a>

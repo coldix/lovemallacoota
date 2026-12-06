@@ -477,6 +477,36 @@ test("individual listing pages exist and government is not a LocalBusiness", asy
   assert.notEqual(schema["@type"], "LocalBusiness");
 });
 
+test("Lucy's listing has no Facebook link, and the edition points to its menu", async () => {
+  const listing = await readFile(
+    new URL("../dist/listing/lucys-chinese-restaurant.html", import.meta.url),
+    "utf8"
+  );
+  assert.ok(listing.includes(escapeEntities("Lucy's Chinese Restaurant")));
+  assert.ok(listing.includes('id="menu"'), "the menu has no anchor");
+  assert.ok(listing.includes("Yum Cha"), "the menu is missing from the listing");
+  assert.ok(
+    !listing.includes("facebook.com/lucysmallacoota"),
+    "the listing still links to the closed Facebook page"
+  );
+
+  const edition = await readFile(new URL("../dist/edition.html", import.meta.url), "utf8");
+  const start = edition.indexOf('id="section-business"');
+  const end = edition.indexOf('id="section-social"', start);
+  assert.ok(start > -1, "no Business of the Month section");
+  const business = edition.slice(start, end > -1 ? end : undefined);
+  assert.ok(business.includes(escapeEntities("Lucy's Chinese Restaurant")), "Lucy's is not business of the month");
+  assert.ok(
+    business.includes('href="/listing/lucys-chinese-restaurant.html#menu"'),
+    "the edition does not link to the menu on the listing"
+  );
+  assert.ok(business.includes("has the menu"), "the edition does not say the listing has the menu");
+  assert.ok(
+    !business.includes("facebook.com/lucysmallacoota"),
+    "business of the month still sends people to the closed Facebook page"
+  );
+});
+
 test("every image the built pages reference is actually deployed", async () => {
   const pages = [...generatedPages];
   const missing = [];

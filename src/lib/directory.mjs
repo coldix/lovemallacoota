@@ -109,7 +109,7 @@ export function loadDirectory() {
     submitted: submittedListings(),
     associations: seed.associations || [],
     enrichment: readJson("data/directory-enrichment.json", {}),
-  });
+  }).filter((entity) => entity.status !== "hidden");
   return cached;
 }
 

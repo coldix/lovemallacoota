@@ -2,8 +2,9 @@
 # Project:     lovemallacoota.au
 # File Name:   listing.ts
 # Description: Directory add / claim / verify / manage / event APIs.
-#              Email is verified with a code. Nothing unpublished goes live.
-#              Official entities cannot be claimed. Tokens are stored hashed.
+#              Email is verified with a code. New listings and public edits
+#              wait in the admin queue until approved. Official entities
+#              cannot be claimed. Tokens are stored hashed.
 */
 
 import community from "../data/listings_community.json" with { type: "json" };
@@ -219,6 +220,38 @@ async function putGithubFile(env: Env, filePath: string, content: string, messag
     }),
   });
   if (!written.ok) throw new Error(`Cannot write ${filePath}: ${written.status}`);
+}
+
+/** Write a verified add or edit to git. Called from the admin approve route. */
+export async function publishDirectoryListing(
+  env: Env,
+  row: { id: string; kind: string; slug: string; payload: string; email?: string }
+): Promise<{ manageUrl?: string }> {
+  const listing = JSON.parse(row.payload) as Record<string, unknown>;
+  const slug = String(listing.slug || row.slug || "").trim();
+  if (!slug || !/^[a-z0-9-]{1,120}$/.test(slug)) {
+    throw new Error("That listing has no usable slug.");
+  }
+  listing.slug = slug;
+  listing.status = "published";
+  listing.updatedAt = nowIso();
+  const name = String(listing.name || slug);
+  const message =
+    row.kind === "edit" ? `Update directory listing ${name}` : `Add directory listing ${name}`;
+  await putGithubFile(env, `data/directory/${slug}.json`, `${JSON.stringify(listing, null, 2)}\n`, message);
+  await audit(env, "listing-published", { slug, submissionId: row.id, actor: "admin" });
+  if (row.kind === "add") await reportConversion(env, "listing", slug);
+  if (row.kind !== "add" || !row.email || !looksLikeEmail(row.email)) return {};
+  const token = await createManageToken(env, slug, row.email);
+  const manageUrl = `https://lovemallacoota.au/manage.html?token=${token}`;
+  const notified = await sendToPerson(env, {
+    to: row.email,
+    subject: `Your Love Mallacoota listing is live: ${name}`,
+    text: `Your listing for ${name} has been approved and should be on the site in about two minutes.\n\n${manageUrl}\n\nThis link lets you propose updates. It expires in 90 days.`,
+    html: `<p>Your listing for <strong>${name}</strong> has been approved and should be on the site in about two minutes.</p><p><a href="${manageUrl}">Manage this listing</a>. The link expires in 90 days.</p>`,
+  });
+  if (!notified.ok) console.error("could not email the manage link after approval", notified.error);
+  return { manageUrl };
 }
 
 async function stageListingPhoto(env: Env, file: File, slug: string, submittedBy: string) {
@@ -500,7 +533,9 @@ async function handleClaim(form: FormData, env: Env): Promise<Response> {
   const slug = slugify(String(form.get("slug") || ""));
   const email = String(form.get("email") || "").trim().toLowerCase();
   const listing = await findEntity(env, slug);
-  if (!listing) return json({ ok: false, error: "We could not find that listing." }, 404);
+  if (!listing || listing.status === "hidden") {
+    return json({ ok: false, error: "We could not find that listing." }, 404);
+  }
   /*
    * An already-claimed listing still comes through here, because this is also
    * how its owner gets a fresh edit link — there are no accounts on this site,
@@ -732,38 +767,20 @@ export async function handleListingVerify(request: Request, env: Env): Promise<R
   };
   listing.updatedAt = nowIso();
 
-  try {
-    await putGithubFile(
-      env,
-      `data/directory/${submission.slug}.json`,
-      `${JSON.stringify(listing, null, 2)}\n`,
-      `Add directory listing ${listing.name}`
-    );
-  } catch (error) {
-    console.error("listing publish failed", error);
-    await db.prepare(`UPDATE submissions SET status = 'pending_review', updated_at = ? WHERE id = ?`)
-      .bind(nowIso(), id)
-      .run();
-    return json(
-      {
-        ok: true,
-        message: "Email confirmed. Publishing is queued for a person - it will go live shortly.",
-      },
-      200
-    );
-  }
-
-  const token = await createManageToken(env, submission.slug, submission.email);
-  await db.prepare(`UPDATE submissions SET status = 'published', updated_at = ? WHERE id = ?`)
-    .bind(nowIso(), id)
+  await db
+    .prepare(`UPDATE submissions SET payload = ?, status = 'pending_approval', updated_at = ? WHERE id = ?`)
+    .bind(JSON.stringify(listing), nowIso(), id)
     .run();
-  await audit(env, "listing-published", { slug: submission.slug, submissionId: id, actor: submission.email });
-  await reportConversion(env, "listing", submission.slug);
+  await audit(env, "listing-pending-approval", { slug: submission.slug, submissionId: id, actor: submission.email });
+  await sendMail(env, {
+    subject: `Listing for approval: ${listing.name}`,
+    text: `${submission.email} confirmed the address for ${listing.name} (${submission.slug}). It is in the admin queue and will not go live until it is approved.`,
+    html: `<p>${submission.email} confirmed the address for <strong>${listing.name}</strong> (${submission.slug}).</p><p>It is in the admin queue and will not go live until it is approved.</p>`,
+  });
   return json(
     {
       ok: true,
-      manageUrl: `https://lovemallacoota.au/manage.html?token=${token}`,
-      message: "Email confirmed. The listing should be live in about two minutes.",
+      message: "Email confirmed. The listing will appear once it has been approved.",
     },
     200
   );
@@ -825,6 +842,9 @@ export async function handleListingManage(request: Request, env: Env): Promise<R
   }
 
   if (request.method !== "POST" || !form) return json({ ok: false, error: "Use POST." }, 405);
+  if (!listing || listing.status === "hidden") {
+    return json({ ok: false, error: "Listing not found." }, 404);
+  }
   if (isOfficialEntity(listing || { entityType: "government", official: true })) {
     return json({ ok: false, error: "Official listings cannot be edited this way." }, 403);
   }
@@ -892,17 +912,35 @@ export async function handleListingManage(request: Request, env: Env): Promise<R
     },
   };
 
-  try {
-    await putGithubFile(
-      env,
-      `data/directory/${row.listing_slug}.json`,
-      `${JSON.stringify(updated, null, 2)}\n`,
-      `Update directory listing ${updated.name}`
-    );
-  } catch (error) {
-    console.error("listing update failed", error);
-    return json({ ok: false, error: "Could not publish those changes just now." }, 502);
-  }
-  await audit(env, "listing-updated", { slug: row.listing_slug, actor: row.email });
-  return json({ ok: true, message: "Saved. It should be on the site in about two minutes." }, 200);
+  const id = crypto.randomUUID();
+  await db
+    .prepare(
+      `INSERT INTO submissions (id, kind, slug, payload, email, entity_type, official, status, created_at, updated_at)
+       VALUES (?, 'edit', ?, ?, ?, ?, 0, 'pending_approval', ?, ?)`
+    )
+    .bind(
+      id,
+      row.listing_slug,
+      JSON.stringify(updated),
+      row.email,
+      updated.entityType || listing?.entityType || "other",
+      nowIso(),
+      nowIso()
+    )
+    .run();
+  await audit(env, "listing-edit-pending", { slug: row.listing_slug, submissionId: id, actor: row.email });
+  await sendMail(env, {
+    subject: `Listing edit for approval: ${updated.name}`,
+    text: `${row.email} proposed an update to ${updated.name} (${row.listing_slug}). It is in the admin queue and will not go live until it is approved.`,
+    html: `<p>${row.email} proposed an update to <strong>${updated.name}</strong> (${row.listing_slug}).</p><p>It is in the admin queue and will not go live until it is approved.</p>`,
+  });
+  return json(
+    {
+      ok: true,
+      message: "Saved for review. The changes will appear once they have been approved.",
+    },
+    200
+  );
+
+
 }

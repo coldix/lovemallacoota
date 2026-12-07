@@ -1,4 +1,5 @@
 import { accessEmail, commitArticle } from "./submit.ts";
+import { publishDirectoryListing } from "./listing.ts";
 
 function json(body: unknown, status: number): Response {
   return new Response(JSON.stringify(body), {
@@ -231,6 +232,7 @@ export async function handleAdminApprove(request: Request, env: Env): Promise<Re
       slug: string;
       payload: string;
       status: string;
+      email: string;
     }>();
 
     if (!row) {
@@ -251,6 +253,19 @@ export async function handleAdminApprove(request: Request, env: Env): Promise<Re
         parsed.week = landed;
         await env.DB.prepare(`UPDATE submissions SET payload = ? WHERE id = ?`).bind(JSON.stringify(parsed), body.id).run();
       }
+    }
+
+    if (row.kind === "add" || row.kind === "edit") {
+      if (!env.GITHUB_TOKEN) {
+        return json({ ok: false, error: "GitHub publishing not configured." }, 503);
+      }
+      await publishDirectoryListing(env, {
+        id: row.id,
+        kind: row.kind,
+        slug: row.slug,
+        payload: row.payload,
+        email: row.email,
+      });
     }
 
     const now = new Date().toISOString();

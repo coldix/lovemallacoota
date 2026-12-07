@@ -320,6 +320,15 @@ test("a listing that closed is sent to its section, not left as a 404", async ()
   assert.equal(response.headers.get("Location"), "https://lovemallacoota.au/accom.html");
 });
 
+test("a hidden non-local listing is sent to its section, not left as a 404", async () => {
+  const response = await worker.fetch(
+    new Request("https://lovemallacoota.au/listing/fably-photography.html"),
+    env
+  );
+  assert.equal(response.status, 301);
+  assert.equal(response.headers.get("Location"), "https://lovemallacoota.au/services.html");
+});
+
 test("the week that was opened by mistake goes back to This Week", async () => {
   const response = await worker.fetch(
     new Request("https://lovemallacoota.au/edition/2026-w37.html"),

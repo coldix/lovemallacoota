@@ -53,11 +53,14 @@ No passwords. The Worker at `/api/listing` handles add, claim and event submissi
 
 ```text
 form  →  email code (15 minutes, hashed in D1)
-      →  on success: commit data/directory/<slug>.json
+      →  on success: pending_approval in the admin queue
+      →  on approval: commit data/directory/<slug>.json
       →  email a 90-day manage link (token stored hashed)
 ```
 
-Unverified submissions are never published. Official entity types cannot be added through the public form.
+Unverified submissions are never published. A verified new listing, and a later
+edit that would change the public page, still waits for approval. Official
+entity types cannot be added through the public form.
 
 Photos are staged to `uploads/` like edition photographs, converted in CI to 1280px WebP at `images/listings/<slug>.webp`. R2 is not enabled on this Cloudflare account, so git remains the staging path.
 
@@ -67,6 +70,7 @@ Pending submissions, codes, manage tokens and an audit trail live in the `lovema
 
 A club secretary who can receive email at the published address can claim, then update low-risk fields through the manage link. Colin is mailed when:
 
+- a new listing or a public edit is waiting for approval
 - a claim has no published email to prove
 - an event is confirmed
 - publishing to GitHub is not configured

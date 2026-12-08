@@ -1,68 +1,68 @@
 {
   "week": "2026-12",
-  "generatedAt": "2026-12-07T16:51:57.326Z",
-  "start": "2026-12-08",
-  "end": "2026-12-14",
+  "generatedAt": "2026-12-08T16:33:30.311Z",
+  "start": "2026-12-09",
+  "end": "2026-12-15",
   "weather": {
     "source": "Open-Meteo",
     "sourceUrl": "https://open-meteo.com/",
     "licence": "CC BY 4.0",
-    "fetchedAt": "2026-12-07T16:51:55.675Z",
+    "fetchedAt": "2026-12-08T16:33:29.239Z",
     "days": [
-      {
-        "date": "2026-12-08",
-        "code": 3,
-        "summary": "Overcast",
-        "maxC": 18.4,
-        "minC": 11,
-        "rainMm": 0
-      },
       {
         "date": "2026-12-09",
         "code": 3,
         "summary": "Overcast",
-        "maxC": 20.2,
-        "minC": 13.2,
+        "maxC": 20.6,
+        "minC": 13.1,
         "rainMm": 0
       },
       {
         "date": "2026-12-10",
         "code": 3,
         "summary": "Overcast",
-        "maxC": 19.5,
-        "minC": 13.2,
+        "maxC": 21.2,
+        "minC": 13.1,
         "rainMm": 0
       },
       {
         "date": "2026-12-11",
-        "code": 2,
-        "summary": "Partly cloudy",
-        "maxC": 21.3,
-        "minC": 11.5,
+        "code": 3,
+        "summary": "Overcast",
+        "maxC": 21.6,
+        "minC": 12.4,
         "rainMm": 0
       },
       {
         "date": "2026-12-12",
         "code": 3,
         "summary": "Overcast",
-        "maxC": 24.2,
-        "minC": 11.5,
+        "maxC": 26.3,
+        "minC": 13.5,
         "rainMm": 0
       },
       {
         "date": "2026-12-13",
-        "code": 3,
-        "summary": "Overcast",
-        "maxC": 34,
-        "minC": 18.8,
+        "code": 45,
+        "summary": "Fog",
+        "maxC": 37.2,
+        "minC": 19.8,
         "rainMm": 0
       },
       {
         "date": "2026-12-14",
+        "code": 3,
+        "summary": "Overcast",
+        "maxC": 25,
+        "minC": 14.9,
+        "rainMm": 0
+      },
+      {
+        "date": "2026-12-15",
         "code": 51,
         "summary": "Light drizzle",
-        "maxC": 34.2,
-        "minC": 15.7,
+        "maxC": 20.4,
+        "minC": 14.9,
         "rainMm": 0.6
       }
     ]
@@ -74,28 +74,8 @@
     "station": "model point near -37.54, 149.79",
     "datum": "mean sea level",
     "modelled": true,
-    "fetchedAt": "2026-12-07T16:51:55.862Z",
+    "fetchedAt": "2026-12-08T16:33:29.388Z",
     "extremes": [
-      {
-        "time": "2026-12-08T01:00",
-        "type": "Low",
-        "heightM": -0.17
-      },
-      {
-        "time": "2026-12-08T08:00",
-        "type": "High",
-        "heightM": 0.75
-      },
-      {
-        "time": "2026-12-08T15:00",
-        "type": "Low",
-        "heightM": -0.5
-      },
-      {
-        "time": "2026-12-08T21:00",
-        "type": "High",
-        "heightM": 0.31
-      },
       {
         "time": "2026-12-09T02:00",
         "type": "Low",
@@ -114,7 +94,7 @@
       {
         "time": "2026-12-09T21:00",
         "type": "High",
-        "heightM": 0.47
+        "heightM": 0.48
       },
       {
         "time": "2026-12-10T02:00",
@@ -129,72 +109,72 @@
       {
         "time": "2026-12-10T16:00",
         "type": "Low",
-        "heightM": -0.31
+        "heightM": -0.32
       },
       {
         "time": "2026-12-10T22:00",
         "type": "High",
-        "heightM": 0.39
+        "heightM": 0.38
       },
       {
         "time": "2026-12-11T03:00",
         "type": "Low",
-        "heightM": -0.07
+        "heightM": -0.08
       },
       {
         "time": "2026-12-11T10:00",
         "type": "High",
-        "heightM": 0.81
+        "heightM": 0.79
       },
       {
         "time": "2026-12-11T17:00",
         "type": "Low",
-        "heightM": -0.41
+        "heightM": -0.43
       },
       {
         "time": "2026-12-11T23:00",
         "type": "High",
-        "heightM": 0.3
+        "heightM": 0.29
       },
       {
         "time": "2026-12-12T04:00",
         "type": "Low",
-        "heightM": -0.13
+        "heightM": -0.11
       },
       {
         "time": "2026-12-12T10:00",
         "type": "High",
-        "heightM": 0.7
+        "heightM": 0.72
       },
       {
         "time": "2026-12-12T17:00",
         "type": "Low",
-        "heightM": -0.5
+        "heightM": -0.48
       },
       {
         "time": "2026-12-12T23:00",
         "type": "High",
-        "heightM": 0.22
+        "heightM": 0.24
       },
       {
         "time": "2026-12-13T04:00",
         "type": "Low",
-        "heightM": -0.13
+        "heightM": -0.11
       },
       {
         "time": "2026-12-13T11:00",
         "type": "High",
-        "heightM": 0.67
+        "heightM": 0.69
       },
       {
         "time": "2026-12-13T18:00",
         "type": "Low",
-        "heightM": -0.47
+        "heightM": -0.45
       },
       {
         "time": "2026-12-14T00:00",
         "type": "High",
-        "heightM": 0.27
+        "heightM": 0.28
       },
       {
         "time": "2026-12-14T05:00",
@@ -204,111 +184,35 @@
       {
         "time": "2026-12-14T11:00",
         "type": "High",
-        "heightM": 0.59
+        "heightM": 0.63
       },
       {
         "time": "2026-12-14T19:00",
+        "type": "Low",
+        "heightM": -0.45
+      },
+      {
+        "time": "2026-12-15T01:00",
+        "type": "High",
+        "heightM": 0.29
+      },
+      {
+        "time": "2026-12-15T06:00",
+        "type": "Low",
+        "heightM": -0.07
+      },
+      {
+        "time": "2026-12-15T12:00",
+        "type": "High",
+        "heightM": 0.53
+      },
+      {
+        "time": "2026-12-15T19:00",
         "type": "Low",
         "heightM": -0.48
       }
     ],
     "series": [
-      {
-        "time": "2026-12-08T00:00",
-        "heightM": -0.09
-      },
-      {
-        "time": "2026-12-08T01:00",
-        "heightM": -0.17
-      },
-      {
-        "time": "2026-12-08T02:00",
-        "heightM": -0.15
-      },
-      {
-        "time": "2026-12-08T03:00",
-        "heightM": -0.04
-      },
-      {
-        "time": "2026-12-08T04:00",
-        "heightM": 0.14
-      },
-      {
-        "time": "2026-12-08T05:00",
-        "heightM": 0.36
-      },
-      {
-        "time": "2026-12-08T06:00",
-        "heightM": 0.57
-      },
-      {
-        "time": "2026-12-08T07:00",
-        "heightM": 0.71
-      },
-      {
-        "time": "2026-12-08T08:00",
-        "heightM": 0.75
-      },
-      {
-        "time": "2026-12-08T09:00",
-        "heightM": 0.67
-      },
-      {
-        "time": "2026-12-08T10:00",
-        "heightM": 0.47
-      },
-      {
-        "time": "2026-12-08T11:00",
-        "heightM": 0.2
-      },
-      {
-        "time": "2026-12-08T12:00",
-        "heightM": -0.08
-      },
-      {
-        "time": "2026-12-08T13:00",
-        "heightM": -0.32
-      },
-      {
-        "time": "2026-12-08T14:00",
-        "heightM": -0.47
-      },
-      {
-        "time": "2026-12-08T15:00",
-        "heightM": -0.5
-      },
-      {
-        "time": "2026-12-08T16:00",
-        "heightM": -0.42
-      },
-      {
-        "time": "2026-12-08T17:00",
-        "heightM": -0.26
-      },
-      {
-        "time": "2026-12-08T18:00",
-        "heightM": -0.05
-      },
-      {
-        "time": "2026-12-08T19:00",
-        "heightM": 0.14
-      },
-      {
-        "time": "2026-12-08T20:00",
-        "heightM": 0.27
-      },
-      {
-        "time": "2026-12-08T21:00",
-        "heightM": 0.31
-      },
-      {
-        "time": "2026-12-08T22:00",
-        "heightM": 0.26
-      },
-      {
-        "time": "2026-12-08T23:00",
-        "heightM": 0.15
-      },
       {
         "time": "2026-12-09T00:00",
         "heightM": 0.02
@@ -359,7 +263,7 @@
       },
       {
         "time": "2026-12-09T12:00",
-        "heightM": 0.28
+        "heightM": 0.29
       },
       {
         "time": "2026-12-09T13:00",
@@ -375,11 +279,11 @@
       },
       {
         "time": "2026-12-09T16:00",
-        "heightM": -0.27
+        "heightM": -0.26
       },
       {
         "time": "2026-12-09T17:00",
-        "heightM": -0.16
+        "heightM": -0.15
       },
       {
         "time": "2026-12-09T18:00",
@@ -391,23 +295,23 @@
       },
       {
         "time": "2026-12-09T20:00",
-        "heightM": 0.38
+        "heightM": 0.39
       },
       {
         "time": "2026-12-09T21:00",
-        "heightM": 0.47
+        "heightM": 0.48
       },
       {
         "time": "2026-12-09T22:00",
-        "heightM": 0.46
+        "heightM": 0.47
       },
       {
         "time": "2026-12-09T23:00",
-        "heightM": 0.38
+        "heightM": 0.39
       },
       {
         "time": "2026-12-10T00:00",
-        "heightM": 0.25
+        "heightM": 0.26
       },
       {
         "time": "2026-12-10T01:00",
@@ -427,7 +331,7 @@
       },
       {
         "time": "2026-12-10T05:00",
-        "heightM": 0.3
+        "heightM": 0.29
       },
       {
         "time": "2026-12-10T06:00",
@@ -439,7 +343,7 @@
       },
       {
         "time": "2026-12-10T08:00",
-        "heightM": 0.88
+        "heightM": 0.87
       },
       {
         "time": "2026-12-10T09:00",
@@ -459,27 +363,27 @@
       },
       {
         "time": "2026-12-10T13:00",
-        "heightM": 0.18
+        "heightM": 0.17
       },
       {
         "time": "2026-12-10T14:00",
-        "heightM": -0.07
+        "heightM": -0.08
       },
       {
         "time": "2026-12-10T15:00",
-        "heightM": -0.24
+        "heightM": -0.25
       },
       {
         "time": "2026-12-10T16:00",
-        "heightM": -0.31
+        "heightM": -0.32
       },
       {
         "time": "2026-12-10T17:00",
-        "heightM": -0.27
+        "heightM": -0.28
       },
       {
         "time": "2026-12-10T18:00",
-        "heightM": -0.15
+        "heightM": -0.16
       },
       {
         "time": "2026-12-10T19:00",
@@ -487,35 +391,35 @@
       },
       {
         "time": "2026-12-10T20:00",
-        "heightM": 0.2
+        "heightM": 0.19
       },
       {
         "time": "2026-12-10T21:00",
-        "heightM": 0.34
+        "heightM": 0.33
       },
       {
         "time": "2026-12-10T22:00",
-        "heightM": 0.39
+        "heightM": 0.38
       },
       {
         "time": "2026-12-10T23:00",
-        "heightM": 0.35
+        "heightM": 0.34
       },
       {
         "time": "2026-12-11T00:00",
-        "heightM": 0.24
+        "heightM": 0.23
       },
       {
         "time": "2026-12-11T01:00",
-        "heightM": 0.11
+        "heightM": 0.1
       },
       {
         "time": "2026-12-11T02:00",
-        "heightM": -0.01
+        "heightM": -0.02
       },
       {
         "time": "2026-12-11T03:00",
-        "heightM": -0.07
+        "heightM": -0.08
       },
       {
         "time": "2026-12-11T04:00",
@@ -523,79 +427,79 @@
       },
       {
         "time": "2026-12-11T05:00",
-        "heightM": 0.08
+        "heightM": 0.07
       },
       {
         "time": "2026-12-11T06:00",
-        "heightM": 0.26
+        "heightM": 0.25
       },
       {
         "time": "2026-12-11T07:00",
-        "heightM": 0.47
+        "heightM": 0.45
       },
       {
         "time": "2026-12-11T08:00",
-        "heightM": 0.66
+        "heightM": 0.64
       },
       {
         "time": "2026-12-11T09:00",
-        "heightM": 0.79
+        "heightM": 0.76
       },
       {
         "time": "2026-12-11T10:00",
-        "heightM": 0.81
+        "heightM": 0.79
       },
       {
         "time": "2026-12-11T11:00",
-        "heightM": 0.7
+        "heightM": 0.68
       },
       {
         "time": "2026-12-11T12:00",
-        "heightM": 0.5
+        "heightM": 0.48
       },
       {
         "time": "2026-12-11T13:00",
-        "heightM": 0.23
+        "heightM": 0.22
       },
       {
         "time": "2026-12-11T14:00",
-        "heightM": -0.03
+        "heightM": -0.05
       },
       {
         "time": "2026-12-11T15:00",
-        "heightM": -0.25
+        "heightM": -0.27
       },
       {
         "time": "2026-12-11T16:00",
-        "heightM": -0.39
-      },
-      {
-        "time": "2026-12-11T17:00",
         "heightM": -0.41
       },
       {
+        "time": "2026-12-11T17:00",
+        "heightM": -0.43
+      },
+      {
         "time": "2026-12-11T18:00",
-        "heightM": -0.34
+        "heightM": -0.36
       },
       {
         "time": "2026-12-11T19:00",
-        "heightM": -0.2
+        "heightM": -0.21
       },
       {
         "time": "2026-12-11T20:00",
-        "heightM": -0.01
+        "heightM": -0.02
       },
       {
         "time": "2026-12-11T21:00",
-        "heightM": 0.16
+        "heightM": 0.15
       },
       {
         "time": "2026-12-11T22:00",
-        "heightM": 0.28
+        "heightM": 0.27
       },
       {
         "time": "2026-12-11T23:00",
-        "heightM": 0.3
+        "heightM": 0.29
       },
       {
         "time": "2026-12-12T00:00",
@@ -603,7 +507,7 @@
       },
       {
         "time": "2026-12-12T01:00",
-        "heightM": 0.12
+        "heightM": 0.13
       },
       {
         "time": "2026-12-12T02:00",
@@ -611,139 +515,139 @@
       },
       {
         "time": "2026-12-12T03:00",
-        "heightM": -0.1
+        "heightM": -0.09
       },
       {
         "time": "2026-12-12T04:00",
-        "heightM": -0.13
+        "heightM": -0.11
       },
       {
         "time": "2026-12-12T05:00",
-        "heightM": -0.07
-      },
-      {
-        "time": "2026-12-12T06:00",
-        "heightM": 0.07
-      },
-      {
-        "time": "2026-12-12T07:00",
-        "heightM": 0.25
-      },
-      {
-        "time": "2026-12-12T08:00",
-        "heightM": 0.44
-      },
-      {
-        "time": "2026-12-12T09:00",
-        "heightM": 0.61
-      },
-      {
-        "time": "2026-12-12T10:00",
-        "heightM": 0.7
-      },
-      {
-        "time": "2026-12-12T11:00",
-        "heightM": 0.67
-      },
-      {
-        "time": "2026-12-12T12:00",
-        "heightM": 0.53
-      },
-      {
-        "time": "2026-12-12T13:00",
-        "heightM": 0.3
-      },
-      {
-        "time": "2026-12-12T14:00",
-        "heightM": 0.03
-      },
-      {
-        "time": "2026-12-12T15:00",
-        "heightM": -0.22
-      },
-      {
-        "time": "2026-12-12T16:00",
-        "heightM": -0.41
-      },
-      {
-        "time": "2026-12-12T17:00",
-        "heightM": -0.5
-      },
-      {
-        "time": "2026-12-12T18:00",
-        "heightM": -0.48
-      },
-      {
-        "time": "2026-12-12T19:00",
-        "heightM": -0.38
-      },
-      {
-        "time": "2026-12-12T20:00",
-        "heightM": -0.21
-      },
-      {
-        "time": "2026-12-12T21:00",
-        "heightM": -0.03
-      },
-      {
-        "time": "2026-12-12T22:00",
-        "heightM": 0.13
-      },
-      {
-        "time": "2026-12-12T23:00",
-        "heightM": 0.22
-      },
-      {
-        "time": "2026-12-13T00:00",
-        "heightM": 0.22
-      },
-      {
-        "time": "2026-12-13T01:00",
-        "heightM": 0.15
-      },
-      {
-        "time": "2026-12-13T02:00",
-        "heightM": 0.04
-      },
-      {
-        "time": "2026-12-13T03:00",
-        "heightM": -0.07
-      },
-      {
-        "time": "2026-12-13T04:00",
-        "heightM": -0.13
-      },
-      {
-        "time": "2026-12-13T05:00",
-        "heightM": -0.13
-      },
-      {
-        "time": "2026-12-13T06:00",
         "heightM": -0.05
       },
       {
+        "time": "2026-12-12T06:00",
+        "heightM": 0.08
+      },
+      {
+        "time": "2026-12-12T07:00",
+        "heightM": 0.26
+      },
+      {
+        "time": "2026-12-12T08:00",
+        "heightM": 0.46
+      },
+      {
+        "time": "2026-12-12T09:00",
+        "heightM": 0.63
+      },
+      {
+        "time": "2026-12-12T10:00",
+        "heightM": 0.72
+      },
+      {
+        "time": "2026-12-12T11:00",
+        "heightM": 0.69
+      },
+      {
+        "time": "2026-12-12T12:00",
+        "heightM": 0.55
+      },
+      {
+        "time": "2026-12-12T13:00",
+        "heightM": 0.31
+      },
+      {
+        "time": "2026-12-12T14:00",
+        "heightM": 0.05
+      },
+      {
+        "time": "2026-12-12T15:00",
+        "heightM": -0.2
+      },
+      {
+        "time": "2026-12-12T16:00",
+        "heightM": -0.39
+      },
+      {
+        "time": "2026-12-12T17:00",
+        "heightM": -0.48
+      },
+      {
+        "time": "2026-12-12T18:00",
+        "heightM": -0.47
+      },
+      {
+        "time": "2026-12-12T19:00",
+        "heightM": -0.37
+      },
+      {
+        "time": "2026-12-12T20:00",
+        "heightM": -0.2
+      },
+      {
+        "time": "2026-12-12T21:00",
+        "heightM": -0.01
+      },
+      {
+        "time": "2026-12-12T22:00",
+        "heightM": 0.15
+      },
+      {
+        "time": "2026-12-12T23:00",
+        "heightM": 0.24
+      },
+      {
+        "time": "2026-12-13T00:00",
+        "heightM": 0.24
+      },
+      {
+        "time": "2026-12-13T01:00",
+        "heightM": 0.17
+      },
+      {
+        "time": "2026-12-13T02:00",
+        "heightM": 0.06
+      },
+      {
+        "time": "2026-12-13T03:00",
+        "heightM": -0.05
+      },
+      {
+        "time": "2026-12-13T04:00",
+        "heightM": -0.11
+      },
+      {
+        "time": "2026-12-13T05:00",
+        "heightM": -0.11
+      },
+      {
+        "time": "2026-12-13T06:00",
+        "heightM": -0.03
+      },
+      {
         "time": "2026-12-13T07:00",
-        "heightM": 0.11
+        "heightM": 0.12
       },
       {
         "time": "2026-12-13T08:00",
-        "heightM": 0.3
+        "heightM": 0.31
       },
       {
         "time": "2026-12-13T09:00",
-        "heightM": 0.48
+        "heightM": 0.5
       },
       {
         "time": "2026-12-13T10:00",
-        "heightM": 0.62
+        "heightM": 0.64
       },
       {
         "time": "2026-12-13T11:00",
-        "heightM": 0.67
+        "heightM": 0.69
       },
       {
         "time": "2026-12-13T12:00",
-        "heightM": 0.61
+        "heightM": 0.62
       },
       {
         "time": "2026-12-13T13:00",
@@ -755,35 +659,35 @@
       },
       {
         "time": "2026-12-13T15:00",
-        "heightM": -0.05
+        "heightM": -0.04
       },
       {
         "time": "2026-12-13T16:00",
-        "heightM": -0.27
+        "heightM": -0.26
       },
       {
         "time": "2026-12-13T17:00",
-        "heightM": -0.41
+        "heightM": -0.4
       },
       {
         "time": "2026-12-13T18:00",
-        "heightM": -0.47
+        "heightM": -0.45
       },
       {
         "time": "2026-12-13T19:00",
-        "heightM": -0.42
+        "heightM": -0.4
       },
       {
         "time": "2026-12-13T20:00",
-        "heightM": -0.29
+        "heightM": -0.27
       },
       {
         "time": "2026-12-13T21:00",
-        "heightM": -0.11
+        "heightM": -0.1
       },
       {
         "time": "2026-12-13T22:00",
-        "heightM": 0.07
+        "heightM": 0.08
       },
       {
         "time": "2026-12-13T23:00",
@@ -791,7 +695,7 @@
       },
       {
         "time": "2026-12-14T00:00",
-        "heightM": 0.27
+        "heightM": 0.28
       },
       {
         "time": "2026-12-14T01:00",
@@ -799,7 +703,7 @@
       },
       {
         "time": "2026-12-14T02:00",
-        "heightM": 0.17
+        "heightM": 0.18
       },
       {
         "time": "2026-12-14T03:00",
@@ -815,87 +719,175 @@
       },
       {
         "time": "2026-12-14T06:00",
-        "heightM": -0.06
+        "heightM": -0.05
       },
       {
         "time": "2026-12-14T07:00",
-        "heightM": 0.03
+        "heightM": 0.04
       },
       {
         "time": "2026-12-14T08:00",
-        "heightM": 0.17
+        "heightM": 0.19
       },
       {
         "time": "2026-12-14T09:00",
-        "heightM": 0.34
+        "heightM": 0.37
       },
       {
         "time": "2026-12-14T10:00",
-        "heightM": 0.5
+        "heightM": 0.53
       },
       {
         "time": "2026-12-14T11:00",
-        "heightM": 0.59
+        "heightM": 0.63
       },
       {
         "time": "2026-12-14T12:00",
-        "heightM": 0.59
+        "heightM": 0.63
       },
       {
         "time": "2026-12-14T13:00",
-        "heightM": 0.5
+        "heightM": 0.53
       },
       {
         "time": "2026-12-14T14:00",
-        "heightM": 0.31
+        "heightM": 0.35
       },
       {
         "time": "2026-12-14T15:00",
-        "heightM": 0.08
+        "heightM": 0.11
       },
       {
         "time": "2026-12-14T16:00",
-        "heightM": -0.16
+        "heightM": -0.12
       },
       {
         "time": "2026-12-14T17:00",
-        "heightM": -0.35
+        "heightM": -0.31
       },
       {
         "time": "2026-12-14T18:00",
-        "heightM": -0.46
+        "heightM": -0.43
       },
       {
         "time": "2026-12-14T19:00",
-        "heightM": -0.48
+        "heightM": -0.45
       },
       {
         "time": "2026-12-14T20:00",
-        "heightM": -0.4
+        "heightM": -0.37
       },
       {
         "time": "2026-12-14T21:00",
-        "heightM": -0.25
+        "heightM": -0.22
       },
       {
         "time": "2026-12-14T22:00",
-        "heightM": -0.07
+        "heightM": -0.04
       },
       {
         "time": "2026-12-14T23:00",
-        "heightM": 0.09
+        "heightM": 0.13
+      },
+      {
+        "time": "2026-12-15T00:00",
+        "heightM": 0.25
+      },
+      {
+        "time": "2026-12-15T01:00",
+        "heightM": 0.29
+      },
+      {
+        "time": "2026-12-15T02:00",
+        "heightM": 0.26
+      },
+      {
+        "time": "2026-12-15T03:00",
+        "heightM": 0.17
+      },
+      {
+        "time": "2026-12-15T04:00",
+        "heightM": 0.06
+      },
+      {
+        "time": "2026-12-15T05:00",
+        "heightM": -0.03
+      },
+      {
+        "time": "2026-12-15T06:00",
+        "heightM": -0.07
+      },
+      {
+        "time": "2026-12-15T07:00",
+        "heightM": -0.05
+      },
+      {
+        "time": "2026-12-15T08:00",
+        "heightM": 0.04
+      },
+      {
+        "time": "2026-12-15T09:00",
+        "heightM": 0.18
+      },
+      {
+        "time": "2026-12-15T10:00",
+        "heightM": 0.34
+      },
+      {
+        "time": "2026-12-15T11:00",
+        "heightM": 0.46
+      },
+      {
+        "time": "2026-12-15T12:00",
+        "heightM": 0.53
+      },
+      {
+        "time": "2026-12-15T13:00",
+        "heightM": 0.51
+      },
+      {
+        "time": "2026-12-15T14:00",
+        "heightM": 0.39
+      },
+      {
+        "time": "2026-12-15T15:00",
+        "heightM": 0.2
+      },
+      {
+        "time": "2026-12-15T16:00",
+        "heightM": -0.02
+      },
+      {
+        "time": "2026-12-15T17:00",
+        "heightM": -0.23
+      },
+      {
+        "time": "2026-12-15T18:00",
+        "heightM": -0.4
+      },
+      {
+        "time": "2026-12-15T19:00",
+        "heightM": -0.48
+      },
+      {
+        "time": "2026-12-15T20:00",
+        "heightM": -0.47
+      },
+      {
+        "time": "2026-12-15T21:00",
+        "heightM": -0.36
+      },
+      {
+        "time": "2026-12-15T22:00",
+        "heightM": -0.2
+      },
+      {
+        "time": "2026-12-15T23:00",
+        "heightM": -0.02
       }
     ]
   },
   "moon": [
-    {
-      "date": "2026-12-08",
-      "name": "Waning crescent",
-      "symbol": "☾",
-      "age": 28.2,
-      "illumination": 2,
-      "range": "spring"
-    },
     {
       "date": "2026-12-09",
       "name": "New moon",
@@ -943,21 +935,17 @@
       "age": 4.6,
       "illumination": 22,
       "range": "between"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Waxing crescent",
+      "symbol": "☽",
+      "age": 5.6,
+      "illumination": 32,
+      "range": "between"
     }
   ],
   "events": [
-    {
-      "date": "Tue 8 Dec",
-      "time": "9:15 am",
-      "title": "Strength and Balance Program",
-      "location": ""
-    },
-    {
-      "date": "Tue 8 Dec",
-      "time": "10:00 am",
-      "title": "Library - Rhyme time",
-      "location": "Mallacoota Service Centre and Library"
-    },
     {
       "date": "Wed 9 Dec",
       "time": "6:15 am",
@@ -985,14 +973,14 @@
     {
       "date": "Fri 11 Dec",
       "time": "9:30 am",
-      "title": "Croquet (Reclink)",
-      "location": "Mallacoota Golf and Country Club"
+      "title": "Playgroup",
+      "location": "Mallacoota Preschool and Toy Library"
     },
     {
       "date": "Fri 11 Dec",
       "time": "9:30 am",
-      "title": "Playgroup",
-      "location": "Mallacoota Preschool and Toy Library"
+      "title": "Croquet (Reclink)",
+      "location": "Mallacoota Golf and Country Club"
     },
     {
       "date": "Sat 12 Dec",
@@ -1029,6 +1017,18 @@
       "time": "10:00 am",
       "title": "Toddler Music and Movement (Reclink)",
       "location": ""
+    },
+    {
+      "date": "Tue 15 Dec",
+      "time": "9:15 am",
+      "title": "Strength and Balance Program",
+      "location": ""
+    },
+    {
+      "date": "Tue 15 Dec",
+      "time": "10:00 am",
+      "title": "Library - Rhyme time",
+      "location": "Mallacoota Service Centre and Library"
     }
   ],
   "trail": {

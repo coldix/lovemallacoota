@@ -2,12 +2,18 @@
   "id": "alrafay",
   "slug": "alrafay",
   "name": "alrafay",
+  "business_name": "alrafay",
+  "legalName": null,
   "commonName": null,
   "entityType": "professional",
   "section": "services",
   "categories": [],
+  "category_tags": [],
+  "kind": null,
   "description": "IT consulting services",
   "descriptionShort": "IT consulting services",
+  "description_short": "IT consulting services",
+  "description_long": "IT consulting services",
   "address": {
     "street": "440 W Boughton Rd, Suite 206 Bolingbrook, IL 60440, USA",
     "locality": "Chicago",
@@ -15,7 +21,11 @@
     "postcode": "3892",
     "country": "Australia"
   },
+  "locationKind": "physical",
+  "postalAddress": null,
+  "geo": null,
   "serviceArea": null,
+  "trading": null,
   "phone": "+1 630 946 7863",
   "email": "contact@alrafayconsulting.com",
   "website": "https://alrafayglobal.com/services/microsoft-365/microsoft-teams/",
@@ -26,14 +36,20 @@
     }
   ],
   "social": [],
+  "social_links": [],
   "openingHours": [],
+  "opening_hours": [],
   "meetingTimes": null,
-  "notes_seasonal": null,
   "accessibility": null,
   "images": [],
+  "menu": null,
+  "video": null,
+  "notes_seasonal": null,
   "status": "published",
   "claimable": true,
   "official": false,
+  "registration": null,
+  "related": [],
   "source": {
     "kind": "submitted",
     "note": "Submitted through Add your listing."
@@ -46,6 +62,7 @@
     },
     "lastReviewedAt": "2026-12-11"
   },
+  "schema_type": "ProfessionalService",
   "createdAt": "2026-12-11T12:01:23.301Z",
-  "updatedAt": "2026-12-11T12:09:54.548Z"
+  "updatedAt": "2026-12-11T12:11:16.575Z"
 }

@@ -1,6 +1,17 @@
 ---
 import PolicyPage from "../components/PolicyPage.astro";
+import { SITE_ORIGIN } from "../lib/directory.mjs";
 import { CARDS } from "../lib/social.mjs";
+
+const emergencySchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: "Mallacoota emergency information - official sources",
+  url: `${SITE_ORIGIN}/emergency.html`,
+  description:
+    "Official Mallacoota warnings and emergency information: VicEmergency, the Bureau of Meteorology, CFA, SES and the Shire. In an emergency call 000.",
+  isPartOf: { "@type": "WebSite", name: "Love Mallacoota", url: `${SITE_ORIGIN}/` },
+};
 
 // A page somebody reaches in a hurry. Nothing on it is ours: every line points
 // at the authority that issued it, and the share card stays sober rather than
@@ -18,6 +29,7 @@ import { CARDS } from "../lib/social.mjs";
   accent="First"
   lede="In an emergency call 000. VicEmergency is the official source. This page may be out of date."
 >
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(emergencySchema)} is:inline />
   <div class="emergency-banner"><strong>Life-threatening emergency: call <a href="tel:000">000</a>.</strong><span>Do not rely on Love Mallacoota for warnings or instructions.</span></div>
   <h2>Current official information</h2>
   <ul>

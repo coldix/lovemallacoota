@@ -20,9 +20,12 @@ import {
   editionSocialImage,
   editionTitle,
   loadEditions,
+  publicationName,
+  sectionTitle,
   storiesInOrder,
   storyPath,
 } from "../../../lib/editions.mjs";
+import { SITE_ORIGIN } from "../../../lib/directory.mjs";
 import { clampMeta } from "../../../lib/meta.mjs";
 
 export function getStaticPaths() {
@@ -44,6 +47,19 @@ const { edition, article, section, previous, next } = Astro.props;
 
 // The live issue is read at /edition.html; a closed one at its own address.
 const issuePath = currentEdition()?.week === edition.week ? "/edition.html" : editionPath(edition);
+const canonicalPath = storyPath(edition, article);
+const label = editionLabel(edition);
+
+/** Keep page titles concise for search results while preserving uniqueness. */
+function conciseStoryTitle(headline, issueLabel, limit = 68) {
+  const full = `${headline} - ${issueLabel}`;
+  if (full.length <= limit) return full;
+  const maxHead = Math.max(24, limit - issueLabel.length - 3);
+  const cut = headline.slice(0, maxHead - 3);
+  const space = cut.lastIndexOf(" ");
+  const trimmed = (space > maxHead * 0.5 ? cut.slice(0, space) : cut).replace(/[,;:.\-–—]$/, "").trim();
+  return `${trimmed}... - ${issueLabel}`;
+}
 
 /** Markup stripped, so the search snippet reads as a sentence. */
 const plain = (article.body || [])
@@ -54,18 +70,43 @@ const plain = (article.body || [])
   .trim();
 // Led by the issue, because a piece carried from a weekly into the monthly
 // has a page in each, and two pages must not share a description.
-const description = clampMeta(`${editionLabel(edition)}: ${plain || article.title}`);
+const description = clampMeta(`${label}: ${plain || article.title}`);
 const socialImage = article.image?.url || editionSocialImage(edition);
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  headline: article.title,
+  description: plain ? clampMeta(plain) : article.title,
+  datePublished: article.publishedAt || edition.monthStart || edition.weekStart || undefined,
+  articleSection: sectionTitle(article.section),
+  author: article.byline ? { "@type": "Person", name: article.byline } : undefined,
+  about: article.subject?.name ? { "@type": "Person", name: article.subject.name } : undefined,
+  image: `${SITE_ORIGIN}${socialImage}`,
+  url: `${SITE_ORIGIN}${canonicalPath}`,
+  mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_ORIGIN}${canonicalPath}` },
+  isPartOf: {
+    "@type": "PublicationIssue",
+    name: `${publicationName(edition)} - ${label}`,
+    url: `${SITE_ORIGIN}${issuePath}`,
+  },
+  publisher: { "@id": `${SITE_ORIGIN}/#publisher` },
+  isAccessibleForFree: true,
+};
 ---
 <BaseLayout
-  title={`${article.title} - ${editionLabel(edition)}`}
+  title={conciseStoryTitle(article.title, label)}
   description={description}
-  canonicalPath={storyPath(edition, article)}
+  canonicalPath={canonicalPath}
   active="edition"
   ogType="article"
   socialImage={socialImage}
   showSurvey={false}
 >
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(articleSchema)} is:inline />
+  {article.publishedAt && (
+    <meta slot="head" property="article:published_time" content={article.publishedAt} />
+  )}
   <main>
     <Breadcrumbs
       trail={[

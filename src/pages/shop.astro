@@ -1,7 +1,19 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
 import PageHero from "../components/PageHero.astro";
+import { SITE_ORIGIN } from "../lib/directory.mjs";
 import { CARDS } from "../lib/social.mjs";
+
+const shopSchema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  name: "Shop Mallacoota Art, Merch & Prints",
+  url: `${SITE_ORIGIN}/shop.html`,
+  description:
+    "Fine art panoramic photography at art.oze.au, wildlife apparel and merchandise on Redbubble, and links to local Mallacoota traders and OZE Markets.",
+  isPartOf: { "@type": "WebSite", name: "Love Mallacoota", url: `${SITE_ORIGIN}/` },
+};
 ---
 
 <BaseLayout
@@ -11,6 +23,7 @@ import { CARDS } from "../lib/social.mjs";
   socialImage={CARDS.shop}
   active="shop"
 >
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(shopSchema)} is:inline />
   <PageHero
     prefix="Shop &"
     accent="Support"
@@ -18,6 +31,7 @@ import { CARDS } from "../lib/social.mjs";
   />
 
   <main>
+    <Breadcrumbs trail={[{ name: "Shop & Gallery", path: "/shop.html" }]} />
     <!-- YouTube support strip -->
     <section class="glass-card sheen content-block reveal" aria-labelledby="yt-support-title">
       <div class="shop-support-strip">
@@ -168,6 +182,9 @@ import { CARDS } from "../lib/social.mjs";
               <a href="/directory.html" class="btn btn-primary">
                 Browse Town Directory &rarr;
               </a>
+              <a href="/markets.html" class="btn btn-ghost">
+                Local Markets &rarr;
+              </a>
               <a href="/food.html" class="btn btn-ghost">
                 Eat &amp; Drink &rarr;
               </a>
@@ -228,12 +245,44 @@ import { CARDS } from "../lib/social.mjs";
           <span class="related-sites-kicker">Regional Network</span>
           <h3 class="related-sites-title">Related Regional Sites</h3>
           <p class="related-sites-lead">
-            Related regional sites: Explore our factual sister guide at <a href="https://gaboisland.au/shop/" target="_blank" rel="noopener noreferrer">gaboisland.au/shop</a>, and the fictional hospitality showcase at <a href="https://girl.oze.au/shop" target="_blank" rel="noopener noreferrer">girl.oze.au/shop</a>.
+            Related regional sites: Find weekend markets across the region at <a href="https://markets.oze.au/" target="_blank" rel="noopener noreferrer">markets.oze.au</a>, explore our factual sister guide at <a href="https://gaboisland.au/shop/" target="_blank" rel="noopener noreferrer">gaboisland.au/shop</a>, and the fictional hospitality showcase at <a href="https://girl.oze.au/shop" target="_blank" rel="noopener noreferrer">girl.oze.au/shop</a>.
           </p>
         </div>
 
         <div class="related-sites-grid">
-          <!-- 1. Gabo Island Guide -->
+          <!-- 1. OZE Markets -->
+          <a
+            href="https://markets.oze.au/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="related-site-card"
+            id="related-site-markets"
+          >
+            <div class="related-site-logo-wrap">
+              <img
+                src="/images/logos/love-mallacoota-emblem-512.webp"
+                alt="OZE regional emblem"
+                width="92"
+                height="92"
+                class="related-site-logo"
+                loading="lazy"
+              />
+            </div>
+            <div class="related-site-info">
+              <div class="related-site-tag-wrap">
+                <span class="related-site-tag tag-factual">Regional Markets Guide</span>
+              </div>
+              <h4>markets.oze.au</h4>
+              <p>
+                Local markets this weekend across the Wilderness Coast, East Gippsland, the Sapphire Coast and the Monaro - with drive times, calendar feeds and free stallholder listings.
+              </p>
+              <span class="related-site-link">
+                Visit markets.oze.au <span aria-hidden="true">&rarr;</span>
+              </span>
+            </div>
+          </a>
+
+          <!-- 2. Gabo Island Guide -->
           <a
             href="https://gaboisland.au/shop/"
             target="_blank"

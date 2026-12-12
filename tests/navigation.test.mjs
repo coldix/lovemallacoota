@@ -171,6 +171,7 @@ test("breadcrumbs match the navigation, and start at Home", async () => {
     "edition.html": ["Home", "Coota"],
     "archive.html": ["Home", "Archive"],
     "calendar.html": ["Home", "What's On"],
+    "markets.html": ["Home", "What's On", "Markets"],
     "emergency.html": ["Home", "Emergency"],
     "listing/mallacoota-bakery.html": ["Home", "Directory", "Eat & Drink", "Mallacoota Bakery"],
   };
@@ -277,4 +278,49 @@ test("the edition page leads with the orange Submit a story button, then the con
   assert.ok(hero.includes("Submit a story"), "the submit button is not in the heading");
   const contents = html.indexOf('id="contents"');
   assert.ok(contents > button, "the contents should follow the heading");
+});
+
+test("every indexable page is listed in sitemap.xml", async () => {
+  const entries = new Set(sitemapEntries("2026-01-01").map((entry) => entry.path));
+  for (const page of await allPages()) {
+    const html = await read(page);
+    if (/noindex/.test(meta(html, "robots") || "")) continue;
+    const path = page === "index.html" ? "/" : `/${page}`;
+    assert.ok(entries.has(path), `${path} is indexable but missing from sitemap.xml`);
+  }
+});
+
+test("SEO and AI metadata, JSON-LD and llms.txt assets resolve", async () => {
+  const home = await read("index.html");
+  const homeSchemas = [...home.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(
+    (m) => JSON.parse(m[1])
+  );
+  const org = homeSchemas.find((s) => s["@type"] === "Organization");
+  assert.ok(org?.logo, "home page Organization schema has no logo");
+  await access(new URL(`.${new URL(org.logo).pathname}`, dist));
+
+  const site = homeSchemas.find((s) => s["@type"] === "WebSite");
+  assert.equal(site?.potentialAction?.["@type"], "SearchAction");
+
+  const llms = await read("llms.txt");
+  assert.match(llms, /https:\/\/markets\.oze\.au\//);
+  assert.match(llms, /https:\/\/lovemallacoota\.au\/markets\.html/);
+  for (const match of llms.matchAll(/https:\/\/lovemallacoota\.au(\/data\/[^\s)]+\.json)/g)) {
+    await access(new URL(`.${match[1]}`, dist));
+  }
+
+  const markets = await read("markets.html");
+  assert.match(markets, /Mallacoota Artisans and Produce Market/);
+  assert.match(markets, /https:\/\/markets\.oze\.au\/embed\/weekend\/\?town=mallacoota/);
+  const marketSchemas = [
+    ...markets.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g),
+  ].map((m) => JSON.parse(m[1])["@type"]);
+  assert.ok(marketSchemas.includes("CollectionPage"));
+  assert.ok(marketSchemas.includes("FAQPage"));
+
+  const story = await read("edition/2026-09/w35-editorial.html");
+  const storySchemas = [
+    ...story.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g),
+  ].map((m) => JSON.parse(m[1])["@type"]);
+  assert.ok(storySchemas.includes("NewsArticle"));
 });

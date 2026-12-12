@@ -1,0 +1,351 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import PageHero from "../components/PageHero.astro";
+import { SITE_ORIGIN } from "../lib/directory.mjs";
+import { loadDataFile } from "../lib/editions.mjs";
+import { CARDS } from "../lib/social.mjs";
+
+const marketsData = loadDataFile("markets-nearby.json", {
+  source: "OZE Markets",
+  sourceUrl: "https://markets.oze.au/",
+  embedUrl: "https://markets.oze.au/embed/weekend/?town=mallacoota",
+  calendarFeedUrl: "https://markets.oze.au/calendar/all.ics",
+  syncedAt: null,
+  regionalTotal: 44,
+  mallacoota: [],
+  nearby: [],
+});
+
+const localMarkets = marketsData.mallacoota || [];
+const nearbyMarkets = marketsData.nearby || [];
+const primaryMarket = localMarkets.find((m) => m.id === "mallacoota-artisans-and-produce-market") || localMarkets[0];
+
+const DATE_FMT = new Intl.DateTimeFormat("en-AU", {
+  weekday: "short",
+  day: "numeric",
+  month: "short",
+  year: "numeric",
+  timeZone: "Australia/Melbourne",
+});
+
+function formatDate(isoDate) {
+  const parsed = new Date(`${isoDate}T12:00:00+11:00`);
+  return Number.isNaN(parsed.valueOf()) ? isoDate : DATE_FMT.format(parsed);
+}
+
+function melbourneOffset(isoDate) {
+  // AEDT runs from the first Sunday in October to the first Sunday in April.
+  const probe = new Date(`${isoDate}T12:00:00Z`);
+  const tz = new Intl.DateTimeFormat("en-AU", {
+    timeZone: "Australia/Melbourne",
+    timeZoneName: "shortOffset",
+  })
+    .formatToParts(probe)
+    .find((part) => part.type === "timeZoneName")?.value;
+  const match = /GMT([+-]\d+)/.exec(tz || "");
+  if (!match) return "+10:00";
+  const hours = Number(match[1]);
+  const sign = hours >= 0 ? "+" : "-";
+  return `${sign}${String(Math.abs(hours)).padStart(2, "0")}:00`;
+}
+
+const nextDate = primaryMarket?.upcomingDates?.[0] || null;
+
+const collectionSchema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  name: "Mallacoota Markets",
+  url: `${SITE_ORIGIN}/markets.html`,
+  description:
+    "Mallacoota's monthly artisans and produce market, annual festival market, and nearby weekend markets powered by OZE Markets.",
+  isPartOf: { "@type": "WebSite", name: "Love Mallacoota", url: `${SITE_ORIGIN}/` },
+  relatedLink: [marketsData.sourceUrl],
+  mainEntity: {
+    "@type": "ItemList",
+    itemListElement: localMarkets.map((market, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: market.name,
+      url: market.url,
+    })),
+  },
+};
+
+const eventSchema =
+  primaryMarket && nextDate
+    ? {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        name: primaryMarket.name,
+        description: `${primaryMarket.description} ${primaryMarket.schedule}${primaryMarket.hours ? `, ${primaryMarket.hours}` : ""}.`,
+        startDate: `${nextDate}T09:00:00${melbourneOffset(nextDate)}`,
+        endDate: `${nextDate}T13:00:00${melbourneOffset(nextDate)}`,
+        eventStatus: "https://schema.org/EventScheduled",
+        eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+        location: {
+          "@type": "Place",
+          name: "Mudbrick Pavilion and Lions Park",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: primaryMarket.venue,
+            addressLocality: "Mallacoota",
+            addressRegion: "VIC",
+            postalCode: "3892",
+            addressCountry: "AU",
+          },
+          geo:
+            primaryMarket.lat && primaryMarket.lng
+              ? {
+                  "@type": "GeoCoordinates",
+                  latitude: primaryMarket.lat,
+                  longitude: primaryMarket.lng,
+                }
+              : undefined,
+        },
+        image: [`${SITE_ORIGIN}${CARDS.markets}`],
+        url: primaryMarket.url,
+        isAccessibleForFree: true,
+      }
+    : null;
+
+const faqs = [
+  {
+    q: "When is the Mallacoota market?",
+    a: "The Mallacoota Artisans and Produce Market usually runs on the 1st Saturday of the month from 9 am to 1 pm, with extra markets sometimes added over the December summer holidays. Because public listings vary between 8 am-12 pm and 9 am-1 pm and dates are marked 'Not checked yet' until an organiser confirms them, check OZE Markets before travelling.",
+  },
+  {
+    q: "Where is the Mallacoota market held?",
+    a: "At the Mudbrick Pavilion and Lions Park, 1 Develling Drive (Mallacoota Community Precinct). The annual Wild Harvest Seafood Festival market takes place on the Mallacoota foreshore in late September.",
+  },
+  {
+    q: "What markets are on near Mallacoota this weekend?",
+    a: "Use OZE Markets (markets.oze.au) to see every market on this weekend sorted by drive time from Mallacoota - covering the Wilderness Coast, East Gippsland, the Sapphire Coast (Eden, Nethercote, Pambula, Merimbula, Wyndham) and the Monaro.",
+  },
+  {
+    q: "How can stallholders or market organisers update a listing?",
+    a: "Market organisers can claim their market on OZE Markets to confirm dates, manage stall requests and mark listings as checked by the organiser. Stallholders can create a free listing with photos and tag the markets they attend.",
+  },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.a,
+    },
+  })),
+};
+---
+<BaseLayout
+  title="Mallacoota Markets - Monthly Market, Dates & OZE Markets"
+  description="Mallacoota Artisans and Produce Market (1st Saturday, 9 am to 1 pm), Wild Harvest Seafood Festival, and live weekend markets nearby via markets.oze.au."
+  canonicalPath="/markets.html"
+  active="markets"
+  showAds={true}
+  socialImage={CARDS.markets}
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(collectionSchema)} is:inline />
+  {eventSchema && <script slot="head" type="application/ld+json" set:html={JSON.stringify(eventSchema)} is:inline />}
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(faqSchema)} is:inline />
+
+  <PageHero
+    eyebrow="Mallacoota & District"
+    prefix="Local"
+    accent="Markets"
+    lede="Mallacoota's monthly artisans and produce market, annual festival stalls, and a live weekend finder across East Gippsland, the Sapphire Coast and the Monaro - powered by our new sister site OZE Markets."
+  >
+    <div class="hero-cta">
+      <a href={marketsData.sourceUrl} target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+        Explore OZE Markets →
+      </a>
+      <a href="https://markets.oze.au/map/" target="_blank" rel="noopener noreferrer" class="btn btn-coral">
+        Markets Map
+      </a>
+      <a href="https://markets.oze.au/calendar/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+        Subscribe to Calendar
+      </a>
+    </div>
+  </PageHero>
+
+  <main>
+    <Breadcrumbs trail={[{ name: "What's On", path: "/calendar.html" }, { name: "Markets", path: "/markets.html" }]} />
+
+    <section class="glass-card sheen content-block reveal" aria-labelledby="mallacoota-markets-heading">
+      <h2 id="mallacoota-markets-heading" class="section-title">In Mallacoota</h2>
+      <p class="section-sub">
+        Local market details synced from <a href={marketsData.sourceUrl} target="_blank" rel="noopener noreferrer">OZE Markets (markets.oze.au)</a>.
+        Listings marked not checked come from public sources until their organiser confirms them - check OZE Markets before travelling.
+      </p>
+
+      <div class="markets-grid">
+        {localMarkets.map((market) => (
+          <article class="market-card">
+            <p class="listing-kicker">
+              <span class="listing-badge">{market.type === "event" ? "Annual Festival" : "Monthly Market"}</span>
+              <span class="listing-badge">{market.verified ? "Checked by organiser" : "Not checked yet"}</span>
+            </p>
+            <h3>
+              <a href={market.url} target="_blank" rel="noopener noreferrer">{market.name}</a>
+            </h3>
+            {market.description && <p class="market-desc">{market.description}</p>}
+
+            <dl class="listing-facts">
+              <dt>When</dt>
+              <dd>{market.schedule}</dd>
+              {market.hours && (
+                <>
+                  <dt>Hours</dt>
+                  <dd>{market.hours}</dd>
+                </>
+              )}
+              <dt>Where</dt>
+              <dd>{market.venue}, {market.town} {market.state}</dd>
+              {market.stalls?.length > 0 && (
+                <>
+                  <dt>Stalls</dt>
+                  <dd>{market.stalls.join(", ")}</dd>
+                </>
+              )}
+              {market.upcomingDates?.length > 0 && (
+                <>
+                  <dt>Next dates</dt>
+                  <dd>{market.upcomingDates.slice(0, 4).map(formatDate).join(" · ")}</dd>
+                </>
+              )}
+            </dl>
+
+            {market.notes && <p class="market-note">{market.notes}</p>}
+
+            {market.localListings?.length > 0 && (
+              <p class="market-local-links">
+                In the town directory:{" "}
+                {market.localListings.map((item, idx) => (
+                  <>
+                    {idx > 0 && " · "}
+                    <a href={item.href}>{item.label}</a>
+                  </>
+                ))}
+              </p>
+            )}
+
+            <div class="market-actions">
+              <a class="btn btn-primary btn-sm" href={market.url} target="_blank" rel="noopener noreferrer">
+                Dates, stalls &amp; map on OZE Markets →
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="glass-card sheen content-block reveal" aria-labelledby="weekend-widget-heading">
+      <h2 id="weekend-widget-heading" class="section-title">On this weekend near Mallacoota</h2>
+      <p class="section-sub">
+        Live from <a href={marketsData.sourceUrl} target="_blank" rel="noopener noreferrer">markets.oze.au</a>, sorted nearest first with drive times.
+        OZE Markets is growing quickly across the region and updates this panel automatically.
+      </p>
+      <div class="markets-embed-wrap">
+        <iframe
+          src={marketsData.embedUrl}
+          title="Markets on this weekend near Mallacoota from OZE Markets"
+          width="100%"
+          height="560"
+          loading="lazy"
+          class="markets-embed-frame"
+        ></iframe>
+      </div>
+      <div class="edition-actions">
+        <a class="btn btn-coral" href={marketsData.sourceUrl} target="_blank" rel="noopener noreferrer">
+          Open full weekend finder on markets.oze.au →
+        </a>
+        <a class="btn btn-ghost" href="/calendar.html">Mallacoota What's On</a>
+      </div>
+    </section>
+
+    {nearbyMarkets.length > 0 && (
+      <section class="glass-card sheen content-block reveal" aria-labelledby="nearby-markets-heading">
+        <h2 id="nearby-markets-heading" class="section-title">Day-trip markets within 95 minutes</h2>
+        <p class="section-sub">
+          Across the border on the Sapphire Coast, nearest first from Mallacoota. More markets across East Gippsland and the Monaro are being added continuously on OZE Markets.
+        </p>
+        <ul class="markets-nearby-list">
+          {nearbyMarkets.map((market) => (
+            <li class="markets-nearby-item">
+              <div class="markets-nearby-head">
+                <a href={market.url} target="_blank" rel="noopener noreferrer">{market.name}</a>
+                <span class="markets-drive">{market.town}, {market.state} · ~{market.driveMinutes} min drive</span>
+              </div>
+              <p class="markets-nearby-meta">
+                {market.schedule}
+                {market.hours ? ` · ${market.hours}` : ""}
+                {market.venue ? ` · ${market.venue}` : ""}
+              </p>
+            </li>
+          ))}
+        </ul>
+        <div class="edition-actions">
+          <a class="btn btn-primary" href="https://markets.oze.au/markets/" target="_blank" rel="noopener noreferrer">
+            Browse all {marketsData.regionalTotal}+ regional markets →
+          </a>
+          <a class="btn btn-ghost" href="https://markets.oze.au/map/" target="_blank" rel="noopener noreferrer">
+            See every market on the map
+          </a>
+        </div>
+      </section>
+    )}
+
+    <section class="glass-card sheen content-block reveal" aria-labelledby="use-oze-markets-heading">
+      <h2 id="use-oze-markets-heading" class="section-title">Use &amp; help build OZE Markets</h2>
+      <p class="section-sub">
+        Made in Mallacoota for locals, travellers and market stallholders across the far south-east corner.
+      </p>
+      <div class="links-grid">
+        <a href="https://markets.oze.au/" target="_blank" rel="noopener noreferrer" class="link-card">
+          <span class="arrow" aria-hidden="true">↗</span>
+          <span class="emoji" aria-hidden="true">🧭</span>
+          <h3>This weekend &amp; drive times</h3>
+          <p>Pick any town from Bairnsdale to Narooma or Cooma and see what is on this weekend, nearest first.</p>
+        </a>
+        <a href="https://markets.oze.au/calendar/" target="_blank" rel="noopener noreferrer" class="link-card">
+          <span class="arrow" aria-hidden="true">↗</span>
+          <span class="emoji" aria-hidden="true">📅</span>
+          <h3>Phone calendar feeds</h3>
+          <p>Subscribe once on iPhone, Google Calendar or Outlook and market dates update in your diary automatically.</p>
+        </a>
+        <a href="https://markets.oze.au/stallholders/" target="_blank" rel="noopener noreferrer" class="link-card">
+          <span class="arrow" aria-hidden="true">↗</span>
+          <span class="emoji" aria-hidden="true">🧺</span>
+          <h3>Stallholders: free listing</h3>
+          <p>Create a free stallholder page with photos and let shoppers see which markets you are attending.</p>
+        </a>
+        <a href="https://markets.oze.au/organisers/" target="_blank" rel="noopener noreferrer" class="link-card">
+          <span class="arrow" aria-hidden="true">↗</span>
+          <span class="emoji" aria-hidden="true">✅</span>
+          <h3>Organisers: claim your market</h3>
+          <p>Confirm your dates, mark your market as checked, see stall requests and set up a site plan (free).</p>
+        </a>
+      </div>
+      <p class="market-correct-note">
+        Spot a wrong time or a market we have not added yet?{" "}
+        <a href="https://markets.oze.au/correct/" target="_blank" rel="noopener noreferrer">Report a problem on OZE Markets</a>.
+      </p>
+    </section>
+
+    <section class="glass-card sheen content-block reveal" aria-labelledby="markets-faq-heading">
+      <h2 id="markets-faq-heading" class="section-title">Common questions</h2>
+      <dl class="markets-faq">
+        {faqs.map((item) => (
+          <div class="markets-faq-item">
+            <dt>{item.q}</dt>
+            <dd>{item.a}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  </main>
+</BaseLayout>

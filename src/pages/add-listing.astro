@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
 import PageHero from "../components/PageHero.astro";
 import { FORM_ENTITY_TYPES, ENTITY_TYPES, SECTIONS } from "../lib/directory-model.mjs";
 
@@ -21,6 +22,7 @@ import { CARDS } from "../lib/social.mjs";
     lede="Free for businesses, clubs, trades and community organisations. We email a code to the public address you give; nothing goes live until that code is entered."
   />
   <main>
+    <Breadcrumbs trail={[{ name: "Directory", path: "/directory.html" }, { name: "Add your listing", path: "/add-listing.html" }]} />
     <section class="glass-card sheen content-block reveal">
       <form id="listing-form" class="form-grid" method="post" action="/api/listing" enctype="multipart/form-data">
         <input type="hidden" name="kind" value="add" />

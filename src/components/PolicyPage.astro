@@ -30,6 +30,7 @@ const crumb = props.crumb || `${props.prefix} ${props.accent}`;
   socialImage={props.socialImage}
   showSurvey={props.showSurvey ?? true}
 >
+  <slot name="head" slot="head" />
   <PageHero prefix={props.prefix} accent={props.accent} lede={props.lede} />
   <main>
     <Breadcrumbs trail={[{ name: crumb, path: props.canonicalPath }]} />

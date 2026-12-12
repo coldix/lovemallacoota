@@ -1,0 +1,186 @@
+{
+  "source": "OZE Markets",
+  "sourceUrl": "https://markets.oze.au/",
+  "embedUrl": "https://markets.oze.au/embed/weekend/?town=mallacoota",
+  "calendarFeedUrl": "https://markets.oze.au/calendar/all.ics",
+  "syncedAt": "2026-12-12T10:05:54.594Z",
+  "regionalTotal": 44,
+  "mallacoota": [
+    {
+      "id": "mallacoota-artisans-and-produce-market",
+      "name": "Mallacoota Artisans and Produce Market",
+      "type": "market",
+      "town": "Mallacoota",
+      "state": "VIC",
+      "venue": "Mudbrick Pavilion and Lions Park, 1 Develling Drive (Mallacoota Community Precinct)",
+      "lat": -37.559,
+      "lng": 149.759,
+      "schedule": "1st Saturday of the month",
+      "hours": "9 am to 1 pm",
+      "description": "Monthly market of local produce, food, arts and handmade goods at the Mudbrick Pavilion and Lions Park.",
+      "stalls": [
+        "produce",
+        "craft",
+        "community"
+      ],
+      "notes": "Extra market on Saturday 19/12/2026 at the usual times. Listings give different hours, starting at 8am or 9am and finishing at 12pm or 1pm, so check before you go.",
+      "verified": null,
+      "url": "https://markets.oze.au/markets/mallacoota-artisans-and-produce-market/",
+      "localListings": [
+        {
+          "label": "Mudbrick Hall",
+          "href": "/listing/mudbrick-hall.html"
+        },
+        {
+          "label": "Mallacoota Halls and Recreation Community Precinct",
+          "href": "/listing/mallacoota-halls-and-recreation-community-precinct-gum.html"
+        }
+      ],
+      "upcomingDates": [
+        "2026-12-19",
+        "2027-01-02",
+        "2027-02-06",
+        "2027-03-06",
+        "2027-04-03",
+        "2027-05-01"
+      ]
+    },
+    {
+      "id": "wild-harvest-seafood-festival",
+      "name": "Wild Harvest Seafood Festival",
+      "type": "event",
+      "town": "Mallacoota",
+      "state": "VIC",
+      "venue": "Mallacoota foreshore",
+      "lat": -37.559,
+      "lng": 149.759,
+      "schedule": "Usually late September",
+      "hours": null,
+      "description": "Mallacoota's three-day celebration of local seafood, beer, wine and produce, with a market among the events.",
+      "stalls": [
+        "produce",
+        "food",
+        "craft"
+      ],
+      "notes": "Date to be confirmed. Usually late September.",
+      "verified": null,
+      "url": "https://markets.oze.au/markets/wild-harvest-seafood-festival/",
+      "localListings": [],
+      "upcomingDates": []
+    }
+  ],
+  "nearby": [
+    {
+      "id": "eden-community-market",
+      "name": "Eden Community Market",
+      "type": "market",
+      "town": "Eden",
+      "state": "NSW",
+      "region": "sapphire",
+      "venue": "Eden Uniting Church hall and community garden, 18-20 Chandos Street, Eden",
+      "schedule": "3rd Saturday of the month",
+      "hours": "9 am to 1 pm",
+      "driveMinutes": 58,
+      "verified": null,
+      "url": "https://markets.oze.au/markets/eden-community-market/"
+    },
+    {
+      "id": "eden-whale-festival",
+      "name": "Eden Whale Festival",
+      "type": "event",
+      "town": "Eden",
+      "state": "NSW",
+      "region": "sapphire",
+      "venue": "Eden town centre and wharf",
+      "schedule": "Usually a weekend in October",
+      "hours": null,
+      "driveMinutes": 58,
+      "verified": null,
+      "url": "https://markets.oze.au/markets/eden-whale-festival/"
+    },
+    {
+      "id": "nethercote-produce-market",
+      "name": "Nethercote Produce Market",
+      "type": "market",
+      "town": "Nethercote",
+      "state": "NSW",
+      "region": "sapphire",
+      "venue": "Nethercote Hall, corner Back Creek Road and Nethercote Road, Nethercote",
+      "schedule": "4th Saturday of the month, in January, April, July and October",
+      "hours": "8 am to noon",
+      "driveMinutes": 65,
+      "verified": null,
+      "url": "https://markets.oze.au/markets/nethercote-produce-market/"
+    },
+    {
+      "id": "pambula-village-market",
+      "name": "Pambula Village Market",
+      "type": "market",
+      "town": "Pambula",
+      "state": "NSW",
+      "region": "sapphire",
+      "venue": "Pambula sports grounds (South Coast Management Park), Narregol Street, Pambula",
+      "schedule": "2nd Sunday of the month",
+      "hours": "8 am to 12:30 pm",
+      "driveMinutes": 75,
+      "verified": null,
+      "url": "https://markets.oze.au/markets/pambula-village-market/"
+    },
+    {
+      "id": "sapphire-farmers-market",
+      "name": "Sapphire Farmers Market",
+      "type": "market",
+      "town": "Pambula",
+      "state": "NSW",
+      "region": "sapphire",
+      "venue": "Oaklands lawns, 3456 Princes Highway, Pambula (event centre if wet)",
+      "schedule": "Every Wednesday",
+      "hours": null,
+      "driveMinutes": 75,
+      "verified": null,
+      "url": "https://markets.oze.au/markets/sapphire-farmers-market/"
+    },
+    {
+      "id": "merimbula-new-years-eve-market",
+      "name": "Merimbula New Year's Eve Market",
+      "type": "event",
+      "town": "Merimbula",
+      "state": "NSW",
+      "region": "sapphire",
+      "venue": "Merimbula town centre",
+      "schedule": "Usually New Year's Eve",
+      "hours": null,
+      "driveMinutes": 82,
+      "verified": null,
+      "url": "https://markets.oze.au/markets/merimbula-new-years-eve-market/"
+    },
+    {
+      "id": "merimbula-seaside-market",
+      "name": "Merimbula Seaside Market",
+      "type": "market",
+      "town": "Merimbula",
+      "state": "NSW",
+      "region": "sapphire",
+      "venue": "Ford Park, between the Fishpen and Main Beach, Merimbula",
+      "schedule": "3rd Sunday of the month",
+      "hours": "8 am to 12:30 pm",
+      "driveMinutes": 82,
+      "verified": null,
+      "url": "https://markets.oze.au/markets/merimbula-seaside-market/"
+    },
+    {
+      "id": "wyndham-village-market",
+      "name": "Wyndham Village Market",
+      "type": "market",
+      "town": "Wyndham",
+      "state": "NSW",
+      "region": "sapphire",
+      "venue": "Wyndham Hall, Wyndham",
+      "schedule": "4th Sunday of the month",
+      "hours": "8:30 am to 1 pm",
+      "driveMinutes": 91,
+      "verified": null,
+      "url": "https://markets.oze.au/markets/wyndham-village-market/"
+    }
+  ]
+}

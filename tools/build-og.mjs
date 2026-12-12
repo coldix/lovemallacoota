@@ -205,6 +205,14 @@ export const FIXED_CARDS = [
     subtitle: "Markets, meetups, workshops and club nights",
   },
   {
+    out: "markets.jpg",
+    photo: bankPath("mallacoota-town"),
+    crop: "right",
+    eyebrow: "Mallacoota & district",
+    title: "Local Markets",
+    subtitle: "Monthly market, festivals and nearby markets via OZE Markets",
+  },
+  {
     out: "directory.jpg",
     photo: bankPath("mallacoota-town"),
     crop: "left",

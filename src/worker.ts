@@ -66,6 +66,7 @@ const MOVED_PATHS = new Map([
   ["/stay", "/accom.html"],
   ["/do-see", "/activity.html"],
   ["/calendar", "/calendar.html"],
+  ["/markets", "/markets.html"],
   ["/contact", "/contact.html"],
   ["/takedown", "/takedown.html"],
   ["/food", "/food.html"],
@@ -183,6 +184,7 @@ function redirectToCanonical(url: URL): Response {
  *   cloudflareinsights  the analytics beacon Cloudflare injects at the edge,
  *                       which the policy blocked until it was named here
  *   calendar.google.com the What's On embed
+ *   markets.oze.au      the OZE Markets weekend widget on Markets and What's On
  * 'unsafe-inline' for scripts is regrettable and load-bearing: the theme
  * flash-guard, the analytics config and the page-level handlers are all inline
  * script blocks. Removing it means giving every one of them a nonce, which the
@@ -200,7 +202,7 @@ const CSP = [
   // died without an iframe, without a token and without an error. Every form on
   // the site failed from launch until 31 August 2026 for this reason.
   "connect-src 'self' https://challenges.cloudflare.com https://ads.oze.au https://www.google-analytics.com https://region1.google-analytics.com https://cloudflareinsights.com https://static.cloudflareinsights.com https://api.stripe.com https://merchant-ui-api.stripe.com https://r.stripe.com",
-  "frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com https://calendar.google.com https://challenges.cloudflare.com https://kuula.co https://js.stripe.com https://checkout.link.com",
+  "frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com https://calendar.google.com https://markets.oze.au https://challenges.cloudflare.com https://kuula.co https://js.stripe.com https://checkout.link.com",
   "form-action 'self'",
   "base-uri 'self'",
   "frame-ancestors 'self'",

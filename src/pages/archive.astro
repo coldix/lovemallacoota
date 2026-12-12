@@ -14,12 +14,23 @@ import {
   loadEditions,
 } from "../lib/editions.mjs";
 import { CARDS } from "../lib/social.mjs";
+import { SITE_ORIGIN } from "../lib/directory.mjs";
 
 const archive = loadArchive();
 const issues = archiveIssues(archive);
 const editions = loadEditions();
 const monthlies = editions.filter(isMonthly);
 const weeklies = editions.filter((edition) => !isMonthly(edition));
+
+const archiveHubSchema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  name: "Mallacoota Community History & Archive Hub",
+  url: `${SITE_ORIGIN}/archive.html`,
+  description:
+    "Historical archive hub for Mallacoota, featuring past editions of Coota, weekly digital editions, and catalogued issues of The Mallacoota Mouth.",
+  isPartOf: { "@type": "WebSite", name: "Love Mallacoota", url: `${SITE_ORIGIN}/` },
+};
 ---
 <BaseLayout
   title="Mallacoota Community History & Archive Hub"
@@ -28,6 +39,7 @@ const weeklies = editions.filter((edition) => !isMonthly(edition));
   active="archive"
   socialImage={CARDS.archive}
 >
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(archiveHubSchema)} is:inline />
   <PageHero
     eyebrow="Community history"
     prefix="Mallacoota"

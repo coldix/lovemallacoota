@@ -292,6 +292,10 @@ document.addEventListener("DOMContentLoaded", () => {
     bindRow(tagRow, "tag", (value) => { activeTag = value; });
     bindRow(sectionRow, "section", (value) => { activeSection = value; });
     bindRow(typeRow, "type", (value) => { activeType = value; });
+    if (searchInput) {
+      const initialQuery = new URLSearchParams(location.search).get("q");
+      if (initialQuery) searchInput.value = initialQuery;
+    }
     searchInput?.addEventListener("input", render);
     render();
   })();

@@ -1,3 +1,28 @@
+# Handover — 12 December 2026
+
+Release **v2.05** (`main`), rebased cleanly onto `origin/main` (`904449b`, v2.04)
+and published via GitHub Actions (`.github/workflows/deploy.yml`).
+
+## What changed on 12 December 2026
+
+**Local Markets & OZE Markets integration** (`tools/sync-markets.mjs`, `data/markets-nearby.json`, `src/pages/markets.astro`)
+- Added `tools/sync-markets.mjs` (`pnpm run markets:sync`) to snapshot Mallacoota and nearby markets (within 95 minutes' drive) from `https://markets.oze.au/` into `data/markets-nearby.json` so builds stay static and offline.
+- Added `/markets.html` (`src/pages/markets.astro`) with Mallacoota's *Mallacoota Artisans and Produce Market* and *Wild Harvest Seafood Festival* details, the live `https://markets.oze.au/embed/weekend/?town=mallacoota` widget, nearby day-trip markets, and calls to action for visitors, stallholders, and organisers to use `markets.oze.au`.
+- Integrated markets across the home page (`src/pages/index.astro`), What's On (`src/pages/calendar.astro` with live embed), nav menu (`src/components/SiteNav.astro`), footer (`src/components/SiteFooter.astro`), Do & See (`src/pages/activity.astro`), Shop (`src/pages/shop.astro`), and Submit Event (`src/pages/submit-event.astro`).
+- Generated `images/og/markets.jpg` (`tools/build-og.mjs`, `src/lib/social.mjs`), added `/markets` -> `/markets.html` redirect and `https://markets.oze.au` in CSP `frame-src` (`src/worker.ts`).
+
+**Search (SEO) & AI discoverability audit**
+- `robots.txt`: preserved `Disallow: /api/` and explicitly welcomed major AI search/assistant crawlers.
+- `src/pages/llms.txt.js`: added the Local Markets / OZE Markets section, sister OZE regional sites, `/markets.html`, `/mouth.html`, `/shop.html`, `/takedown.html`, and `/data/markets-nearby.json` + `/data/radio-program.json`.
+- `tools/public-files.mjs`: ensured `data/bus-timetable.json`, `data/radio-program.json`, and `data/markets-nearby.json` ship in `dist/data/`.
+- `src/pages/sitemap.xml.js`: added `/markets.html` and `/mouth.html` so every indexable page is listed.
+- `src/layouts/BaseLayout.astro` & `assets/css/style.css`: added `<meta name="author">`, `og:image:type`, `max-image-preview:large, max-snippet:-1`, `<link rel="alternate" href="/llms.txt">`, and a keyboard-accessible skip link to `#main-content`.
+- `src/pages/index.astro` & `assets/js/script.js`: fixed broken `Organization.logo` URL (`/images/logo.png` -> `/images/logos/love-mallacoota-emblem-512.webp`), added `SearchAction` (`?q=`), and wired `?q=` directory filtering.
+- Added JSON-LD schemas and/or `<Breadcrumbs>` to story pages (`NewsArticle`), listing pages (`mainEntityOfPage`), `/markets.html` (`CollectionPage`, `Event`, `FAQPage`), `/calendar.html`, `/archive.html`, `/shop.html`, `/contact.html`, `/emergency.html`, `/add-listing.html`, `/claim.html`, and `/submit-event.html`.
+- Preserved all `origin/main` changes (`brady.astro` and `pdf/Love-of-Mallacoota.pdf` remain removed, `ads.oze.au` intact, `/takedown.html` intact).
+
+---
+
 # Handover — 26 September 2026
 
 Everything below is merged to `main` and live at

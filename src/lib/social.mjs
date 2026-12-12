@@ -18,6 +18,7 @@ export const CARDS = {
   home: `${OG_DIR}/home.jpg`,
   edition: `${OG_DIR}/edition.jpg`,
   calendar: `${OG_DIR}/calendar.jpg`,
+  markets: `${OG_DIR}/markets.jpg`,
   directory: `${OG_DIR}/directory.jpg`,
   food: `${OG_DIR}/food.jpg`,
   accom: `${OG_DIR}/accom.jpg`,

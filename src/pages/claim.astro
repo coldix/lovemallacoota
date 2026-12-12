@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
 import PageHero from "../components/PageHero.astro";
 import ListingIndex from "../components/ListingIndex.astro";
 import { listingIndex } from "../lib/directory.mjs";
@@ -29,6 +30,7 @@ import { CARDS } from "../lib/social.mjs";
     lede="Claiming a listing and editing one you already look after work the same way: if you can receive email at the address published on the listing, we send a code there and then a private link to edit it. Official government listings cannot be claimed."
   />
   <main>
+    <Breadcrumbs trail={[{ name: "Directory", path: "/directory.html" }, { name: "Claim a listing", path: "/claim.html" }]} />
     <section class="glass-card sheen content-block reveal">
       <ListingIndex />
       <p id="claim-blocked" hidden>

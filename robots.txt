@@ -1,16 +1,38 @@
+# robots.txt for https://lovemallacoota.au
+# Search engines and AI assistants are welcome on all public pages.
+# Structured site guide at /llms.txt, machine-readable data under /data/*.json,
+# and every page's meaning in JSON-LD.
+
 User-agent: *
 Allow: /
 Disallow: /api/
 
-# AI crawlers welcome — structured site guide at /llms.txt, machine-readable
-# listing data under /data/*.json, and every page's meaning in JSON-LD.
+# Named AI search and assistant crawlers welcome under the same rules.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: Amazonbot
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+Allow: /
+Disallow: /api/
 
 # /api/ only accepts form submissions and webhooks, so a crawler that treats
 # those addresses as pages gets a 405. Everything else that should not be
-# indexed — private management links, verification steps, the thank-you page —
+# indexed - private management links, verification steps, the thank-you page -
 # says so in its own robots meta tag, which is authoritative and cannot drift
 # from the page the way a list of paths does.
-
+#
 # Preview deployments serve this same file. They are kept out of the index by
 # an X-Robots-Tag header the Worker adds to every response on a hostname that
 # is not lovemallacoota.au, rather than by anything written here.

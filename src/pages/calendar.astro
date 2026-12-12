@@ -6,7 +6,7 @@ import { CARDS } from "../lib/social.mjs";
 import WeekWeather from "../components/WeekWeather.astro";
 import WeekTides from "../components/WeekTides.astro";
 import { loadComingWeek } from "../lib/editions.mjs";
-import { loadDirectory, listingPagePath } from "../lib/directory.mjs";
+import { SITE_ORIGIN, loadDirectory, listingPagePath } from "../lib/directory.mjs";
 import { communityCalendar, partnerCalendars } from "../lib/calendar.mjs";
 
 const coming = loadComingWeek();
@@ -21,6 +21,15 @@ const calendar = communityCalendar();
 // Other organisations' own public calendars, each in its own frame and named,
 // so nobody reads an MDHSS program as something Love Mallacoota is running.
 const partners = partnerCalendars();
+
+const calendarSchema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  name: "What's on in Mallacoota",
+  url: `${SITE_ORIGIN}/calendar.html`,
+  description: `The Mallacoota community calendar: markets, meetups, workshops and club nights, with ${meetings.length} regular meeting times from local clubs and groups.`,
+  isPartOf: { "@type": "WebSite", name: "Love Mallacoota", url: `${SITE_ORIGIN}/` },
+};
 ---
 <BaseLayout
   title="What's on in Mallacoota - events, markets and club nights"
@@ -29,6 +38,7 @@ const partners = partnerCalendars();
   active="calendar"
   socialImage={CARDS.calendar}
 >
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(calendarSchema)} is:inline />
   <PageHero prefix="What's" accent="On" lede="Markets, meetups, workshops and club nights - the community calendar, plus regular meetings from the directory." />
   <main>
     <Breadcrumbs trail={[{ name: "What's On", path: "/calendar.html" }]} />
@@ -73,6 +83,28 @@ const partners = partnerCalendars();
         </div>
       </section>
     ))}
+
+    <section class="glass-card sheen content-block reveal" aria-labelledby="calendar-markets-heading">
+      <h2 id="calendar-markets-heading" class="section-title">Local Markets - powered by OZE Markets</h2>
+      <p class="section-sub">
+        The <a href="/markets.html">Mallacoota Artisans and Produce Market</a> usually runs on the 1st Saturday of the month (9 am to 1 pm at Mudbrick Pavilion and Lions Park). For what is on this weekend across the region, see our new sister site <a href="https://markets.oze.au/" target="_blank" rel="noopener noreferrer">markets.oze.au</a>.
+      </p>
+      <div class="markets-embed-wrap">
+        <iframe
+          src="https://markets.oze.au/embed/weekend/?town=mallacoota&limit=4"
+          title="Markets on this weekend near Mallacoota from OZE Markets"
+          width="100%"
+          height="460"
+          loading="lazy"
+          class="markets-embed-frame"
+        ></iframe>
+      </div>
+      <div class="edition-actions">
+        <a class="btn btn-primary" href="/markets.html">Mallacoota &amp; nearby markets</a>
+        <a class="btn btn-coral" href="https://markets.oze.au/" target="_blank" rel="noopener noreferrer">Open OZE Markets →</a>
+        <a class="btn btn-ghost" href="https://markets.oze.au/calendar/" target="_blank" rel="noopener noreferrer">Calendar feeds</a>
+      </div>
+    </section>
 
     <section class="glass-card sheen content-block reveal">
       <h2 class="section-title">Something missing, or wrong?</h2>

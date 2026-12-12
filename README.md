@@ -2,11 +2,11 @@
 
 Community information platform, weekly news edition, historical archive, and local guide for [lovemallacoota.au](https://lovemallacoota.au/).
 
-[![Site Version](https://img.shields.io/badge/version-v2.04-0284c7.svg)](data/site-version.json)
-[![Build & Test](https://img.shields.io/badge/tests-166%20passing-22c55e.svg)](tests/)
+[![Site Version](https://img.shields.io/badge/version-v2.05-0284c7.svg)](data/site-version.json)
+[![Build & Test](https://img.shields.io/badge/tests-207%20passing-22c55e.svg)](tests/)
 
 <!-- version -->
-**v2.04** - built 12 December 2026.
+**v2.05** - built 12 December 2026.
 <!-- /version -->
 
 Both the line above and the version badge are written by
@@ -84,8 +84,18 @@ The monthly community edition (`YY:MM`, e.g. Coota 26:09). Stories are added as 
 * **Fine Art Panoramas & Ocean Prints**: High-resolution Mallacoota and Gabo Island panoramas printed on museum-grade cotton rag, fine-art canvas, and framed prints fulfilled by Australian fine-art lab [art.oze.au](https://art.oze.au/browse.html).
 * **Wilderness Apparel & Goods**: Wildlife-inspired t-shirts, hoodies, caps, totes, and mugs featuring Mallacoota pelicans, sea eagles, lyrebirds, and historic coastal emblems fulfilled on-demand via Redbubble.
 * **Community Creator Support**: Promotes local artisans and links directly to creative studios in the Community Directory, alongside the Love Mallacoota YouTube video channel.
-* **Regional Network Showcase**: Boxed showcase linking our sister stores — the factual Gabo Island guide at [gaboisland.au/shop](https://gaboisland.au/shop/) and the fictional hospitality showcase at [girl.oze.au/shop](https://girl.oze.au/shop) — complete with their official emblems.
+* **Regional Network Showcase**: Boxed showcase linking our sister stores — [markets.oze.au](https://markets.oze.au/), the factual Gabo Island guide at [gaboisland.au/shop](https://gaboisland.au/shop/), and the fictional hospitality showcase at [girl.oze.au/shop](https://girl.oze.au/shop) — complete with their official emblems.
 * **Redesigned Site Footer & Modal**: Features transparent community support cards ($10/mo Supporter, Chip In, $35/mo Sponsor) opening an accessible, in-page HTML5 `<dialog>` modal without full-screen redirects, paired with a structured 4-column footer directory.
+
+### 8. Local Markets (`/markets.html`) & OZE Markets
+* **Mallacoota & District Markets**: Details Mallacoota's monthly *Mallacoota Artisans and Produce Market* (1st Saturday, 9 am to 1 pm at the Mudbrick Pavilion and Lions Park), the annual *Wild Harvest Seafood Festival*, and nearby day-trip markets within 95 minutes' drive.
+* **Synced Static Snapshot**: `tools/sync-markets.mjs` (`pnpm run markets:sync`) fetches live data from [OZE Markets](https://markets.oze.au/) into `data/markets-nearby.json` so builds remain offline and deterministic while staying current as markets are added.
+* **Live Weekend Embeds**: Interactive weekend market embeds (`https://markets.oze.au/embed/weekend/?town=mallacoota`) on `/markets.html` and `/calendar.html`, plus prominent links encouraging visitors, stallholders, and organisers to use `markets.oze.au` for drive times, maps, phone `.ics` calendar feeds, and free stallholder/organiser listings.
+
+### 9. Search (SEO) & AI Discoverability
+* **Crawler & Assistant Guides**: `robots.txt` explicitly welcomes search and AI crawlers while disallowing `/api/`; dynamic `/llms.txt` and `/sitemap.xml` cover all indexable pages, regional sister sites, and machine-readable JSON datasets (`/data/listings_*.json`, `markets-nearby.json`, `bus-timetable.json`, `radio-program.json`, `archive-index.json`, `site-version.json`).
+* **Structured Data (JSON-LD)**: Schema markup across public pages (`WebSite` with `SearchAction` `?q=` filtering, `Organization`, `CollectionPage`, `Event`, `FAQPage`, `NewsArticle`, `PublicationIssue`, `ContactPage`, `WebPage`, and `BreadcrumbList`).
+* **Accessibility & Semantics**: Skip-to-main-content link in `BaseLayout.astro`, per-page Open Graph cards (`images/og/*.jpg` with `og:image:type`), and `max-image-preview:large, max-snippet:-1` meta directives.
 
 ---
 
@@ -130,6 +140,7 @@ Love Mallacoota (lovemallacoota.au)
 │
 ├── What's On                           /calendar.html
 │   ├── Community Calendar
+│   ├── Local Markets (OZE Markets)     /markets.html
 │   └── Submit an Event                 /submit-event.html
 │
 ├── Directory                           /directory.html
@@ -160,6 +171,7 @@ Love Mallacoota (lovemallacoota.au)
 └── About & Contribute
     ├── Support & Sponsor Modal         (In-page Footer Dialog)
     ├── Contact & Corrections           /contact.html
+    ├── Request a Change                /takedown.html
     └── Editorial & Terms               /editorial-policy.html
 ```
 
@@ -180,7 +192,7 @@ pnpm install
 # 2. Run type check & verification
 pnpm run check
 
-# 3. Run unit test suite (163 tests)
+# 3. Run unit test suite (207 tests)
 pnpm run test
 
 # 4. Start local development server
@@ -248,6 +260,7 @@ build time except `build-og.mjs`, `build-static.mjs` and `public-files.mjs`.
 | `prepare-article-image.mjs` | One image per article, WebP at 1280px on the longest side. |
 | `prepare-bank.mjs` | Adds a photograph to the filler bank at 1920px. |
 | `sync-trails.mjs` | Copies TrailBound trails within a two-hour drive. `pnpm run trails:sync` |
+| `sync-markets.mjs` | Syncs Mallacoota and nearby regional markets from OZE Markets (`markets.oze.au`). `pnpm run markets:sync` |
 | `push-secrets.sh` | Verifies each secret against the service that owns it, then pushes it. |
 | `update-version.mjs` | Writes `data/site-version.json`. `pnpm run version:site` |
 | `build-og.mjs`, `build-static.mjs`, `public-files.mjs` | Build steps. `public-files.mjs` is the allow-list of what ships. |

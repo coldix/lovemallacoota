@@ -363,6 +363,7 @@ test("every third party the site loads is allowed in the directive it needs", as
   // The embeds, each in the directive that actually governs it.
   assert.ok(directive("frame-src").includes("https://www.youtube-nocookie.com"), "the video embed is blocked");
   assert.ok(directive("frame-src").includes("https://calendar.google.com"), "What's On is blocked");
+  assert.ok(directive("frame-src").includes("https://markets.oze.au"), "OZE Markets embed is blocked");
   assert.ok(directive("frame-src").includes("https://kuula.co"), "the 360 view is blocked");
   assert.ok(directive("font-src").includes("https://fonts.gstatic.com"), "the typefaces are blocked");
   assert.ok(directive("style-src").includes("https://fonts.googleapis.com"), "the font stylesheet is blocked");
@@ -370,4 +371,12 @@ test("every third party the site loads is allowed in the directive it needs", as
   // The relay is called from the Worker, not the page, so it needs no entry —
   // but the ad tag is fetched by the browser and does.
   assert.ok(directive("connect-src").includes("https://ads.oze.au"), "the ad tag cannot report");
+});
+
+test("markets clean URL redirects to markets.html", async () => {
+  for (const path of ["/markets", "/markets/"]) {
+    const response = await worker.fetch(new Request(`https://lovemallacoota.au${path}`), env);
+    assert.equal(response.status, 301);
+    assert.equal(response.headers.get("Location"), "https://lovemallacoota.au/markets.html");
+  }
 });

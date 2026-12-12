@@ -4,6 +4,7 @@ import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import PageHero from "../../components/PageHero.astro";
 import {
   SECTIONS,
+  SITE_ORIGIN,
   canClaim,
   entityBySlug,
   entitySchema,
@@ -53,11 +54,15 @@ const menuAsAt = formatVerificationDate(entity.menu?.asAt);
 const hours = openingHoursLines(entity);
 const videoId = youTubeId(entity.video?.url);
 const related = relatedEntities(loadDirectory(), entity);
+const canonicalPath = listingPagePath(entity);
 const schema = {
   "@context": "https://schema.org",
   ...entitySchema(entity, photoAbsoluteUrl(entity)),
+  mainEntityOfPage: {
+    "@type": "WebPage",
+    "@id": `${SITE_ORIGIN}${canonicalPath}`,
+  },
 };
-const canonicalPath = listingPagePath(entity);
 ---
 
 <BaseLayout

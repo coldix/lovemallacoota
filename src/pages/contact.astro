@@ -1,8 +1,19 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
 import PageHero from "../components/PageHero.astro";
+import { SITE_ORIGIN } from "../lib/directory.mjs";
 import { loadDataFile } from "../lib/editions.mjs";
 import SupportSection from "../components/SupportSection.astro";
+
+const contactSchema = {
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  name: "Suggest an Update - Love Mallacoota",
+  url: `${SITE_ORIGIN}/contact.html`,
+  description: "Suggest a new Mallacoota listing, correction, story or community link on Love Mallacoota.",
+  isPartOf: { "@type": "WebSite", name: "Love Mallacoota", url: `${SITE_ORIGIN}/` },
+};
 
 // The same list the weekly edition uses, so the two cannot drift apart.
 const social = loadDataFile("social-links.json", []);
@@ -17,9 +28,11 @@ import { CARDS } from "../lib/social.mjs";
 ---
 <BaseLayout title="Suggest an Update - Love Mallacoota" description="Suggest a new Mallacoota listing or correct information in the Love Mallacoota directory." canonicalPath="/contact.html"
   socialImage={CARDS["add-listing"]} active="contact">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(contactSchema)} is:inline />
   <script slot="head" src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
   <PageHero prefix="Suggest an" accent="Update" lede="See something wrong? Want to add a link? Let us know - it keeps the directory accurate for everyone." />
   <main>
+    <Breadcrumbs trail={[{ name: "Contact", path: "/contact.html" }]} />
     <section class="glass-card sheen content-block reveal">
       <form id="contact-form" class="form-grid" method="post" action="/api/submit">
         <div class="field full"><label for="business">Business or organisation</label><input id="business" name="business" type="text" required /></div>

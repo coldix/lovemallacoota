@@ -3,6 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import PageHero from "../components/PageHero.astro";
 import { SECTIONS, SITE_ORIGIN, WHATS_ON, loadDirectory, sectionCounts } from "../lib/directory.mjs";
 import { currentEdition, editionLabel, loadDataFile } from "../lib/editions.mjs";
+import { clampMeta } from "../lib/meta.mjs";
 import { CARDS } from "../lib/social.mjs";
 import SupportSection from "../components/SupportSection.astro";
 
@@ -35,8 +36,16 @@ const siteSchema = {
   name: "Love Mallacoota",
   inLanguage: "en-AU",
   description:
-    "Mallacoota's community directory - places to eat, stay and explore, plus clubs, services and what's on.",
+    "Mallacoota's community directory - places to eat, stay and explore, plus clubs, services, local markets and what's on.",
   publisher: { "@id": `${SITE_ORIGIN}/#publisher` },
+  potentialAction: {
+    "@type": "SearchAction",
+    target: {
+      "@type": "EntryPoint",
+      urlTemplate: `${SITE_ORIGIN}/directory.html?q={search_term_string}`,
+    },
+    "query-input": "required name=search_term_string",
+  },
 };
 
 /**
@@ -50,7 +59,8 @@ const publisherSchema = {
   "@id": `${SITE_ORIGIN}/#publisher`,
   name: "Love Mallacoota",
   url: `${SITE_ORIGIN}/`,
-  logo: `${SITE_ORIGIN}/images/logo.png`,
+  logo: `${SITE_ORIGIN}/images/logos/love-mallacoota-emblem-512.webp`,
+  image: `${SITE_ORIGIN}/images/og/home.jpg`,
   founder: { "@type": "Person", name: "Colin Dixon" },
   areaServed: {
     "@type": "Place",
@@ -74,7 +84,7 @@ const publisherSchema = {
 
 <BaseLayout
   title="Mallacoota - what's on, and where to find things"
-  description={`Mallacoota, Victoria: Coota, the monthly community edition, what's on, and ${listingCount} listings for places to eat, stay and visit, plus clubs, trades and official services.`}
+  description={clampMeta(`Mallacoota, Victoria: Coota, what's on, local markets and ${listingCount} listings for places to eat, stay and visit, plus clubs, trades and official services.`)}
   canonicalPath="/"
   showAds={true}
   socialImage={CARDS.home}
@@ -137,6 +147,18 @@ const publisherSchema = {
       </div>
     </section>
 
+    <section class="glass-card sheen content-block platform-callout reveal" aria-labelledby="markets-callout-title">
+      <div>
+        <p class="eyebrow">Local markets · markets.oze.au</p>
+        <h2 id="markets-callout-title">Mallacoota's monthly market, and what's on this weekend nearby</h2>
+        <p>Browse details for the Mallacoota Artisans and Produce Market (1st Saturday of the month at the Mudbrick Pavilion and Lions Park) and find markets across East Gippsland, the Sapphire Coast and the Monaro on our new sister site <strong>OZE Markets</strong> - with drive times, maps, phone calendar feeds and free stallholder listings.</p>
+      </div>
+      <div class="platform-actions">
+        <a class="btn btn-primary" href="/markets.html">Mallacoota markets</a>
+        <a class="btn btn-coral" href="https://markets.oze.au/" target="_blank" rel="noopener noreferrer">Visit markets.oze.au →</a>
+      </div>
+    </section>
+
     <section class="glass-card sheen content-block platform-callout reveal" aria-labelledby="platform-title">
       <div>
         <p class="eyebrow">Add your listing - free</p>
@@ -179,10 +201,8 @@ const publisherSchema = {
               id="panorama-frame"
               class="ku-embed"
               title="Three-sixty view around Mallacoota"
-              frameborder="0"
               allow="xr-spatial-tracking; gyroscope; accelerometer"
               allowfullscreen
-              scrolling="no"
               loading="lazy"
               src={`https://kuula.co/share/${panoramas[0].id}?logo=1&info=0&fs=1&vr=1&zoom=1&autorotate=0.33&autopalt=1&thumbs=0`}
             ></iframe>

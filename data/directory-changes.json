@@ -7,6 +7,27 @@
   "listings": 134,
   "entries": [
     {
+      "commit": "a24fab0",
+      "date": "2026-12-12T20:25:45+11:00",
+      "subject": "Add the Golf Club bistro's December 2026 menus and wine list (v2.02)",
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "changed": [
+        {
+          "slug": "mallacoota-golf-club-bistro",
+          "name": "Mallacoota Golf Club Bistro",
+          "section": "eat-drink",
+          "fields": [
+            {
+              "field": "menu",
+              "added": true
+            }
+          ]
+        }
+      ]
+    },
+    {
       "commit": "36967f6",
       "date": "2026-12-11T23:09:35+11:00",
       "subject": "Add directory listing alrafay",

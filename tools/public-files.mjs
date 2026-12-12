@@ -33,14 +33,12 @@ export const publicFiles = [
   "images/background-04.webp",
   "images/background-05.webp",
   "images/background-06.webp",
-  "images/logo145x100.webp",
   // No page points at this any more — every page has a card of its own under
   // images/og. It keeps shipping because links shared before that change named
   // it, and a scraper that refetches one should not find a 404 where the
   // picture was.
   "images/og-hero.jpg",
   "images/oze-logo216x100.webp",
-  "images/ColinA.webp",
   "audio/frank-stokes-diver.mp3",
   "audio/lawson-brady-camp.mp3",
   "audio/the-bar-lawson.mp3",

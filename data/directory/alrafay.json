@@ -45,7 +45,7 @@
   "menu": null,
   "video": null,
   "notes_seasonal": null,
-  "status": "published",
+  "status": "hidden",
   "claimable": true,
   "official": false,
   "registration": null,
@@ -60,9 +60,11 @@
       "verifiedAt": "2026-12-11",
       "method": "emailed-code"
     },
-    "lastReviewedAt": "2026-12-11"
+    "lastReviewedAt": "2026-12-12"
   },
   "schema_type": "ProfessionalService",
   "createdAt": "2026-12-11T12:01:23.301Z",
-  "updatedAt": "2026-12-11T12:11:16.575Z"
+  "updatedAt": "2026-12-11T12:11:16.575Z",
+  "hiddenAt": "2026-12-12",
+  "hiddenReason": "Not a local business (IT consulting firm in Bolingbrook / Chicago, Illinois, USA). Removed from the public directory on 12 December 2026 after editorial review. The record is kept."
 }

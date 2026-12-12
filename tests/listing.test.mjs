@@ -131,3 +131,36 @@ test("an owner who proved their address is recorded as verified", async () => {
     "a changed address would be claimed as verified without being proved"
   );
 });
+
+test("a verified new listing waits for approval instead of going live", async () => {
+  const source = await readFile(new URL("../src/listing.ts", import.meta.url), "utf8");
+  const verify = source.slice(
+    source.indexOf("export async function handleListingVerify"),
+    source.indexOf("export async function handleListingManage")
+  );
+  assert.match(verify, /status = 'pending_approval'/, "a verified add is not held for approval");
+  assert.doesNotMatch(
+    verify,
+    /await putGithubFile/,
+    "a verified add still writes the listing to git before approval"
+  );
+  assert.match(
+    verify,
+    /The listing will appear once it has been approved/,
+    "the person is not told the listing is waiting"
+  );
+  assert.doesNotMatch(
+    verify,
+    /should be live in about two minutes/,
+    "the person is still told the listing is about to go live"
+  );
+
+  const manage = source.slice(source.indexOf("export async function handleListingManage"));
+  assert.match(manage, /VALUES \(\?, 'edit',/, "an owner edit is not stored as a pending submission");
+  assert.match(manage, /pending_approval/, "an owner edit is not held for approval");
+  assert.doesNotMatch(
+    manage,
+    /await putGithubFile/,
+    "an owner edit still writes to git before approval"
+  );
+});

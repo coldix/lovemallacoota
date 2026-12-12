@@ -77,7 +77,9 @@ Business owner  →  /add-listing
                      ↓
                  code emailed to the address given, via the adnet relay
                      ↓ code entered
-                 verified: commit listing JSON + queue the photo
+                 verified: held in the admin pending queue
+                     ↓ Colin approves
+                 commit listing JSON + queue the photo
                      ↓
                  CI: sharp → 1280px WebP → commit → deploy
                      ↓ ~2 minutes
@@ -85,15 +87,20 @@ Business owner  →  /add-listing
 ```
 
 An unverified submission is never published. A submission whose code is never
-entered expires and the staged photo is deleted.
+entered expires and the staged photo is deleted. Email verification is not
+enough to go live: a new listing, and any later edit that would change the
+public page, waits in the admin pending queue until it is approved. That is
+how a Sydney business was kept off the directory after one got through on
+email confirmation alone.
 
 
 ## Claiming and correcting
 
 A listing already in the directory can be claimed by whoever can receive email
 at the address published on it, which is the same code exchange. After that the
-owner can update it or ask for removal. Every change is a commit, so the history
-of a listing is visible.
+owner can propose updates or ask for removal. An edit that would change the
+public page goes to the same admin queue as a new listing; it is committed once
+approved, so the history of a listing is visible.
 
 
 ## Build slices

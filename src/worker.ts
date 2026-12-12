@@ -96,6 +96,12 @@ const MOVED_PATHS = new Map([
   // MallaMaurice Holiday Units no longer operate. The listing is gone; the old
   // address sends people to Stay rather than a 404.
   ["/listing/mallamaurice-holiday-units.html", "/accom.html"],
+  // Fably Photography is a Sydney / Parramatta wedding photographer, not a
+  // local business. The record is kept as hidden; this address goes to Services.
+  ["/listing/fably-photography.html", "/services.html"],
+  // alrafay is an IT consulting firm in Bolingbrook/Chicago, IL, USA - not a
+  // local business. Kept on file as hidden; old address goes to Services.
+  ["/listing/alrafay.html", "/services.html"],
   // Typo in the first slug, then the later renames recorded on
   // /directory-changes.html. Each old address still has a current page.
   [

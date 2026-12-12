@@ -2,11 +2,11 @@
 
 Community information platform, weekly news edition, historical archive, and local guide for [lovemallacoota.au](https://lovemallacoota.au/).
 
-[![Site Version](https://img.shields.io/badge/version-v2.05-0284c7.svg)](data/site-version.json)
-[![Build & Test](https://img.shields.io/badge/tests-207%20passing-22c55e.svg)](tests/)
+[![Site Version](https://img.shields.io/badge/version-v2.06-0284c7.svg)](data/site-version.json)
+[![Build & Test](https://img.shields.io/badge/tests-210%20passing-22c55e.svg)](tests/)
 
 <!-- version -->
-**v2.05** - built 12 December 2026.
+**v2.06** - built 12 December 2026.
 <!-- /version -->
 
 Both the line above and the version badge are written by
@@ -54,13 +54,13 @@ The monthly community edition (`YY:MM`, e.g. Coota 26:09). Stories are added as 
 * **Admin Dashboard (`/admin.html`)**: Maintains an administrative dashboard for single-click review, approval, publishing, or rejection of pending submissions. It is closed to anyone who is not signed in through Cloudflare Access; see [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md).
 
 ### 3. Community Directory (`/directory.html`)
-131 listings across 5 task-based sections, 81 of them with a photograph. Facebook groups are not listings; they appear in the edition under Around the Socials:
+132 listings across 5 task-based sections, 81 of them with a photograph. Facebook groups are not listings; they appear in the edition under Around the Socials:
 * **Eat & Drink** ([`/food.html`](https://lovemallacoota.au/food.html)): Cafes, pubs, takeaway, seafood, groceries.
 * **Stay** ([`/accom.html`](https://lovemallacoota.au/accom.html)): Lodges, motels, holiday units, caravan parks.
 * **Do & See** ([`/activity.html`](https://lovemallacoota.au/activity.html)): Boat hire, tours, attractions, parks.
 * **Community** ([`/community.html`](https://lovemallacoota.au/community.html)): Clubs, sports, arts, volunteer groups, 3MGB radio.
 * **Services** ([`/services.html`](https://lovemallacoota.au/services.html)): Trades, health, government, police, CFA, SES.
-* **Self-Service Verification**: Free listing registration ([`/add-listing.html`](https://lovemallacoota.au/add-listing.html)) and listing claiming ([`/claim.html`](https://lovemallacoota.au/claim.html)) using D1-backed email verification tokens.
+* **Self-Service Verification**: Free listing registration ([`/add-listing.html`](https://lovemallacoota.au/add-listing.html)) and listing claiming ([`/claim.html`](https://lovemallacoota.au/claim.html)) using D1-backed email verification tokens. A new listing, and any later public edit, waits in the admin queue until it is approved.
 * **Priced Menus**: A listing whose whole offer is its menu can carry one - grouped items with prices, rendered as a leader-dotted list. Every menu states the date its prices were read, because a price is a fact about a day.
 * **Opening Hours and Trading Status**: Hours render as lines a person reads - "Tue-Thu 9.30am-12pm and 1pm-4pm" - and a closed business says so on its own page, with the date that was recorded, not only on the section list.
 * **What's New** ([`/directory-changes.html`](https://lovemallacoota.au/directory-changes.html)): A dated record of everything added, renamed and changed, built from the repository's git history rather than kept by hand, so it cannot fall behind the directory it describes. Renames are detected and shown as renames, not as a removal and a stranger.
@@ -192,7 +192,7 @@ pnpm install
 # 2. Run type check & verification
 pnpm run check
 
-# 3. Run unit test suite (207 tests)
+# 3. Run unit test suite (210 tests)
 pnpm run test
 
 # 4. Start local development server

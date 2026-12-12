@@ -1199,3 +1199,35 @@ test("every story has its own page, linked from the issue, with Previous and Nex
   // The live issue opens with its contents, not with a page of furniture.
   assert.ok(issue.indexOf('id="contents"') < issue.indexOf('class="edition-article'), "the contents comes after the stories");
 });
+
+test("Fably Photography and alrafay are hidden, and the two service stations use Colin's wording", async () => {
+  const services = await readFile(new URL("../dist/services.html", import.meta.url), "utf8");
+  const directory = await readFile(new URL("../dist/directory.html", import.meta.url), "utf8");
+  assert.doesNotMatch(services, /Fably Photography/, "Fably is still on Services");
+  assert.doesNotMatch(directory, /Fably Photography/, "Fably is still in the directory");
+  assert.doesNotMatch(services, />alrafay</, "alrafay is still on Services");
+  assert.doesNotMatch(directory, />alrafay</, "alrafay is still in the directory");
+
+  for (const slug of ["fably-photography", "alrafay"]) {
+    const kept = await readFile(new URL(`../data/directory/${slug}.json`, import.meta.url), "utf8");
+    const record = JSON.parse(kept);
+    assert.equal(record.status, "hidden");
+    assert.match(record.hiddenReason || "", /not a local business/i);
+
+    try {
+      await access(new URL(`../dist/listing/${slug}.html`, import.meta.url));
+      assert.fail(`${slug} still has a public listing page`);
+    } catch (error) {
+      assert.equal(error.code, "ENOENT");
+    }
+  }
+
+  const caltex = await readFile(new URL("../dist/listing/ampol-mallacoota.html", import.meta.url), "utf8");
+  assert.ok(caltex.includes("Caltex Mallacoota"));
+  assert.ok(caltex.includes("Independent Caltex-branded service station"));
+  assert.ok(caltex.includes("closed for a few years"));
+  assert.doesNotMatch(caltex, /Ampol \(still often signed Caltex\)/);
+
+  const bp = await readFile(new URL("../dist/listing/bp-mallacoota.html", import.meta.url), "utf8");
+  assert.ok(bp.includes("Independent service station in BP colours"));
+});

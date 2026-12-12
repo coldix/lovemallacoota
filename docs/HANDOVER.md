@@ -1,11 +1,17 @@
 # Handover — 12 December 2026
 
-Release **v2.05** (`main`), rebased cleanly onto `origin/main` (`904449b`, v2.04)
-and published via GitHub Actions (`.github/workflows/deploy.yml`).
+Release **v2.06** (`main`), including **v2.05** (rebased onto `origin/main` `904449b`),
+**PR #45**, spam cleanup, branch pruning, and repository tidy-up, published via
+GitHub Actions (`.github/workflows/deploy.yml`).
 
 ## What changed on 12 December 2026
 
-**Local Markets & OZE Markets integration** (`tools/sync-markets.mjs`, `data/markets-nearby.json`, `src/pages/markets.astro`)
+**Directory moderation, spam removal & cleanup (v2.06)**
+- Merged/applied PR #45 (`fix/listing-approval-fably-servos`): new public listings and owner edits now wait in the admin approval queue (`pending_approval`) before publishing, Fably Photography is hidden (`/listing/fably-photography.html` -> `/services.html`), and Maurice Avenue service stations (Caltex Mallacoota and BP Mallacoota) use Colin's wording.
+- Hidden non-local spam listing `alrafay` (`data/directory/alrafay.json`, `/listing/alrafay.html` -> `/services.html`) and removed spam listing photos (`alrafay.webp`, `fably-photography.webp`).
+- Deleted 16 stale/merged remote branches on `origin` and cleaned tracked orphans/duplicates (`images/BrucesFlats.JPG`, `images/SilverBream.jpg`, `images/ColinA.webp`, `images/logo145x100.webp`, duplicate `data/crossword/crossword-2-solution.pdf` and `crossword-2-soln-1.webp`, draft `2026-w35.json`, old weekly snapshots `2026-w37..w49`, unused `tools/refresh-transport.py`, redundant `.gitkeep` files, and local `tmp/` / `.DS_Store` files).
+
+**Local Markets & OZE Markets integration (v2.05)** (`tools/sync-markets.mjs`, `data/markets-nearby.json`, `src/pages/markets.astro`)
 - Added `tools/sync-markets.mjs` (`pnpm run markets:sync`) to snapshot Mallacoota and nearby markets (within 95 minutes' drive) from `https://markets.oze.au/` into `data/markets-nearby.json` so builds stay static and offline.
 - Added `/markets.html` (`src/pages/markets.astro`) with Mallacoota's *Mallacoota Artisans and Produce Market* and *Wild Harvest Seafood Festival* details, the live `https://markets.oze.au/embed/weekend/?town=mallacoota` widget, nearby day-trip markets, and calls to action for visitors, stallholders, and organisers to use `markets.oze.au`.
 - Integrated markets across the home page (`src/pages/index.astro`), What's On (`src/pages/calendar.astro` with live embed), nav menu (`src/components/SiteNav.astro`), footer (`src/components/SiteFooter.astro`), Do & See (`src/pages/activity.astro`), Shop (`src/pages/shop.astro`), and Submit Event (`src/pages/submit-event.astro`).

@@ -52,20 +52,30 @@ import PageHero from "../components/PageHero.astro";
           statusEl.className = "form-status success";
 
           listEl.innerHTML = items.map(item => {
-            const article = (item.data && item.data.article) || item.data || {};
-            const title = article.title || item.slug || "Untitled Submission";
+            const data = item.data || {};
+            const isListing = item.kind === "add" || item.kind === "edit";
+            const article = data.article || (!isListing ? data : {});
+            const title = isListing
+              ? (data.name || item.slug || "Untitled listing")
+              : (article.title || item.slug || "Untitled Submission");
             const byline = article.byline || item.email || "Unknown";
-            const contactEmail = (item.data && item.data.contactEmail) || item.email || "";
-            const contactPhone = (item.data && item.data.contactPhone) || "";
-            const bodyText = Array.isArray(article.body) ? article.body.join("\n\n") : (item.data && item.data.rawBody) || "";
-            const week = (item.data && item.data.week) || "Unknown week";
-            const section = item.entity_type || (item.data && item.data.section) || "";
+            const contactEmail = data.contactEmail || data.email || item.email || "";
+            const contactPhone = data.contactPhone || data.phone || "";
+            const address = data.address
+              ? [data.address.street, data.address.locality, data.address.state, data.address.postcode].filter(Boolean).join(", ")
+              : "";
+            const bodyText = isListing
+              ? [data.description, address && ("Address: " + address), data.website && ("Website: " + data.website), data.serviceArea && ("Serves: " + data.serviceArea)].filter(Boolean).join("\n\n")
+              : (Array.isArray(article.body) ? article.body.join("\n\n") : data.rawBody || "");
+            const week = data.week || "";
+            const section = data.section || item.entity_type || data.entityType || "";
+            const meta = [item.kind, section, week && ("Week " + week)].filter(Boolean).join(" · ");
 
             return `
               <div class="glass-card" style="padding: 1.25rem; border: 1px solid var(--glass-border); border-radius: 12px;" id="item-${item.id}">
                 <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; margin-bottom: 0.75rem;">
                   <div>
-                    <span style="font-size: 0.75rem; text-transform: uppercase; font-weight: 700; color: var(--accent);">${item.kind} · ${section} · Week ${week}</span>
+                    <span style="font-size: 0.75rem; text-transform: uppercase; font-weight: 700; color: var(--accent);">${escapeHtml(meta)}</span>
                     <h3 style="margin: 0.25rem 0 0.5rem; font-size: 1.2rem;">${escapeHtml(title)}</h3>
                   </div>
                   <span style="font-size: 0.75rem; padding: 0.2rem 0.6rem; border-radius: 999px; background: rgba(255, 157, 92, 0.2); color: var(--coral); font-weight: 700;">${item.status}</span>

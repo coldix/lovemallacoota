@@ -4,12 +4,71 @@
     "date": "2025-10-23T14:11:21+11:00",
     "listings": 41
   },
-  "listings": 133,
+  "listings": 134,
   "entries": [
     {
-      "commit": "be7e2e3",
-      "date": "2026-12-04T09:06:19Z",
-      "subject": "Convert submitted photographs",
+      "commit": "a24fab0",
+      "date": "2026-12-12T20:25:45+11:00",
+      "subject": "Add the Golf Club bistro's December 2026 menus and wine list (v2.02)",
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "changed": [
+        {
+          "slug": "mallacoota-golf-club-bistro",
+          "name": "Mallacoota Golf Club Bistro",
+          "section": "eat-drink",
+          "fields": [
+            {
+              "field": "menu",
+              "added": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "commit": "36967f6",
+      "date": "2026-12-11T23:09:35+11:00",
+      "subject": "Add directory listing alrafay",
+      "added": [
+        {
+          "slug": "alrafay",
+          "name": "alrafay",
+          "section": "services",
+          "kind": null
+        }
+      ],
+      "removed": [],
+      "renamed": [],
+      "changed": []
+    },
+    {
+      "commit": "94001ad",
+      "date": "2026-12-06T15:50:24+11:00",
+      "subject": "Drop Lucy's dead Facebook link and point the edition to the menu (#44)",
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "changed": [
+        {
+          "slug": "lucys-chinese-restaurant",
+          "name": "Lucy's Chinese Restaurant",
+          "section": "eat-drink",
+          "fields": [
+            {
+              "field": "website",
+              "from": "https://www.facebook.com/lucysmallacoota/",
+              "to": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "commit": "d909c59",
+      "date": "2026-12-04T20:25:51+11:00",
+      "subject": "Merge pull request #40 from coldix/close-26-11-open-26-12",
       "added": [],
       "removed": [],
       "renamed": [],

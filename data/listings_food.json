@@ -1199,12 +1199,259 @@
       "source": "google-maps"
     },
     "opening_hours": [],
-    "notes_seasonal": "Closed for renovations, with no reopening date announced. The club bar is still open but closing earlier than its usual hours while the work is on.",
     "kind": "Bistro",
-    "trading": {
-      "state": "closed",
-      "note": "Renovations under way, with no reopening date announced yet.",
-      "recordedAt": "2026-09-05"
+    "menu": {
+      "note": "December 2026 menus, from the club's printed menus and blackboard (12 Dec 2026). Dishes and prices change, so check with the club. Homemade desserts, see our blackboard.",
+      "groups": [
+        {
+          "name": "December at the Golfy: something to share",
+          "items": [
+            {
+              "name": "Golden chips",
+              "price": "$8"
+            },
+            {
+              "name": "Seasoned wedges, sour cream and sweet chilli sauce",
+              "price": "$10"
+            },
+            {
+              "name": "Garlic bread",
+              "price": "$10"
+            },
+            {
+              "name": "Spring rolls with sweet chilli sauce",
+              "price": "$12"
+            }
+          ]
+        },
+        {
+          "name": "Golfy favourites",
+          "items": [
+            {
+              "name": "Mediterranean vegetable lasagne, ratatouille and mozzarella (gluten free)",
+              "price": "$25"
+            },
+            {
+              "name": "Homemade beef lasagne (gluten-free option available)",
+              "price": "$26"
+            },
+            {
+              "name": "The Gippsland burger, grass-fed beef, cheese, lettuce, tomato, pickles and special sauce, served with chips",
+              "price": "$27"
+            },
+            {
+              "name": "The Golfy schnitty, handmade pan-fried chicken schnitzel with chips, salad and choice of sauce",
+              "price": "$27"
+            },
+            {
+              "name": "Classic parma, ham, Napoli sauce and mozzarella, with chips and salad",
+              "price": "$30"
+            }
+          ]
+        },
+        {
+          "name": "From the coast",
+          "items": [
+            {
+              "name": "Thai fish burger, Asian slaw, chilli lime mayo and chips",
+              "price": "$28"
+            },
+            {
+              "name": "Local catch, beer-battered local fish, homemade tartare, chips and salad",
+              "price": "$32"
+            }
+          ]
+        },
+        {
+          "name": "Summer plates",
+          "items": [
+            {
+              "name": "Classic Caesar, cos, bacon, anchovy, parmesan and homemade dressing (add chicken $7)",
+              "price": "$24"
+            },
+            {
+              "name": "Mediterranean summer pasta (vegan option available)",
+              "price": "$26"
+            },
+            {
+              "name": "Lemon butter chicken, pan-fried tenderloins, creamy lemon beurre blanc, lemon pilaf and garden salad",
+              "price": "$30"
+            },
+            {
+              "name": "Greek lamb, lamb rump, Greek salad and tzatziki",
+              "price": "$32"
+            }
+          ]
+        },
+        {
+          "name": "Little golfers (all kids' meals $15)",
+          "items": [
+            {
+              "name": "Spaghetti bolognaise",
+              "price": "$15"
+            },
+            {
+              "name": "Fish and chips",
+              "price": "$15"
+            },
+            {
+              "name": "Chicken schnitty and chips",
+              "price": "$15"
+            }
+          ]
+        },
+        {
+          "name": "Tonight's desserts (blackboard, all $15)",
+          "items": [
+            {
+              "name": "Fresh cherry, apricot and almond cake with apricot sauce and ice cream (GF)",
+              "price": "$15"
+            },
+            {
+              "name": "Sticky date pudding with caramel sauce and ice cream",
+              "price": "$15"
+            },
+            {
+              "name": "Triple-choc fudge brownie with ice cream",
+              "price": "$15"
+            },
+            {
+              "name": "Warm brioche bread and butter pudding with ice cream",
+              "price": "$15"
+            }
+          ]
+        },
+        {
+          "name": "Also on the blackboard",
+          "items": [
+            {
+              "name": "Thursday night parma with a schooner or house wine",
+              "price": "$30"
+            }
+          ]
+        },
+        {
+          "name": "Wine list, red (glass / bottle)",
+          "items": [
+            {
+              "name": "O'Leary Walker Clare Valley Shiraz",
+              "price": "Bottle $48"
+            },
+            {
+              "name": "Vasse Felix Filius Cabernet Sauvignon",
+              "price": "Bottle $45"
+            },
+            {
+              "name": "Forest Hill Shiraz and Cabernet Sauvignon (likely, partly cut off in the photo)",
+              "price": "$10 / $38"
+            },
+            {
+              "name": "Redbank King Valley Pinot Noir",
+              "price": "$10 / $38"
+            }
+          ]
+        },
+        {
+          "name": "Wine list, white (glass / bottle)",
+          "items": [
+            {
+              "name": "Wirra Wirra Lost Watch Riesling",
+              "price": "$10 / $39"
+            },
+            {
+              "name": "Forest Hill Highbury Fields Chardonnay",
+              "price": "$10 / $38"
+            },
+            {
+              "name": "Haha Marlborough NZ Sauvignon Blanc",
+              "price": "$9 / $35"
+            },
+            {
+              "name": "Redbank King Valley Pinot Gris",
+              "price": "$9 / $35"
+            }
+          ]
+        },
+        {
+          "name": "Rosé and sparkling",
+          "items": [
+            {
+              "name": "O'Leary Walker Hurtle Sparkling Pinot Noir Chardonnay",
+              "price": "Bottle $52"
+            },
+            {
+              "name": "Opawa Rosé",
+              "price": "Bottle $38"
+            },
+            {
+              "name": "Emily Prosecco",
+              "price": "Bottle $32"
+            },
+            {
+              "name": "La Vieille Ferme Rosé (375 ml)",
+              "price": "$15"
+            },
+            {
+              "name": "De Bortoli Prosecco (200 ml)",
+              "price": "$9"
+            },
+            {
+              "name": "Dunes and Greene Piccolo (200 ml)",
+              "price": "$9"
+            }
+          ]
+        },
+        {
+          "name": "House varieties ($8 glass / $28 bottle)",
+          "items": [
+            {
+              "name": "Cabernet Merlot",
+              "price": "$8 / $28"
+            },
+            {
+              "name": "Shiraz",
+              "price": "$8 / $28"
+            },
+            {
+              "name": "Merlot",
+              "price": "$8 / $28"
+            },
+            {
+              "name": "Chardonnay",
+              "price": "$8 / $28"
+            },
+            {
+              "name": "Sauvignon Blanc",
+              "price": "$8 / $28"
+            },
+            {
+              "name": "Pinot Grigio",
+              "price": "$8 / $28"
+            },
+            {
+              "name": "Moscato",
+              "price": "$8 / $28"
+            }
+          ]
+        },
+        {
+          "name": "Bottle-only specials (handwritten on the wine list)",
+          "items": [
+            {
+              "name": "Redbank Sauvignon Blanc, Chardonnay or Pinot Grigio",
+              "price": "Bottle $28"
+            },
+            {
+              "name": "West Cape Howe Shiraz",
+              "price": "Bottle $30"
+            },
+            {
+              "name": "Wirra Wirra Shiraz",
+              "price": "Bottle $30"
+            }
+          ]
+        }
+      ]
     }
   },
   {

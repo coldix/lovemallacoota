@@ -59,7 +59,7 @@ const LOCAL_LISTINGS = {
 
 function clean(value) {
   if (value === null || value === undefined) return value;
-  return plainPunctuation(String(value)).trim();
+  return plainPunctuation(String(value)).replace(/\bDevelling\b/g, "Devlin").trim();
 }
 
 function decodeHtml(value) {

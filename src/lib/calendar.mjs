@@ -95,25 +95,34 @@ export function partnerCalendars() {
   return partners.map((partner) => {
     const calendarId = String(partner?.calendarId || "").trim();
     if (!calendarId) throw new Error("data/community-calendar.json: a partner with no calendarId.");
-    if (isPersonalCalendarId(calendarId) && !String(partner?.publishedAt || "").trim()) {
-      throw new Error(
-        `data/community-calendar.json: "${calendarId}" is on a personal mail domain and names no ` +
-          "publishedAt. Embedding it would publish whatever is in it. Give the page where its " +
-          "owner already publishes it, or use a calendar id under @group.calendar.google.com."
-      );
+    const extraIds = Array.isArray(partner?.extraCalendarIds)
+      ? partner.extraCalendarIds.map((id) => String(id || "").trim()).filter(Boolean)
+      : [];
+    const calendarIds = [calendarId, ...extraIds];
+    for (const id of calendarIds) {
+      if (isPersonalCalendarId(id) && !String(partner?.publishedAt || "").trim()) {
+        throw new Error(
+          `data/community-calendar.json: "${id}" is on a personal mail domain and names no ` +
+            "publishedAt. Embedding it would publish whatever is in it. Give the page where its " +
+            "owner already publishes it, or use a calendar id under @group.calendar.google.com."
+        );
+      }
     }
     const params = new URLSearchParams({
       mode: "AGENDA",
       wkst: "2",
       ctz: "Australia/Melbourne",
       title: partner.title || "Calendar",
-      src: calendarId,
       showTitle: "0",
       showPrint: "0",
       showCalendars: "0",
     });
+    for (const id of calendarIds) {
+      params.append("src", id);
+    }
     return {
       calendarId,
+      calendarIds,
       title: partner.title || "Calendar",
       listing: partner.listing || null,
       publishedAt: String(partner.publishedAt || "").trim() || null,

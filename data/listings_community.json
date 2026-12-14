@@ -57,7 +57,7 @@
     "links": [],
     "phone": null,
     "address": {
-      "street": "Lions Park, 1 Develling Dr",
+      "street": "Lions Park, 1 Devlin Dr",
       "locality": "Mallacoota",
       "state": "VIC",
       "postcode": "3892",
@@ -136,13 +136,22 @@
     "categories": [],
     "kind": "Community hall",
     "schema_type": "CivicStructure",
-    "description": "The hall most of the town's regular groups meet in, known to everyone as the Muddie. It stands inside Lions Park, which is why it is addressed both as 1 Develling Drive and by its own pin 300 metres into the park. Line dancing, the strength and balance program, the coffee and quiz morning, chair yoga, toddler music, the community bookshop and the monthly market are all held here. It is not the Clubrooms, which is the Angling Club building a hundred metres away.",
-    "descriptionShort": "The hall most of the town's regular groups meet in, known as the Muddie.",
+    "description": "Community-built mudbrick hall inside Lions Park, known locally as the Muddie (addressed as 1 Devlin Drive and by its own pin 300 metres into the park). Seats about 100 with a stage and curtains, PA system, pull-down projection screen, trestle and standard tables, a full kitchen with crockery and cutlery for over 80, and a small meeting room with whiteboard and AV equipment. Heated by a wood heater and reverse-cycle air conditioning, with solar panels and micro-grid battery and automatic generator backup. Hosts regular groups including line dancing, strength and balance, coffee and quiz, chair yoga, toddler music, the community bookshop, concerts, workshops and the monthly market. It is a separate building from the Mallacoota Community Clubrooms and the Angling Club nearby.",
+    "descriptionShort": "Community-built hall in Lions Park, known as the Muddie, hosting regular groups, arts events and the monthly market.",
     "website": null,
-    "links": [],
+    "links": [
+      {
+        "url": "https://mallacootahallsandrec.org.au/the-halls/",
+        "text": "The Halls - Mallacoota Halls & Rec"
+      },
+      {
+        "url": "https://mallacootahallsandrec.org.au/halls-hire/",
+        "text": "Hire enquiries"
+      }
+    ],
     "phone": null,
     "address": {
-      "street": "Mudbrick Hall, Lions Park, 1 Develling Dr",
+      "street": "Mudbrick Hall, Lions Park, 1 Devlin Dr",
       "locality": "Mallacoota",
       "state": "VIC",
       "postcode": "3892",
@@ -153,20 +162,25 @@
       "longitude": 149.7583725,
       "source": "google-maps"
     },
+    "accessibility": "All-abilities toilet inside the hall for patrons. Exterior toilets are generally closed outside pre-arranged events, with public toilets across Lions Park. No dogs inside buildings except guide and registered companion dogs.",
     "related": [
       "mallacoota-halls-and-recreation-community-precinct-gum",
-      "mallacoota-and-district-angling-club",
-      "mallacoota-skatepark"
+      "mallacoota-main-hall",
+      "mallacoota-community-clubrooms",
+      "mallacoota-community-bookshop",
+      "mallacoota-lions-park-playground",
+      "mallacoota-skatepark",
+      "mallacoota-and-district-angling-club"
     ],
     "claimable": true,
     "official": false,
-    "notes_seasonal": "A venue rather than a group, so what is on there changes. Hall hire goes through Mallacoota Halls and Recreation.",
+    "notes_seasonal": "A venue rather than a group, so what is on changes. Hall hire goes through Mallacoota Halls and Recreation (coothandr@gmail.com or 0468 818 344) - confirm current hire rates with the committee. Precinct events follow a compostable and waste-free policy, and hirers remove their own rubbish.",
     "source": {
       "kind": "existing-listing",
-      "note": "Map pin from Colin; the local name and that many groups are based here, from Colin."
+      "note": "Map pin from Colin; facility details updated from Mallacoota Halls and Recreation public pages."
     },
     "verification": {
-      "lastReviewedAt": "2026-09-05"
+      "lastReviewedAt": "2026-12-13"
     }
   },
   {
@@ -218,5 +232,432 @@
       "lastReviewedAt": "2026-09-03"
     },
     "meetingTimes": "Sunday service, 9am"
+  },
+  {
+    "id": "facility-mallacoota-main-hall",
+    "slug": "mallacoota-main-hall",
+    "name": "Mallacoota Main Hall",
+    "commonName": "The Sports Stadium",
+    "entityType": "community-facility",
+    "section": "community",
+    "categories": [
+      "Sport",
+      "Clubs & groups"
+    ],
+    "kind": "Sports hall & venue",
+    "schema_type": "CivicStructure",
+    "description": "Large indoor sports stadium and community hall in the Mallacoota Community Precinct, marked out for basketball, netball, indoor hockey or soccer, and badminton, with space for trade expos and large gatherings. Includes a foyer, small kitchen and kiosk, men's and women's change rooms and showers, and a mobility lift. Designated as Mallacoota's Emergency Relief Centre (ERC), equipped with a standalone Sky Muster satellite uplink for independent Wi-Fi and standby generator support.",
+    "descriptionShort": "Indoor sports stadium, exhibition hall and designated Emergency Relief Centre in the Mallacoota Community Precinct.",
+    "website": null,
+    "links": [
+      {
+        "url": "https://mallacootahallsandrec.org.au/the-halls/",
+        "text": "The Halls - Mallacoota Halls & Rec"
+      },
+      {
+        "url": "https://mallacootahallsandrec.org.au/halls-hire/",
+        "text": "Hire enquiries"
+      }
+    ],
+    "phone": "0468 818 344",
+    "email": "coothandr@gmail.com",
+    "address": {
+      "street": "Lions Park, 1 Devlin Dr",
+      "locality": "Mallacoota",
+      "state": "VIC",
+      "postcode": "3892",
+      "country": "Australia"
+    },
+    "accessibility": "Mobility lift, men's and women's change rooms and showers. No dogs inside buildings except guide and registered companion dogs.",
+    "related": [
+      "mallacoota-halls-and-recreation-community-precinct-gum",
+      "mudbrick-hall",
+      "mallacoota-community-clubrooms",
+      "mallacoota-emergency-relief-centre-action-group-mercag"
+    ],
+    "claimable": true,
+    "official": false,
+    "notes_seasonal": "Managed by Mallacoota Halls and Recreation. Confirm current hire rates and availability with the committee.",
+    "source": {
+      "kind": "authoritative",
+      "name": "Mallacoota Halls and Recreation",
+      "url": "https://mallacootahallsandrec.org.au/the-halls/"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-12-13"
+    }
+  },
+  {
+    "id": "facility-mallacoota-community-clubrooms",
+    "slug": "mallacoota-community-clubrooms",
+    "name": "Mallacoota Community Clubrooms",
+    "entityType": "community-facility",
+    "section": "community",
+    "categories": [
+      "Clubs & groups",
+      "Sport"
+    ],
+    "kind": "Community venue",
+    "schema_type": "CivicStructure",
+    "description": "Meeting and sporting clubrooms in the Mallacoota Community Precinct, separate from the Mudbrick Hall and the Angling Club building nearby. Includes a main room seating up to 60, a board room for up to 20, a small office for up to 10, a commercial kitchen available with rooms or on its own, and two team dressing rooms with showers. Serves as the precinct's Emergency Assembly Area, with micro-grid battery and automatic generator backup plus East Gippsland Shire Wi-Fi.",
+    "descriptionShort": "Precinct meeting rooms, commercial kitchen, team dressing rooms and Emergency Assembly Area in Lions Park.",
+    "website": null,
+    "links": [
+      {
+        "url": "https://mallacootahallsandrec.org.au/the-halls/",
+        "text": "The Halls - Mallacoota Halls & Rec"
+      },
+      {
+        "url": "https://mallacootahallsandrec.org.au/halls-hire/",
+        "text": "Hire enquiries"
+      }
+    ],
+    "phone": "0468 818 344",
+    "email": "coothandr@gmail.com",
+    "address": {
+      "street": "Mallacoota Community Precinct, Lions Park, 1 Devlin Dr",
+      "locality": "Mallacoota",
+      "state": "VIC",
+      "postcode": "3892",
+      "country": "Australia"
+    },
+    "accessibility": "Two all-abilities bathrooms and veranda access. No dogs inside buildings except guide and registered companion dogs.",
+    "related": [
+      "mallacoota-halls-and-recreation-community-precinct-gum",
+      "mudbrick-hall",
+      "mallacoota-main-hall",
+      "u3a-mallacoota",
+      "mallacoota-and-district-angling-club"
+    ],
+    "claimable": true,
+    "official": false,
+    "notes_seasonal": "Managed by Mallacoota Halls and Recreation. Confirm current hire rates and availability with the committee.",
+    "source": {
+      "kind": "authoritative",
+      "name": "Mallacoota Halls and Recreation",
+      "url": "https://mallacootahallsandrec.org.au/the-halls/"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-12-13"
+    }
+  },
+  {
+    "id": "facility-mallacoota-outdoor-stage",
+    "slug": "mallacoota-outdoor-stage",
+    "name": "Lions Park Outdoor Stage",
+    "commonName": "The Amphitheatre",
+    "entityType": "community-facility",
+    "section": "community",
+    "categories": [
+      "Arts & culture",
+      "Clubs & groups"
+    ],
+    "kind": "Outdoor stage",
+    "schema_type": "CivicStructure",
+    "description": "Outdoor stage and amphitheatre in Lions Park, managed by Mallacoota Halls and Recreation for concerts, festivals, markets and community events.",
+    "descriptionShort": "Outdoor stage and amphitheatre in Lions Park for concerts, festivals and community events.",
+    "website": null,
+    "links": [
+      {
+        "url": "https://mallacootahallsandrec.org.au/halls-hire/",
+        "text": "Hire enquiries - Mallacoota Halls & Rec"
+      }
+    ],
+    "phone": "0468 818 344",
+    "email": "coothandr@gmail.com",
+    "address": {
+      "street": "Lions Park, 1 Devlin Dr",
+      "locality": "Mallacoota",
+      "state": "VIC",
+      "postcode": "3892",
+      "country": "Australia"
+    },
+    "related": [
+      "mallacoota-halls-and-recreation-community-precinct-gum",
+      "mudbrick-hall",
+      "mallacoota-lions-park-playground"
+    ],
+    "claimable": true,
+    "official": false,
+    "notes_seasonal": "Managed by Mallacoota Halls and Recreation. Confirm current hire rates and availability with the committee.",
+    "source": {
+      "kind": "authoritative",
+      "name": "Mallacoota Halls and Recreation",
+      "url": "https://mallacootahallsandrec.org.au/the-halls/"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-12-13"
+    }
+  },
+  {
+    "id": "facility-mallacoota-town-oval",
+    "slug": "mallacoota-town-oval",
+    "name": "Mallacoota Town Oval",
+    "entityType": "community-facility",
+    "section": "community",
+    "categories": [
+      "Sport"
+    ],
+    "kind": "Sports oval",
+    "schema_type": "CivicStructure",
+    "description": "Town sports oval and cricket nets in the Mallacoota Community Precinct, managed by Mallacoota Halls and Recreation. Also serves as the outdoor emergency assembly area adjacent to the halls and clubrooms.",
+    "descriptionShort": "Town sports oval and cricket nets in the Mallacoota Community Precinct.",
+    "website": null,
+    "links": [
+      {
+        "url": "https://mallacootahallsandrec.org.au/halls-hire/",
+        "text": "Hire enquiries - Mallacoota Halls & Rec"
+      }
+    ],
+    "phone": "0468 818 344",
+    "email": "coothandr@gmail.com",
+    "address": {
+      "street": "Lions Park, 1 Devlin Dr",
+      "locality": "Mallacoota",
+      "state": "VIC",
+      "postcode": "3892",
+      "country": "Australia"
+    },
+    "related": [
+      "mallacoota-halls-and-recreation-community-precinct-gum",
+      "mallacoota-cricket-and-football-club",
+      "mallacoota-soccer-club",
+      "mallacoota-community-clubrooms"
+    ],
+    "claimable": true,
+    "official": false,
+    "notes_seasonal": "Managed by Mallacoota Halls and Recreation. Confirm bookings with the committee.",
+    "source": {
+      "kind": "authoritative",
+      "name": "Mallacoota Halls and Recreation",
+      "url": "https://mallacootahallsandrec.org.au/the-halls/"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-12-13"
+    }
+  },
+  {
+    "id": "group-mercag",
+    "slug": "mallacoota-emergency-relief-centre-action-group-mercag",
+    "name": "Mallacoota Emergency Relief Centre Action Group (MERCAG)",
+    "entityType": "community-organisation",
+    "section": "community",
+    "categories": [
+      "Church & volunteer",
+      "Clubs & groups"
+    ],
+    "kind": "Emergency volunteer group",
+    "schema_type": "NGO",
+    "description": "Community volunteer group formed in coordination with Mallacoota Halls and Recreation to train and organise local volunteers who help staff the Mallacoota Main Hall Emergency Relief Centre (ERC) when stood up by authorities.",
+    "descriptionShort": "Volunteer group preparing local community members to staff Mallacoota's Emergency Relief Centre.",
+    "website": "https://mallacootahallsandrec.org.au/mallacoota-emergency-action-group/",
+    "links": [
+      {
+        "url": "https://mallacootahallsandrec.org.au/wp-content/uploads/2024/02/Community-Led-ERC-Volunteer-Handbook_-2.pdf",
+        "text": "Community-Led ERC Volunteer Handbook (PDF)"
+      },
+      {
+        "url": "https://mallacootahallsandrec.org.au/wp-content/uploads/2024/02/Mallacoota-Emergency-Relief-Centre-SOP-1.pdf",
+        "text": "Mallacoota ERC Standard Operating Procedure (PDF)"
+      }
+    ],
+    "phone": null,
+    "email": "coothandr@gmail.com",
+    "serviceArea": "Mallacoota and district",
+    "locationKind": "none",
+    "related": [
+      "mallacoota-main-hall",
+      "mallacoota-community-clubrooms",
+      "mallacoota-halls-and-recreation-community-precinct-gum"
+    ],
+    "claimable": true,
+    "official": false,
+    "notes_seasonal": "Community volunteer group (not an official emergency authority - in an emergency call 000 and check VicEmergency). Volunteers require a police check and a Working with Children Check; application forms are in the Volunteer Handbook.",
+    "source": {
+      "kind": "authoritative",
+      "name": "Mallacoota Halls and Recreation",
+      "url": "https://mallacootahallsandrec.org.au/mallacoota-emergency-action-group/"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-12-13"
+    }
+  },
+  {
+    "id": "group-mallacoota-community-choir",
+    "slug": "mallacoota-community-choir",
+    "name": "Mallacoota Community Choir",
+    "entityType": "arts",
+    "section": "community",
+    "categories": [
+      "Arts & culture",
+      "Clubs & groups"
+    ],
+    "kind": "Community choir",
+    "schema_type": "Organization",
+    "description": "Local community choir represented on the Mallacoota Halls and Recreation precinct committee. Contact details and rehearsal times have not yet been confirmed - if you are involved with the choir, claim this listing to add them.",
+    "descriptionShort": "Local community choir represented on the Mallacoota Community Precinct committee.",
+    "website": null,
+    "links": [],
+    "phone": null,
+    "email": null,
+    "serviceArea": "Mallacoota and district",
+    "locationKind": "none",
+    "related": [
+      "mallacoota-halls-and-recreation-community-precinct-gum",
+      "mudbrick-hall"
+    ],
+    "claimable": true,
+    "official": false,
+    "source": {
+      "kind": "authoritative",
+      "name": "Mallacoota Halls and Recreation committee list",
+      "url": "https://mallacootahallsandrec.org.au/about-us/"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-12-13"
+    }
+  },
+  {
+    "id": "club-mallacoota-gymnastics",
+    "slug": "mallacoota-gymnastics",
+    "name": "Mallacoota Gymnastics",
+    "entityType": "sporting-club",
+    "section": "community",
+    "categories": [
+      "Sport"
+    ],
+    "kind": "Gymnastics club",
+    "schema_type": "SportsOrganization",
+    "description": "Local gymnastics group represented on the Mallacoota Halls and Recreation precinct committee. Contact details and session times have not yet been confirmed - claim this listing to add them.",
+    "descriptionShort": "Local gymnastics group in the Mallacoota Community Precinct.",
+    "website": null,
+    "links": [],
+    "phone": null,
+    "email": null,
+    "serviceArea": "Mallacoota and district",
+    "locationKind": "none",
+    "related": [
+      "mallacoota-halls-and-recreation-community-precinct-gum",
+      "mallacoota-main-hall"
+    ],
+    "claimable": true,
+    "official": false,
+    "source": {
+      "kind": "authoritative",
+      "name": "Mallacoota Halls and Recreation committee list",
+      "url": "https://mallacootahallsandrec.org.au/about-us/"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-12-13"
+    }
+  },
+  {
+    "id": "club-mallacoota-cricket-football",
+    "slug": "mallacoota-cricket-and-football-club",
+    "name": "Mallacoota Cricket & Football Club",
+    "entityType": "sporting-club",
+    "section": "community",
+    "categories": [
+      "Sport"
+    ],
+    "kind": "Cricket & football club",
+    "schema_type": "SportsOrganization",
+    "description": "Local cricket and football club represented on the Mallacoota Halls and Recreation precinct committee. Contact details and match times have not yet been confirmed - claim this listing to add them.",
+    "descriptionShort": "Local cricket and football club represented on the Mallacoota Community Precinct committee.",
+    "website": null,
+    "links": [],
+    "phone": null,
+    "email": null,
+    "serviceArea": "Mallacoota and district",
+    "locationKind": "none",
+    "related": [
+      "mallacoota-halls-and-recreation-community-precinct-gum",
+      "mallacoota-town-oval",
+      "mallacoota-community-clubrooms"
+    ],
+    "claimable": true,
+    "official": false,
+    "source": {
+      "kind": "authoritative",
+      "name": "Mallacoota Halls and Recreation committee list",
+      "url": "https://mallacootahallsandrec.org.au/about-us/"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-12-13"
+    }
+  },
+  {
+    "id": "group-reclink-mallacoota",
+    "slug": "reclink-mallacoota",
+    "name": "Reclink (Mallacoota)",
+    "entityType": "community-organisation",
+    "section": "community",
+    "categories": [
+      "Clubs & groups",
+      "Arts & culture"
+    ],
+    "kind": "Community recreation program",
+    "schema_type": "NGO",
+    "description": "Community recreation and inclusion partner in the Mudbrick Pavilion Community Arts Hub alongside Open Page and Mallacoota Halls and Recreation. Runs free local sessions including the monthly Coffee & Quiz morning and Friday afternoon activities alongside the Community Bookshop.",
+    "descriptionShort": "Community arts and recreation partner at the Mudbrick Pavilion.",
+    "website": null,
+    "links": [],
+    "phone": null,
+    "email": null,
+    "serviceArea": "Mallacoota and district",
+    "locationKind": "none",
+    "related": [
+      "mudbrick-hall",
+      "coffee-and-quiz",
+      "mallacoota-community-bookshop",
+      "mallacoota-halls-and-recreation-community-precinct-gum"
+    ],
+    "claimable": true,
+    "official": false,
+    "source": {
+      "kind": "authoritative",
+      "name": "Mallacoota Halls and Recreation",
+      "url": "https://mallacootahallsandrec.org.au/news/"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-12-13"
+    }
+  },
+  {
+    "id": "group-open-page-mallacoota",
+    "slug": "open-page-mallacoota",
+    "name": "Open Page",
+    "entityType": "arts",
+    "section": "community",
+    "categories": [
+      "Arts & culture",
+      "Clubs & groups"
+    ],
+    "kind": "Community bookshop & arts partner",
+    "schema_type": "Organization",
+    "description": "Community bookshop and arts partner in the Mudbrick Pavilion Community Arts Hub in Lions Park, alongside Reclink and Mallacoota Halls and Recreation. Represented on the precinct committee.",
+    "descriptionShort": "Community bookshop and arts hub partner at the Mudbrick Pavilion.",
+    "website": null,
+    "links": [],
+    "phone": null,
+    "email": null,
+    "serviceArea": "Mallacoota and district",
+    "locationKind": "none",
+    "related": [
+      "mallacoota-community-bookshop",
+      "mudbrick-hall",
+      "reclink-mallacoota",
+      "mallacoota-halls-and-recreation-community-precinct-gum"
+    ],
+    "claimable": true,
+    "official": false,
+    "source": {
+      "kind": "authoritative",
+      "name": "Mallacoota Halls and Recreation",
+      "url": "https://mallacootahallsandrec.org.au/about-us/"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-12-13"
+    }
   }
 ]

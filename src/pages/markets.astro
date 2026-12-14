@@ -116,7 +116,7 @@ const faqs = [
   },
   {
     q: "Where is the Mallacoota market held?",
-    a: "At the Mudbrick Pavilion and Lions Park, 1 Develling Drive (Mallacoota Community Precinct). The annual Wild Harvest Seafood Festival market takes place on the Mallacoota foreshore in late September.",
+    a: "At the Mudbrick Pavilion and Lions Park, 1 Devlin Drive (Mallacoota Community Precinct). The annual Wild Harvest Seafood Festival market takes place on the Mallacoota foreshore in late September.",
   },
   {
     q: "What markets are on near Mallacoota this weekend?",
@@ -125,6 +125,10 @@ const faqs = [
   {
     q: "How can stallholders or market organisers update a listing?",
     a: "Market organisers can claim their market on OZE Markets to confirm dates, manage stall requests and mark listings as checked by the organiser. Stallholders can create a free listing with photos and tag the markets they attend.",
+  },
+  {
+    q: "How do I book a stall at the Mallacoota market?",
+    a: "Call 0447 890 351 (Mallacoota Halls and Recreation market bookings). Stalls at the Mallacoota Artisans and Produce Market are restricted to local produce, food and coffee, community organisations, arts, and handmade crafts.",
   },
 ];
 
@@ -215,6 +219,14 @@ const faqSchema = {
                 <>
                   <dt>Next dates</dt>
                   <dd>{market.upcomingDates.slice(0, 4).map(formatDate).join(" · ")}</dd>
+                </>
+              )}
+              {market.id === "mallacoota-artisans-and-produce-market" && (
+                <>
+                  <dt>Stall bookings</dt>
+                  <dd>
+                    <a href="tel:0447890351">0447 890 351</a> (produce, food/coffee, community orgs, arts and handmade crafts - per Mallacoota Halls and Recreation)
+                  </dd>
                 </>
               )}
             </dl>

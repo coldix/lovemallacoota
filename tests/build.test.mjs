@@ -194,24 +194,32 @@ test("What's On embeds no personal calendar", async () => {
   // second position and passed.
   const plain = html.replace(/&amp;/g, "&");
   const { partnerCalendars, communityCalendar } = await import("../src/lib/calendar.mjs");
-  const vouched = new Map(partnerCalendars().map((partner) => [partner.calendarId, partner]));
-  const expected = vouched.size + (communityCalendar() ? 1 : 0);
+  const vouched = new Map();
+  for (const partner of partnerCalendars()) {
+    for (const id of partner.calendarIds || [partner.calendarId]) {
+      vouched.set(id, partner);
+    }
+  }
+  const expected = partnerCalendars().length + (communityCalendar() ? 1 : 0);
 
   let embeds = 0;
-  for (const [, raw] of plain.matchAll(/calendar\.google\.com\/calendar\/[^"']*?[?&]src=([^"'&]+)/g)) {
+  for (const [, embedUrl] of plain.matchAll(/(https:\/\/calendar\.google\.com\/calendar\/embed\?[^"'\s]+)/g)) {
     embeds += 1;
-    const value = decodeURIComponent(raw);
-    const decoded = /^[A-Za-z0-9+/]+=*$/.test(value) ? safeAtob(value) : value;
-    for (const candidate of [value, decoded]) {
-      if (!isPersonalCalendarId(candidate)) continue;
-      // One exception, and it has to be earned: a calendar its owner already
-      // publishes themselves, named in the config with the page that proves it.
-      const partner = vouched.get(candidate);
-      assert.ok(partner, `calendar.html embeds ${candidate}, which is nobody's declared partner`);
-      assert.ok(
-        partner.publishedAt,
-        `${candidate} is embedded on a personal domain without a publishedAt to justify it`
-      );
+    const srcs = new URL(embedUrl).searchParams.getAll("src");
+    assert.ok(srcs.length > 0, `calendar embed ${embedUrl} has no src parameter`);
+    for (const value of srcs) {
+      const decoded = /^[A-Za-z0-9+/]+=*$/.test(value) ? safeAtob(value) : value;
+      for (const candidate of [value, decoded]) {
+        if (!isPersonalCalendarId(candidate)) continue;
+        // One exception, and it has to be earned: a calendar its owner already
+        // publishes themselves, named in the config with the page that proves it.
+        const partner = vouched.get(candidate);
+        assert.ok(partner, `calendar.html embeds ${candidate}, which is nobody's declared partner`);
+        assert.ok(
+          partner.publishedAt,
+          `${candidate} is embedded on a personal domain without a publishedAt to justify it`
+        );
+      }
     }
   }
   // The scan proving nothing because it matched nothing is the failure mode
@@ -244,17 +252,19 @@ test("the calendar embed comes from the config, and refuses a personal address",
   const { partnerCalendars } = await import("../src/lib/calendar.mjs");
   for (const partner of partnerCalendars()) {
     assert.ok(partner.title, `${partner.calendarId} is embedded without a name on it`);
-    if (isPersonalCalendarId(partner.calendarId)) {
+    for (const id of partner.calendarIds || [partner.calendarId]) {
+      if (isPersonalCalendarId(id)) {
+        assert.ok(
+          partner.publishedAt,
+          `${id} is on a personal domain and names no page where its owner publishes it`
+        );
+      }
+      // A partner's calendar is theirs, and the page has to say so.
       assert.ok(
-        partner.publishedAt,
-        `${partner.calendarId} is on a personal domain and names no page where its owner publishes it`
+        html.includes(encodeURIComponent(id)) || html.includes(id),
+        `${id} is configured but not on the page`
       );
     }
-    // A partner's calendar is theirs, and the page has to say so.
-    assert.ok(
-      html.includes(encodeURIComponent(partner.calendarId)) || html.includes(partner.calendarId),
-      `${partner.calendarId} is configured but not on the page`
-    );
   }
 });
 

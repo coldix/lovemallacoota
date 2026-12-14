@@ -553,13 +553,50 @@
   },
   "A0044537F": {
     "commonName": "Mallacoota Halls and Recreation (Community Precinct / GUM)",
-    "description": "Manages Mallacoota's community precinct: halls for hire, markets on the first Saturday of each month, outdoor stage, skate park, town oval, BBQ/playground. Website last updated March 2026.",
-    "descriptionShort": "Manages Mallacoota's community precinct: halls for hire, markets on the first Saturday of each month, outdoor stage, skate park, town oval, BBQ/playground.",
+    "description": "Volunteer Committee of Management that runs the Mallacoota Community Precinct in Lions Park on behalf of the town and East Gippsland Shire Council. Manages the Mudbrick Pavilion (The Muddie), the Main Hall (Sports Stadium), the Community Clubrooms, the Outdoor Stage, the Town Oval, skate park, BBQ shelter and playground, and hosts the monthly Mallacoota Artisans and Produce Market on the first Saturday of each month.",
+    "descriptionShort": "Volunteer committee managing the Mallacoota Community Precinct halls, oval, outdoor stage, Lions Park facilities and monthly market.",
     "website": "https://mallacootahallsandrec.org.au/",
     "email": "coothandr@gmail.com",
     "phone": "0468 818 344",
+    "address": {
+      "street": "Lions Park, 1 Devlin Dr",
+      "locality": "Mallacoota",
+      "state": "VIC",
+      "postcode": "3892",
+      "country": "Australia"
+    },
+    "postalAddress": {
+      "street": "PO Box 296",
+      "locality": "Mallacoota",
+      "state": "VIC",
+      "postcode": "3892",
+      "country": "Australia"
+    },
+    "links": [
+      {
+        "url": "https://mallacootahallsandrec.org.au/halls-hire/",
+        "text": "Halls hire & booking information"
+      },
+      {
+        "url": "https://mallacootahallsandrec.org.au/calendar/",
+        "text": "Precinct bookings calendar"
+      },
+      {
+        "url": "https://mallacootahallsandrec.org.au/mallacoota-emergency-action-group/",
+        "text": "Emergency Relief Centre & MERCAG"
+      }
+    ],
+    "related": [
+      "mudbrick-hall",
+      "mallacoota-main-hall",
+      "mallacoota-community-clubrooms",
+      "mallacoota-outdoor-stage",
+      "mallacoota-town-oval",
+      "mallacoota-emergency-relief-centre-action-group-mercag"
+    ],
+    "notes_seasonal": "Confirm current hire fees and booking steps directly with the committee (their website currently lists different rates between the Halls Hire page and an older charges PDF). Market stall bookings: 0447 890 351. Domain and ABR records list ABN 40 318 329 664 (Mallacoota Hall and Recreation Committee).",
     "verification": {
-      "lastReviewedAt": "2026-08-29"
+      "lastReviewedAt": "2026-12-13"
     },
     "categories": [
       "Clubs & groups"

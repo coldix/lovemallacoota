@@ -4,8 +4,71 @@
     "date": "2025-10-23T14:11:21+11:00",
     "listings": 41
   },
-  "listings": 132,
+  "listings": 142,
   "entries": [
+    {
+      "commit": "8fd747d",
+      "date": "2026-12-12T21:31:43+11:00",
+      "subject": "chore(cleanup,directory): apply PR #45 approval queue, hide spam listings, remove orphans (v2.06)",
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "changed": [
+        {
+          "slug": "alrafay",
+          "name": "alrafay",
+          "section": "services",
+          "fields": [
+            {
+              "field": "photographs",
+              "removed": 1
+            }
+          ]
+        },
+        {
+          "slug": "bp-mallacoota",
+          "name": "BP Mallacoota",
+          "section": "services",
+          "fields": [
+            {
+              "field": "summary"
+            },
+            {
+              "field": "description"
+            }
+          ]
+        },
+        {
+          "slug": "ampol-mallacoota",
+          "name": "Caltex Mallacoota",
+          "section": "services",
+          "fields": [
+            {
+              "field": "name",
+              "from": "Ampol Mallacoota",
+              "to": "Caltex Mallacoota"
+            },
+            {
+              "field": "summary"
+            },
+            {
+              "field": "description"
+            }
+          ]
+        },
+        {
+          "slug": "fably-photography",
+          "name": "Fably Photography",
+          "section": "services",
+          "fields": [
+            {
+              "field": "photographs",
+              "removed": 1
+            }
+          ]
+        }
+      ]
+    },
     {
       "commit": "904449b",
       "date": "2026-12-12T20:34:06+11:00",

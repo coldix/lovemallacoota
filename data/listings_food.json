@@ -962,7 +962,181 @@
       }
     ],
     "notes_seasonal": "May close earlier on weekends.",
-    "kind": "Bakery"
+    "kind": "Bakery",
+    "menu": {
+      "note": "Transcribed from the bakery's boards, photographed 15 December 2026. Dishes and prices change, so check with the bakery. Hot drinks are Coffee Amanti. Oat, almond and lactose-free milk are listed as extras, but the board doesn't show a price for them. Organic coconut milk is available.",
+      "asAt": "2026-12-15",
+      "groups": [
+        {
+          "name": "Pasties",
+          "items": [
+            {
+              "name": "Chicken & corn",
+              "price": "$7.90"
+            },
+            {
+              "name": "Chicken & asparagus",
+              "price": "$7.90"
+            },
+            {
+              "name": "Spinach & fetta",
+              "price": "$7.90"
+            },
+            {
+              "name": "Vegetarian",
+              "price": "$7.90"
+            }
+          ]
+        },
+        {
+          "name": "Sausage rolls",
+          "items": [
+            {
+              "name": "Plain",
+              "price": "$6.00"
+            },
+            {
+              "name": "Cheese & bacon",
+              "price": "$6.50"
+            },
+            {
+              "name": "Chilli & cheese",
+              "price": "$6.50"
+            },
+            {
+              "name": "Tomato sauce, extra",
+              "price": "40c"
+            }
+          ]
+        },
+        {
+          "name": "Pies",
+          "items": [
+            {
+              "name": "Plain",
+              "price": "$6.90"
+            },
+            {
+              "name": "Curry",
+              "price": "$7.40"
+            },
+            {
+              "name": "Cheese & bacon",
+              "price": "$7.40"
+            },
+            {
+              "name": "Mushroom",
+              "price": "$7.40"
+            },
+            {
+              "name": "Onion",
+              "price": "$7.40"
+            },
+            {
+              "name": "Pepper",
+              "price": "$7.40"
+            },
+            {
+              "name": "Chilli & cheese",
+              "price": "$7.40"
+            }
+          ]
+        },
+        {
+          "name": "Made to order",
+          "items": [
+            {
+              "name": "Family pies & quiches, made to order",
+              "price": "From $30"
+            }
+          ]
+        },
+        {
+          "name": "Rolls and hash browns",
+          "items": [
+            {
+              "name": "Egg & bacon roll with cheese & relish",
+              "price": "$15"
+            },
+            {
+              "name": "Egg & bacon roll with cheese & relish, add a medium coffee",
+              "price": "$20"
+            },
+            {
+              "name": "Hash brown, on its own",
+              "price": "$3"
+            },
+            {
+              "name": "Hash brown, extra with the egg & bacon roll",
+              "price": "$2"
+            }
+          ]
+        },
+        {
+          "name": "Hot drinks, takeaway",
+          "items": [
+            {
+              "name": "Coffee (flat white, cappuccino, latte, long black or short black), small",
+              "price": "$5.50"
+            },
+            {
+              "name": "Coffee, medium",
+              "price": "$6.00"
+            },
+            {
+              "name": "Coffee, large",
+              "price": "$7.00"
+            },
+            {
+              "name": "Tea",
+              "price": "$5.50"
+            },
+            {
+              "name": "Chai tea",
+              "price": "$5.50"
+            },
+            {
+              "name": "Baby chino",
+              "price": "$4.00"
+            }
+          ]
+        },
+        {
+          "name": "Hot drink extras",
+          "items": [
+            {
+              "name": "Skinny milk, soy milk or extra shot",
+              "price": "50c"
+            }
+          ]
+        },
+        {
+          "name": "Cold drinks",
+          "items": [
+            {
+              "name": "Iced latte",
+              "price": "$7.00"
+            },
+            {
+              "name": "Iced coffee",
+              "price": "$10"
+            },
+            {
+              "name": "Iced chocolate",
+              "price": "$10"
+            },
+            {
+              "name": "Milkshake, large only (chocolate, caramel, strawberry, cookies & cream, vanilla, blue heaven, banana)",
+              "price": "$9.00"
+            },
+            {
+              "name": "Malt, extra on chocolate, caramel or strawberry milkshake",
+              "price": "50c"
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "food-017",

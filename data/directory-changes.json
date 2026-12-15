@@ -7,6 +7,22 @@
   "listings": 143,
   "entries": [
     {
+      "commit": "20093af",
+      "date": "2026-12-15T13:20:07+11:00",
+      "subject": "Add the Mallacoota Hotel bistro to Eat & Drink with its lunch, takeaway and wine menus (v2.08) (#48)",
+      "added": [
+        {
+          "slug": "mallacoota-hotel-bistro",
+          "name": "Mallacoota Hotel Bistro",
+          "section": "eat-drink",
+          "kind": "Pub bistro and takeaway pizza"
+        }
+      ],
+      "removed": [],
+      "renamed": [],
+      "changed": []
+    },
+    {
       "commit": "90b007a",
       "date": "2026-12-15T07:54:30+11:00",
       "subject": "feat(community,emergency,markets): add Mallacoota Halls & Rec public info and standardize Devlin Drive (v2.07) (#47)",

@@ -4,8 +4,189 @@
     "date": "2025-10-23T14:11:21+11:00",
     "listings": 41
   },
-  "listings": 142,
+  "listings": 143,
   "entries": [
+    {
+      "commit": "90b007a",
+      "date": "2026-12-15T07:54:30+11:00",
+      "subject": "feat(community,emergency,markets): add Mallacoota Halls & Rec public info and standardize Devlin Drive (v2.07) (#47)",
+      "added": [
+        {
+          "slug": "mallacoota-outdoor-stage",
+          "name": "Lions Park Outdoor Stage",
+          "section": "community",
+          "kind": "Outdoor stage"
+        },
+        {
+          "slug": "mallacoota-community-choir",
+          "name": "Mallacoota Community Choir",
+          "section": "community",
+          "kind": "Community choir"
+        },
+        {
+          "slug": "mallacoota-community-clubrooms",
+          "name": "Mallacoota Community Clubrooms",
+          "section": "community",
+          "kind": "Community venue"
+        },
+        {
+          "slug": "mallacoota-cricket-and-football-club",
+          "name": "Mallacoota Cricket & Football Club",
+          "section": "community",
+          "kind": "Cricket & football club"
+        },
+        {
+          "slug": "mallacoota-emergency-relief-centre-action-group-mercag",
+          "name": "Mallacoota Emergency Relief Centre Action Group (MERCAG)",
+          "section": "community",
+          "kind": "Emergency volunteer group"
+        },
+        {
+          "slug": "mallacoota-gymnastics",
+          "name": "Mallacoota Gymnastics",
+          "section": "community",
+          "kind": "Gymnastics club"
+        },
+        {
+          "slug": "mallacoota-main-hall",
+          "name": "Mallacoota Main Hall",
+          "section": "community",
+          "kind": "Sports hall & venue"
+        },
+        {
+          "slug": "mallacoota-town-oval",
+          "name": "Mallacoota Town Oval",
+          "section": "community",
+          "kind": "Sports oval"
+        },
+        {
+          "slug": "open-page-mallacoota",
+          "name": "Open Page",
+          "section": "community",
+          "kind": "Community bookshop & arts partner"
+        },
+        {
+          "slug": "reclink-mallacoota",
+          "name": "Reclink (Mallacoota)",
+          "section": "community",
+          "kind": "Community recreation program"
+        }
+      ],
+      "removed": [],
+      "renamed": [],
+      "changed": [
+        {
+          "slug": "coffee-and-quiz",
+          "name": "Coffee & Quiz",
+          "section": "do-see",
+          "fields": [
+            {
+              "field": "address",
+              "from": "Mudbrick Hall, Lions Park, 1 Develling Dr, Mallacoota",
+              "to": "Mudbrick Hall, Lions Park, 1 Devlin Dr, Mallacoota"
+            }
+          ]
+        },
+        {
+          "slug": "mallacoota-community-bookshop",
+          "name": "Community Bookshop",
+          "section": "do-see",
+          "fields": [
+            {
+              "field": "description"
+            },
+            {
+              "field": "address",
+              "from": "Josef's Bookshop, Mudbrick Hall, Lions Park, Mallacoota",
+              "to": "Josef's Bookshop, Mudbrick Hall, Lions Park, 1 Devlin Dr, Mallacoota"
+            }
+          ]
+        },
+        {
+          "slug": "mallacoota-lions-park-playground",
+          "name": "Lions Park Playground",
+          "section": "do-see",
+          "fields": [
+            {
+              "field": "address",
+              "from": "Lions Park, 1 Develling Dr, Mallacoota",
+              "to": "Lions Park, 1 Devlin Dr, Mallacoota"
+            }
+          ]
+        },
+        {
+          "slug": "mallacoota-halls-and-recreation-community-precinct-gum",
+          "name": "Mallacoota Halls and Recreation (Community Precinct / GUM)",
+          "section": "community",
+          "fields": [
+            {
+              "field": "summary"
+            },
+            {
+              "field": "description"
+            },
+            {
+              "field": "note"
+            },
+            {
+              "field": "address",
+              "from": null,
+              "to": "Lions Park, 1 Devlin Dr, Mallacoota"
+            }
+          ]
+        },
+        {
+          "slug": "mallacoota-skatepark",
+          "name": "Mallacoota Skatepark",
+          "section": "do-see",
+          "fields": [
+            {
+              "field": "address",
+              "from": "Lions Park, 1 Develling Dr, Mallacoota",
+              "to": "Lions Park, 1 Devlin Dr, Mallacoota"
+            }
+          ]
+        },
+        {
+          "slug": "mallacoota-tennis-club",
+          "name": "Mallacoota Tennis Club",
+          "section": "community",
+          "fields": [
+            {
+              "field": "address",
+              "from": "Lions Park, 1 Develling Dr, Mallacoota",
+              "to": "Lions Park, 1 Devlin Dr, Mallacoota"
+            }
+          ]
+        },
+        {
+          "slug": "mudbrick-hall",
+          "name": "Mudbrick Hall",
+          "section": "community",
+          "fields": [
+            {
+              "field": "website",
+              "from": null,
+              "to": "https://mallacootahallsandrec.org.au/the-halls/"
+            },
+            {
+              "field": "summary"
+            },
+            {
+              "field": "description"
+            },
+            {
+              "field": "note"
+            },
+            {
+              "field": "address",
+              "from": "Mudbrick Hall, Lions Park, 1 Develling Dr, Mallacoota",
+              "to": "Mudbrick Hall, Lions Park, 1 Devlin Dr, Mallacoota"
+            }
+          ]
+        }
+      ]
+    },
     {
       "commit": "8fd747d",
       "date": "2026-12-12T21:31:43+11:00",

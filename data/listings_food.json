@@ -1455,6 +1455,366 @@
     }
   },
   {
+    "id": "food-018",
+    "slug": "mallacoota-hotel-bistro",
+    "business_name": "Mallacoota Hotel Bistro",
+    "category_primary": "Food & Drink",
+    "category_tags": [
+      "Pub & restaurant",
+      "Takeaway"
+    ],
+    "schema_type": "Restaurant",
+    "description_short": "Pub bistro lunches, takeaway pizza and pasta, and a wine list at the Mallacoota Hotel.",
+    "description_long": "The bistro at the Mallacoota Hotel on Maurice Avenue serves pub lunches from 12 to 2 pm on Tuesday, Friday, Saturday and Sunday, with schnitzels, parmas, fish and chips and steaks. The hotel also does takeaway pizza and pasta, picked up from the poolside kiosk behind the bistro. There is a beer garden, and dogs are welcome there on a leash. Motel rooms are listed separately under Stay.",
+    "images": [
+      {
+        "url": "/images/bus/eat/mh01-mallacoota-hotel-motel-bistro1.webp",
+        "alt_text": "Mallacoota Hotel Motel building exterior.",
+        "is_hero": true
+      }
+    ],
+    "phone": "03 5158 0455",
+    "email": null,
+    "links": [
+      {
+        "url": "https://mallacootahotel.com.au",
+        "text": "Website"
+      }
+    ],
+    "social_links": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/mallacootahotel/"
+      }
+    ],
+    "address": {
+      "street": "51-55 Maurice Ave",
+      "locality": "Mallacoota",
+      "state": "VIC",
+      "postcode": "3892",
+      "country": "Australia"
+    },
+    "geo": {
+      "latitude": -37.557944,
+      "longitude": 149.757203,
+      "source": "photo-exif"
+    },
+    "opening_hours": [],
+    "notes_seasonal": "The hotel's website says it is open 7 days from 11 am till close. Bistro lunch is 12 to 2 pm on Tuesday, Friday, Saturday and Sunday. Takeaway hours are not listed, so check with the hotel.",
+    "kind": "Pub bistro and takeaway pizza",
+    "related": [
+      "mallacoota-hotel-motel-bistro"
+    ],
+    "menu": {
+      "note": "Transcribed from the hotel's menus, photographed 15 December 2026. Dishes and prices change, so check with the hotel. Takeaway pizza and pasta can be ordered with the me&u QR code on the hotel's flyer or at the venue. You can also order online at the hotel's me&u pizza page (https://www.meandu.app/mallacoota-pizza/). You get an SMS when your pizza is ready, and you pick it up at the poolside kiosk behind the bistro.",
+      "asAt": "2026-12-15",
+      "groups": [
+        {
+          "name": "Lunch, 12 to 2 pm Tuesday, Friday, Saturday and Sunday",
+          "items": [
+            {
+              "name": "Salt + pepper calamari, served with chips and salad",
+              "price": "$25"
+            },
+            {
+              "name": "Fish + chips + salad, 1/2 serve",
+              "price": "$26"
+            },
+            {
+              "name": "Fish + chips + salad, full serve",
+              "price": "$31"
+            },
+            {
+              "name": "Fishermans basket, crumbed calamari, prawns, scallops, battered fish and chips",
+              "price": "$25"
+            },
+            {
+              "name": "Chicken schnitzel, served with chips, salad and choice of gravy",
+              "price": "$28"
+            },
+            {
+              "name": "Traditional parma, served with chips and salad",
+              "price": "$28"
+            },
+            {
+              "name": "Beef burger, beef pattie, bacon, egg, onion, cheese, garlic aioli, salad and chips",
+              "price": "$26.50"
+            },
+            {
+              "name": "Porterhouse (350g), served with chips, salad and choice of gravy",
+              "price": "$54.50"
+            },
+            {
+              "name": "Lasagna",
+              "price": "$19.99"
+            },
+            {
+              "name": "Pasta carbonara",
+              "price": "$19.99"
+            },
+            {
+              "name": "Chips",
+              "price": "$12.00"
+            }
+          ]
+        },
+        {
+          "name": "Takeaway pizza (all pizzas are 12 inch)",
+          "items": [
+            {
+              "name": "Classic Margherita, fresh Napoli sauce, mozzarella cheese and fresh herbs",
+              "price": "$26"
+            },
+            {
+              "name": "Aussie, fresh Napoli sauce, mozzarella cheese, shredded ham and egg",
+              "price": "$26"
+            },
+            {
+              "name": "Vegetarian Delight, Napoli sauce, peppers, onions, mushrooms, baby spinach, eggplant, avocado and mozzarella cheese",
+              "price": "$28"
+            },
+            {
+              "name": "BBQ Chicken, grilled chicken breast, BBQ sauce, onions, mushrooms, topped with mozzarella cheese",
+              "price": "$28"
+            },
+            {
+              "name": "True Blue, Napoli sauce, ham, pineapple chunks and mozzarella cheese",
+              "price": "$26"
+            },
+            {
+              "name": "Piccante Americana, pepperoni, hot salami, mushrooms, chilli flakes, chilli sauce",
+              "price": "$28"
+            },
+            {
+              "name": "Italian Sausage, Napoli sauce style pork sausage, capsicum, onions, chilli, basil and mozzarella cheese",
+              "price": "$29"
+            },
+            {
+              "name": "Fisherman Pizza, marinara mix, prawns, anchovies, garlic oil, cheese and fresh herbs",
+              "price": "$32"
+            },
+            {
+              "name": "Coota Pub Supreme, Napoli sauce, ham, mushrooms, olives, pineapple, capsicum, prawns and mozzarella cheese",
+              "price": "$32"
+            },
+            {
+              "name": "Chicken Satay Delight, satay sauce, grilled chicken, pineapple, capsicum, onions, peanut, rocket and mozzarella cheese",
+              "price": "$29"
+            },
+            {
+              "name": "Deli, Napoli sauce, mozzarella cheese, sundried tomatoes, olives, anchovies, mild salami",
+              "price": "$28"
+            },
+            {
+              "name": "The Avo Prawn, garlic butter, fresh herbs, king prawns, topped with fresh rocket, avocado and mozzarella cheese",
+              "price": "$32"
+            },
+            {
+              "name": "Gluten-free, vegan, nut-free or dairy-free crust, on request",
+              "price": "$6"
+            },
+            {
+              "name": "Vegan cheese",
+              "price": "$4"
+            }
+          ]
+        },
+        {
+          "name": "Takeaway pasta and sides",
+          "items": [
+            {
+              "name": "Garlic bread loaf",
+              "price": "$9.00"
+            },
+            {
+              "name": "Beef lasagna, topped with Napoli sauce and cheese",
+              "price": "$21.50"
+            },
+            {
+              "name": "Penne carbonara, bacon and mushrooms with parmesan cream cheese",
+              "price": "$21.50"
+            },
+            {
+              "name": "Vegetable lasagna, topped with Napoli sauce and cheese",
+              "price": "$21.50"
+            },
+            {
+              "name": "Fettuccini, beef bolognaise and cheese",
+              "price": "$21.50"
+            },
+            {
+              "name": "Garden salad, tomato, cucumber, onion, carrots, fetta, cos lettuce and dressing",
+              "price": "$12.00"
+            }
+          ]
+        },
+        {
+          "name": "Wine: sauvignon blanc",
+          "items": [
+            {
+              "name": "De Bortoli",
+              "price": "$10.50 glass, $32 bottle"
+            },
+            {
+              "name": "Stoneleigh",
+              "price": "$12.50 glass, $40 bottle"
+            },
+            {
+              "name": "Squealing Pig",
+              "price": "$12.50 glass, $40 bottle"
+            }
+          ]
+        },
+        {
+          "name": "Wine: chardonnay",
+          "items": [
+            {
+              "name": "De Bortoli",
+              "price": "$10.50 glass, $32 bottle"
+            },
+            {
+              "name": "Stoneleigh",
+              "price": "$12.50 glass, $40 bottle"
+            },
+            {
+              "name": "Squealing Pig",
+              "price": "$12.50 glass, $40 bottle"
+            }
+          ]
+        },
+        {
+          "name": "Wine: pinot grigio",
+          "items": [
+            {
+              "name": "Stoneleigh",
+              "price": "$12.50 glass, $40 bottle"
+            },
+            {
+              "name": "Oyster Bay",
+              "price": "$12.50 glass, $40 bottle"
+            }
+          ]
+        },
+        {
+          "name": "Wine: riesling",
+          "items": [
+            {
+              "name": "Jim Barry",
+              "price": "$12.50 glass, $40 bottle"
+            }
+          ]
+        },
+        {
+          "name": "Wine: rosé",
+          "items": [
+            {
+              "name": "Pepperjack",
+              "price": "$12.50 glass, $40 bottle"
+            },
+            {
+              "name": "Squealing Pig",
+              "price": "$12.50 glass, $40 bottle"
+            }
+          ]
+        },
+        {
+          "name": "Wine: shiraz",
+          "items": [
+            {
+              "name": "De Bortoli",
+              "price": "$10.50 glass, $32 bottle"
+            },
+            {
+              "name": "Jacob's Creek Double Barrel",
+              "price": "$12.50 glass, $40 bottle"
+            },
+            {
+              "name": "Wolf Blass Grey Label 2022",
+              "price": "$49.99 bottle"
+            },
+            {
+              "name": "Heathcote 2022",
+              "price": "$79.99 bottle"
+            }
+          ]
+        },
+        {
+          "name": "Wine: cabernet sauvignon",
+          "items": [
+            {
+              "name": "De Bortoli",
+              "price": "$10.50 glass, $32 bottle"
+            },
+            {
+              "name": "Jacob's Creek Double Barrel",
+              "price": "$12.50 glass, $40 bottle"
+            }
+          ]
+        },
+        {
+          "name": "Wine: merlot",
+          "items": [
+            {
+              "name": "Oyster Bay",
+              "price": "$12.50 glass, $40 bottle"
+            }
+          ]
+        },
+        {
+          "name": "Wine: pinot noir",
+          "items": [
+            {
+              "name": "Elefant in the room",
+              "price": "$12.50 glass, $40 bottle"
+            },
+            {
+              "name": "PHI Reserve 2023",
+              "price": "$79.99 bottle"
+            }
+          ]
+        },
+        {
+          "name": "Sparkling bottles",
+          "items": [
+            {
+              "name": "De Bortoli limoncello spritz",
+              "price": "$40 bottle"
+            },
+            {
+              "name": "De Bortoli Prosecco",
+              "price": "$40 bottle"
+            },
+            {
+              "name": "Aperol spritz",
+              "price": "$40 bottle"
+            }
+          ]
+        },
+        {
+          "name": "Piccolos",
+          "items": [
+            {
+              "name": "De Bortoli Prosecco",
+              "price": "$12.50"
+            },
+            {
+              "name": "Brown Brothers Moscato",
+              "price": "$12.50"
+            },
+            {
+              "name": "Aperol spritz",
+              "price": "$13"
+            },
+            {
+              "name": "Limoncello spritz",
+              "price": "$13"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
     "id": "food-013",
     "slug": "mallacoota-meats",
     "business_name": "Mallacoota Meats",

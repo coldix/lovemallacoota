@@ -1,11 +1,11 @@
 {
   "week": "2026-w51",
-  "generatedAt": "2026-12-16T15:54:58.189Z",
+  "generatedAt": "2026-12-17T11:35:59.171Z",
   "weather": {
     "source": "Open-Meteo",
     "sourceUrl": "https://open-meteo.com/",
     "licence": "CC BY 4.0",
-    "fetchedAt": "2026-12-16T15:54:56.504Z",
+    "fetchedAt": "2026-12-17T11:35:57.813Z",
     "days": [
       {
         "date": "2026-12-14",
@@ -35,32 +35,32 @@
         "date": "2026-12-17",
         "code": 51,
         "summary": "Light drizzle",
-        "maxC": 31.2,
+        "maxC": 32,
         "minC": 15.7,
-        "rainMm": 0.2
+        "rainMm": 0.4
       },
       {
         "date": "2026-12-18",
         "code": 3,
         "summary": "Overcast",
-        "maxC": 19.4,
-        "minC": 13.7,
+        "maxC": 20.8,
+        "minC": 13,
         "rainMm": 0
       },
       {
         "date": "2026-12-19",
-        "code": 2,
-        "summary": "Partly cloudy",
-        "maxC": 20.7,
-        "minC": 10.9,
+        "code": 1,
+        "summary": "Mostly clear",
+        "maxC": 20,
+        "minC": 10.6,
         "rainMm": 0
       },
       {
         "date": "2026-12-20",
-        "code": 0,
-        "summary": "Clear",
-        "maxC": 25.6,
-        "minC": 13.2,
+        "code": 3,
+        "summary": "Overcast",
+        "maxC": 24.1,
+        "minC": 12,
         "rainMm": 0
       }
     ]
@@ -72,7 +72,7 @@
     "station": "model point near -37.54, 149.79",
     "datum": "mean sea level",
     "modelled": true,
-    "fetchedAt": "2026-12-16T15:54:57.226Z",
+    "fetchedAt": "2026-12-17T11:35:58.207Z",
     "extremes": [
       {
         "time": "2026-12-14T05:00",
@@ -942,14 +942,14 @@
     {
       "date": "Mon 14 Dec",
       "time": "10:00 am",
-      "title": "Toddler Music and Movement (Reclink)",
-      "location": ""
+      "title": "Pickleball",
+      "location": "Mallacoota Tennis Club"
     },
     {
       "date": "Mon 14 Dec",
       "time": "10:00 am",
-      "title": "Pickleball",
-      "location": "Mallacoota Tennis Club"
+      "title": "Toddler Music and Movement (Reclink)",
+      "location": ""
     },
     {
       "date": "Tue 15 Dec",
@@ -990,14 +990,14 @@
     {
       "date": "Fri 18 Dec",
       "time": "9:30 am",
-      "title": "Playgroup",
-      "location": "Mallacoota Preschool and Toy Library"
+      "title": "Croquet (Reclink)",
+      "location": "Mallacoota Golf and Country Club"
     },
     {
       "date": "Fri 18 Dec",
       "time": "9:30 am",
-      "title": "Croquet (Reclink)",
-      "location": "Mallacoota Golf and Country Club"
+      "title": "Playgroup",
+      "location": "Mallacoota Preschool and Toy Library"
     },
     {
       "date": "Sat 19 Dec",
@@ -1014,14 +1014,14 @@
     {
       "date": "Sun 20 Dec",
       "time": "9:00 am",
-      "title": "Social Tennis",
-      "location": "Mallacoota Tennis Club"
+      "title": "Church Service - St Peters",
+      "location": "St Peters Church"
     },
     {
       "date": "Sun 20 Dec",
       "time": "9:00 am",
-      "title": "Church Service - St Peters",
-      "location": "St Peters Church"
+      "title": "Social Tennis",
+      "location": "Mallacoota Tennis Club"
     }
   ],
   "trail": {

@@ -4,8 +4,45 @@
     "date": "2025-10-23T14:11:21+11:00",
     "listings": 41
   },
-  "listings": 143,
+  "listings": 144,
   "entries": [
+    {
+      "commit": "8c2b9dc",
+      "date": "2026-12-18T07:59:40+11:00",
+      "subject": "Add Studio at 65 hair salon to Services (v2.10)",
+      "added": [
+        {
+          "slug": "studio-at-65",
+          "name": "Studio at 65",
+          "section": "services",
+          "kind": "Hair salon"
+        }
+      ],
+      "removed": [],
+      "renamed": [],
+      "changed": []
+    },
+    {
+      "commit": "d2011a6",
+      "date": "2026-12-15T15:27:37+11:00",
+      "subject": "Add the Mallacoota Bakery menu from its boards (v2.09) (#49)",
+      "added": [],
+      "removed": [],
+      "renamed": [],
+      "changed": [
+        {
+          "slug": "mallacoota-bakery",
+          "name": "Mallacoota Bakery",
+          "section": "eat-drink",
+          "fields": [
+            {
+              "field": "menu",
+              "added": true
+            }
+          ]
+        }
+      ]
+    },
     {
       "commit": "20093af",
       "date": "2026-12-15T13:20:07+11:00",

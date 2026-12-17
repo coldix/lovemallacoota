@@ -2,11 +2,11 @@
 
 Community information platform, weekly news edition, historical archive, and local guide for [lovemallacoota.au](https://lovemallacoota.au/).
 
-[![Site Version](https://img.shields.io/badge/version-v2.09-0284c7.svg)](data/site-version.json)
+[![Site Version](https://img.shields.io/badge/version-v2.10-0284c7.svg)](data/site-version.json)
 [![Build & Test](https://img.shields.io/badge/tests-210%20passing-22c55e.svg)](tests/)
 
 <!-- version -->
-**v2.09** - built 17 December 2026.
+**v2.10** - built 18 December 2026.
 <!-- /version -->
 
 Both the line above and the version badge are written by

@@ -1371,5 +1371,78 @@
     "verification": {
       "lastReviewedAt": "2026-09-04"
     }
+  },
+  {
+    "id": "shop-studio-at-65",
+    "slug": "studio-at-65",
+    "name": "Studio at 65",
+    "entityType": "business",
+    "section": "services",
+    "categories": [
+      "Shops"
+    ],
+    "kind": "Hair salon",
+    "schema_type": "HairSalon",
+    "description": "Boutique one-chair hair studio at 56 Maurice Avenue, behind the Wilderness Collective on the main street, owned and run by stylist Aimee Searl. Cuts, colour and foils for women, men and children, plus styling, waxing and tinting, lash extensions and nail services. Open Monday to Friday, 9am to 5:30pm, with online booking through the studio's website.",
+    "descriptionShort": "Hair salon at 56 Maurice Avenue, behind the Wilderness Collective, run by Aimee Searl.",
+    "website": "https://www.studioat65.com.au",
+    "links": [
+      {
+        "url": "https://www.studioat65.com.au",
+        "text": "Website"
+      },
+      {
+        "url": "https://studioat65.com.au/book",
+        "text": "Book online"
+      },
+      {
+        "url": "https://www.studioat65.com.au/services",
+        "text": "Services and prices"
+      }
+    ],
+    "social_links": [
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/studioat65"
+      },
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/profile.php?id=61573083710099"
+      }
+    ],
+    "phone": "0460 652 718",
+    "email": "aimee@studioat65.com.au",
+    "address": {
+      "street": "56 Maurice Avenue",
+      "locality": "Mallacoota",
+      "state": "VIC",
+      "postcode": "3892",
+      "country": "Australia"
+    },
+    "openingHours": [
+      {
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "17:30"
+      }
+    ],
+    "accessibility": "Wheelchair accessible, with street parking outside on Maurice Avenue, according to the studio.",
+    "official": false,
+    "claimable": true,
+    "locationKind": "physical",
+    "source": {
+      "kind": "business-card",
+      "name": "Studio at 65 business card, checked against the studio's website",
+      "url": "https://www.studioat65.com.au"
+    },
+    "verification": {
+      "lastReviewedAt": "2026-12-18"
+    }
   }
 ]

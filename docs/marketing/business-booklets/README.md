@@ -1,0 +1,58 @@
+# Love Mallacoota business booklets
+
+AI: Codex | 22/12/2026
+
+## Plan and audience
+
+Two single-sheet folded handouts for Colin's local business outreach:
+- **General**: food, cafés, restaurants, shops, services and trades. Explains the three listing offers, introduces the website offer and directs owners to the directory, add and claim pages.
+- **Accommodation**: motels, cabins, holiday houses and single Airbnbs. Same listing offers, with additional emphasis on calendar-linked direct bookings and the GIRL demonstration.
+
+No third booklet yet. A separate community group/event handout could make sense when that audience has its own brief; it doesn't need the business sales pitch.
+
+Each booklet has four A5 panels, laid out in the same imposed order as the named markets v2 stallholder reference. The front introduces the offer, the inside explains it, and the back provides contact and actionable QR links. Use the existing Love Mallacoota emblem and inlet-inspired colours on white to save ink and make the type easy to read. The accommodation interior uses the existing GIRL emblem.
+
+## Print and fold on the Epson ET-8550
+
+Each PDF is **two A4 landscape spreads, 297 x 210 mm**, already imposed:
+- Page 1 (outside): back cover on left, front cover on right.
+- Page 2 (inside): panel 2 on left, panel 3 on right.
+- Print on one A4 sheet, at **100% / Actual Size**, landscape, double-sided, **flip on short edge**. No booklet, N-up, fit-to-page or borderless setting. Select the correct paper type in the Epson driver.
+- If your chosen paper does not support automatic duplex, print spread 1 and manually reload for spread 2; test the feed orientation on plain paper first.
+- Fold centrally at 148.5 mm, with the front cover outside. You get a nominal A5 booklet, 148.5 x 210 mm. No trimming, staples or bleed needed.
+- Print one proof of each first, fold it and scan the codes on a phone before making a batch. Physical printer output has not been tested in this cloud environment.
+
+## Files and rebuild
+
+- `general.html`, `accommodation.html`, `print.css`: editable print sources.
+- `assets/qr-*.svg`: generated vector QR codes. The emblems are read directly from the existing repo (`images/logos/`).
+- `love-mallacoota-general-A4.pdf`, `love-mallacoota-accommodation-A4.pdf`: print files.
+- `previews/`: one PNG per spread at 150 dpi.
+- `outreach-email.md`: draft for Colin's review; not sent.
+- `build.py`: regenerates both PDFs, QR assets and PNGs, validates size, number of pages, embedded fonts, safe text clearance and every QR code's decoded URL.
+
+From the repo root (Python 3.10+; WeasyPrint 70 uses Pango and related system libraries):
+
+```sh
+# macOS, if needed: brew install pango
+python3 -m venv /tmp/love-mallacoota-booklets-venv
+source /tmp/love-mallacoota-booklets-venv/bin/activate
+python -m pip install -r docs/marketing/business-booklets/requirements.txt
+python docs/marketing/business-booklets/build.py
+```
+
+Linux: install the WeasyPrint system dependencies (Pango, fontconfig and fonts) if missing. The runtime uses standard Arial/Georgia or Liberation Sans/Serif substitutes; ensure appropriate fonts are installed. The v2 markets layout/build reference uses Chrome; this build uses WeasyPrint because Chrome was not functional in the execution environment. The checked-in PDFs have embedded fonts and are the authoritative print versions. Review every PNG after copy or style changes.
+
+## Accuracy and decisions for review
+
+- URLs: `src/pages/index.astro`, `directory.astro`, `add-listing.astro`, `claim.astro` and `astro.config.mjs` confirm the canonical Love Mallacoota paths. Live directory, add and claim pages were reachable during checking. Home and GIRL root could not be retrieved by the web check; the former is canonical in repo, and GIRL is explicitly supplied by Colin, with its domain and fictional showcase described in `README.md` and `src/pages/shop.astro`. Confirm the demo works before printing.
+- Branding: `images/logos/love-mallacoota-emblem-512.webp`, `images/logos/girl-logo.webp` and colour palette in `assets/css/style.css`.
+- Contact: `docs/outreach/promotional-material.md` and `data/directory/colin-dixon.json`.
+- Listings: `docs/DIRECTORY.md`, `docs/DIRECTORY-SUBMISSIONS.md` and the current add form support free listing, claiming and one self-service photo. Photo listing and premium are outreach offers, not new self-service tiers implemented by these files. Talk to Colin about additional photos, prices and details. Basic and photo listings remain free; any premium cost is agreed first.
+- Reach: Colin supplied the 22/12/2026 Facebook Group Insights export. The 353 rows in Daily Numbers dated 01/01/2026 to 19/12/2026 sum to 2,751,093 in the Viewed column. This is a cumulative daily count, not unique individuals. Members--City lists Melbourne at 2,855. Neither figure establishes a comparative tourist audience ranking. The source spreadsheet contains member and post information and is not committed. The booklets use the aggregate figures, not an unverified superlative. `data/social-links.json` and `src/components/SiteFooter.astro` confirm MallacootaNow and @mallacoota2020.
+- Website review is free; a sample basic rebuild or new basic website is no-obligation, with pricing agreed before the site goes live, as Colin confirmed on 22/12/2026. Colin also confirmed the one-photo online limit (contact him for additional photos) and evidence-based reach wording.
+- The GIRL demo is fictional, not a real resort. Booking functionality and scalability are based on Colin's brief; the system itself has not been tested or changed here. Direct bookings avoid the intermediary platform commission on those bookings, not all possible costs. “Trivago tax” is Colin's informal term for OTA commissions, not a literal tax.
+
+## Build verification
+
+The build must report two A4 pages for each booklet, with all five QR targets decoded from the rendered PDF at 150 dpi. Both PDFs must have embedded fonts, text clear of the paper edge and centre fold, and visually reviewed spreads with no clipped or overlapping elements.

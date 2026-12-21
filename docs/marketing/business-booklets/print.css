@@ -1,0 +1,40 @@
+/* AI: Codex. A4 landscape, imposed for a single A5 fold.
+   Based on the markets v2 layout; coastal colours from Love Mallacoota. */
+@page { size: A4 landscape; margin: 0; }
+:root { --ink: #14212e; --teal: #0b5f75; --orange: #ad4c19; --line: #bad4db; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: white; color: var(--ink); font-family: Arial, "Liberation Sans", sans-serif; font-size: 13pt; line-height: 1.35; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+.sheet { width: 297mm; height: 210mm; display: flex; background: white; position: relative; break-after: page; }
+.sheet:last-child { break-after: auto; }
+.panel { padding: 13mm 12mm 15mm; position: relative; display: flex; flex-direction: column; align-items: stretch; min-width: 0; flex: none; width: 148.5mm; height: 210mm; }
+h1, h2 { font-family: Georgia, "Liberation Serif", serif; color: var(--teal); line-height: 1.08; }
+h1 { font-size: 32pt; }
+h2 { font-size: 24pt; padding-bottom: 3mm; border-bottom: 0.8mm solid var(--orange); margin-bottom: 5mm; }
+h3 { font-size: 16pt; line-height: 1.15; color: var(--teal); margin-bottom: 1.5mm; }
+p + p { margin-top: 3mm; }
+a { color: var(--teal); text-decoration: none; }
+.cover { align-items: center; text-align: center; justify-content: space-between; padding-top: 16mm; padding-bottom: 16mm; }
+.emblem { width: 76mm; height: 76mm; object-fit: contain; border-radius: 50%; }
+.cover .lead { font-size: 16pt; }
+.cover .url { color: var(--orange); font-size: 25pt; font-weight: 700; }
+.cover .byline { border-top: .6mm solid var(--line); padding-top: 3mm; width: 100%; font-size: 11pt; }
+.option { border-bottom: .35mm solid var(--line); padding: 4mm 0; }
+.option:first-of-type { padding-top: 0; }
+.option:last-of-type { border-bottom: none; }
+.price { color: var(--orange); font-size: 12pt; font-weight: bold; }
+.note { font-size: 11pt; line-height: 1.35; }
+.block { margin-top: 5mm; }
+.callout { border-left: 1mm solid var(--orange); padding-left: 4mm; margin-top: 5mm; }
+.qr-row { display: flex; align-items: center; gap: 4mm; margin-bottom: 5mm; }
+.qr-row img { width: 36mm; height: 36mm; flex: none; }
+.qr-row a { font-size: 11pt; font-weight: 700; }
+.qr-row h3 { margin-bottom: 1mm; }
+.qr-row p { font-size: 12pt; }
+.contact { margin-top: 3mm; padding-top: 4mm; border-top: .6mm solid var(--teal); }
+.contact p { margin-top: 1mm; }
+.contact a { font-weight: 700; }
+.page-num { position: absolute; bottom: 7mm; left: 0; right: 0; text-align: center; font-size: 9pt; color: var(--teal); }
+.demo { display: flex; gap: 4mm; align-items: center; margin: 4mm 0 0; }
+.demo img { width: 34mm; height: 34mm; object-fit: contain; border-radius: 50%; }
+.demo p { font-size: 12pt; }
+@media screen { .sheet { border-bottom: 1px solid #ccc; } }

@@ -48,6 +48,12 @@ export const publicFiles = [
   "site.webmanifest",
 ];
 
+// Publish only the approved print PDFs, not the editable sources or outreach draft.
+export const publicDownloads = [
+  { source: "docs/marketing/business-booklets/love-mallacoota-general-A4.pdf", target: "pdf/love-mallacoota-general-A4.pdf" },
+  { source: "docs/marketing/business-booklets/love-mallacoota-accommodation-A4.pdf", target: "pdf/love-mallacoota-accommodation-A4.pdf" },
+];
+
 // Cover photographs and share cards are per-week and per-page, so these
 // directories ship whole rather than being listed file by file. images/og holds
 // the 1200 x 630 Open Graph cards built by tools/build-og.mjs.

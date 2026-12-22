@@ -42,6 +42,7 @@ const generatedPages = [
   "services.html",
   "directory.html",
   "add-listing.html",
+  "business.html",
   "calendar.html",
   "archive.html",
   "contact.html",
@@ -1240,4 +1241,25 @@ test("Fably Photography and alrafay are hidden, and the two service stations use
 
   const bp = await readFile(new URL("../dist/listing/bp-mallacoota.html", import.meta.url), "utf8");
   assert.ok(bp.includes("Independent service station in BP colours"));
+});
+
+test("business offer is discoverable with exactly the approved print PDFs", async () => {
+  const read = (file) => readFile(new URL(`../dist/${file}`, import.meta.url), "utf8");
+  const html = await read("business.html");
+  assert.match(html, /rel="canonical" href="https:\/\/lovemallacoota\.au\/business\.html"/);
+  assert.match(html, /name="robots" content="index, follow/);
+  assert.match(html, /no upfront development fee/i);
+  assert.match(html, /monthly traffic reports/i);
+  assert.match(await read("sitemap.xml"), /<loc>https:\/\/lovemallacoota\.au\/business\.html<\/loc>/);
+  assert.match(await read("llms.txt"), /https:\/\/lovemallacoota\.au\/business\.html/);
+  assert.match(await read("directory.html"), /href="\/business\.html"/);
+  for (const audience of ["general", "accommodation"]) {
+    const name = `love-mallacoota-${audience}-A4.pdf`;
+    assert.ok(html.includes(`href="/pdf/${name}"`));
+    assert.ok((await read("llms.txt")).includes(`https://lovemallacoota.au/pdf/${name}`));
+    const published = await readFile(new URL(`../dist/pdf/${name}`, import.meta.url));
+    const original = await readFile(new URL(`../docs/marketing/business-booklets/${name}`, import.meta.url));
+    assert.deepEqual(published, original);
+  }
+  await assert.rejects(access(new URL("../dist/docs/marketing/business-booklets/outreach-email.md", import.meta.url)));
 });

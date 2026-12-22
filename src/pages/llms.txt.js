@@ -88,6 +88,13 @@ representative confirms contact details.
 Each listing carries its verification state and the date it was checked. A
 listing marked "Not yet verified" has not been confirmed by us.
 
+## For Mallacoota businesses
+
+- [Business services](https://lovemallacoota.au/business.html): free basic and photo directory listings, tailored premium options, free website reviews and sample sites, and a no-upfront-development-fee trial with the price and period agreed before launch. Monthly traffic reports. Development fee payable if satisfied; third-party costs and optional care are agreed separately.
+- Accommodation owners can discuss direct booking websites linked to a live calendar; [GIRL](https://girl.oze.au/) is a fictional demonstration resort.
+- [General business booklet (PDF)](https://lovemallacoota.au/pdf/love-mallacoota-general-A4.pdf)
+- [Accommodation booklet (PDF)](https://lovemallacoota.au/pdf/love-mallacoota-accommodation-A4.pdf)
+
 ## What's on
 
 - [Community calendar](https://lovemallacoota.au/calendar.html): events, markets,

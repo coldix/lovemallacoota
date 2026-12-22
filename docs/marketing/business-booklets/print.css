@@ -38,3 +38,21 @@ a { color: var(--teal); text-decoration: none; }
 .demo img { width: 34mm; height: 34mm; object-fit: contain; border-radius: 50%; }
 .demo p { font-size: 12pt; }
 @media screen { .sheet { border-bottom: 1px solid #ccc; } }
+/* One QR per A5 panel, with its own label and quiet zone. */
+.cover .emblem { width: 58mm; height: 58mm; }
+.cover { padding-top: 12mm; padding-bottom: 12mm; }
+.cover h1 { font-size: 29pt; }
+.cover .lead { font-size: 14pt; }
+.cover .url { font-size: 23pt; }
+.cover-scan { display: flex; align-items: center; gap: 4mm; text-align: left; font-size: 11pt; }
+.cover-scan img { width: 29mm; height: 29mm; flex: none; }
+.separated { margin-top: 5mm; margin-bottom: 2mm; }
+.separated img { width: 31mm; height: 31mm; }
+.offer, .compact { font-size: 12pt; line-height: 1.28; }
+.offer h2 { font-size: 23pt; }
+.compact .option { padding: 3mm 0; }
+.compact .option:first-of-type { padding-top: 0; }
+.compact .callout { margin-top: 3mm; }
+.compact .demo { margin-top: 3mm; }
+.compact .demo img { width: 25mm; height: 25mm; }
+.compact .separated { margin-top: 3mm; }

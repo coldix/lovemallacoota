@@ -34,6 +34,7 @@ export function sitemapEntries(today) {
     { path: "/archive.html", changefreq: "weekly", priority: "0.8", lastmod: archive.updatedAt },
     { path: "/mouth.html", changefreq: "monthly", priority: "0.7", lastmod: archive.updatedAt },
     { path: "/emergency.html", changefreq: "monthly", priority: "0.7" },
+    { path: "/business.html", changefreq: "monthly", priority: "0.6" },
     { path: "/add-listing.html", changefreq: "yearly", priority: "0.6" },
     { path: "/directory-changes.html", changefreq: "weekly", priority: "0.5" },
     { path: "/claim.html", changefreq: "yearly", priority: "0.5" },

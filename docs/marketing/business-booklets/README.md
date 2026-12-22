@@ -12,6 +12,10 @@ No third booklet yet. A separate community group/event handout could make sense 
 
 Each booklet has four A5 panels, laid out in the same imposed order as the named markets v2 stallholder reference. The front introduces the offer, the inside explains it, and the back provides contact details. Each A5 panel has exactly one QR code, with ample separation and a printed URL or destination label. General: directory, add, care plans, claim. Accommodation: home, add, GIRL demo, care plans; claim remains a printed link. Use the existing Love Mallacoota emblem and inlet-inspired colours on white to save ink and make the type easy to read. The accommodation interior uses the existing GIRL emblem.
 
+## Public page and promotion
+
+The two print PDFs are published at [For local businesses](https://lovemallacoota.au/business.html), with the same offer in searchable HTML. The page is linked from the directory and footer and listed in the sitemap and llms.txt. The build copies the two PDFs verbatim using the explicit allowlist in `tools/public-files.mjs`; do not publish the outreach draft or source files. A direct business outreach campaign is planned for February 2027, not December 2026. No emails or announcements are sent by this build.
+
 ## Print and fold on the Epson ET-8550
 
 Each PDF is **two A4 landscape spreads, 297 x 210 mm**, already imposed:

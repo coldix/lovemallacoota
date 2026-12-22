@@ -1,0 +1,118 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHero from "../components/PageHero.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import { CARDS } from "../lib/social.mjs";
+
+const service = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Love Mallacoota business listings, website design and direct booking websites",
+  url: "https://lovemallacoota.au/business.html",
+  serviceType: ["Local business directory", "Website design", "Accommodation booking websites"],
+  provider: { "@type": "Person", name: "Colin Dixon", url: "https://lovemallacoota.au/" },
+  areaServed: { "@type": "Place", name: "Mallacoota, Victoria, Australia" },
+  description: "Free local business listings and website reviews, with no-obligation sample websites and an agreed trial before paying the development fee.",
+};
+---
+<BaseLayout
+  title="Mallacoota Business Websites, Bookings & Free Listings"
+  description="Free listings and website reviews for Mallacoota businesses. Try a website with no upfront development fee, or take direct bookings with a live calendar."
+  canonicalPath="/business.html"
+  socialImage={CARDS.services}
+  showSurvey={false}
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(service)} />
+  <PageHero
+    prefix="Helping Mallacoota businesses"
+    accent="get found"
+    lede="Free directory listings, local website design and direct booking websites for accommodation. Work with Colin Dixon, right here in Mallacoota."
+  />
+  <main>
+    <Breadcrumbs trail={[{ name: "Directory", path: "/directory.html" }, { name: "For local businesses", path: "/business.html" }]} />
+    <section class="glass-card sheen content-block">
+      <h2 class="section-title">Get listed for free</h2>
+      <p>The <a href="/directory.html">Love Mallacoota directory</a> helps residents and visitors find cafés, restaurants, shops, services, tradies and places to stay.</p>
+      <div class="offer-grid">
+        <div>
+          <h3>Basic listing (free)</h3>
+          <p>Public business details, such as your name, address, phone, opening hours and website.</p>
+        </div>
+        <div>
+          <h3>Photo listing (free)</h3>
+          <p>Add a photo and useful details such as menus, products, services, prices or accommodation information. You can submit one photo online; contact me about extra photos.</p>
+        </div>
+        <div>
+          <h3>Premium listing</h3>
+          <p>Tell me what you want. We can discuss tailored features, including direct bookings, and agree any cost first.</p>
+        </div>
+      </div>
+      <p class="offer-actions">
+        <a class="btn btn-primary" href="/add-listing.html">Add your listing for free</a>
+        <a class="btn btn-ghost" href="/claim.html">Claim your listing</a>
+      </p>
+      <p>Links to your website help people find you. A link back to Love Mallacoota is welcome, but is not a requirement.</p>
+    </section>
+    <section class="glass-card sheen content-block">
+      <h2 class="section-title">Try first. Pay if it works.</h2>
+      <p>I'll review your website for free and build a no-obligation sample rebuild, or a new basic website if you don't have one.</p>
+      <ol>
+        <li>We agree the development price, trial period and what you want the website to achieve before going live.</li>
+        <li>Run the new website with <strong>no upfront development fee</strong>. I'll provide monthly traffic reports.</li>
+        <li>Tell me whether it's helping. If not, give me a chance to improve it.</li>
+        <li>If you're happy, pay the agreed development fee. If not, pay nothing for development.</li>
+      </ol>
+      <p>I'm committed to making this venture work. For suitable websites I recommend Essential Site Care at <strong>$39 per month or $390 per year</strong>. Any third-party costs, such as your domain registration, and any care plan are agreed separately before you commit.</p>
+      <p><a href="https://domains.oze.au/websites.html">Website and care plan details at Oze Domains</a></p>
+      <p><a class="btn btn-primary" href="/takedown.html">Request a free online presence check</a></p>
+    </section>
+    <section class="glass-card sheen content-block">
+      <h2 class="section-title">Direct bookings for Mallacoota accommodation</h2>
+      <p>Whether you run a motel, cabins, a holiday house or a single Airbnb, your own website can take direct bookings linked to a live availability calendar.</p>
+      <p>See the demonstration at <a href="https://girl.oze.au/">Gabo Island Resort Lodge (GIRL)</a>. It is a fictional resort showcasing the booking system, which can be scaled down to a single property.</p>
+      <p>Direct bookings can avoid online travel agency commissions on those bookings. You can still use the other booking platforms if you wish. Other costs may apply.</p>
+      <p><a class="btn btn-ghost" href="https://girl.oze.au/">Explore the booking demo</a></p>
+    </section>
+    <section class="glass-card sheen content-block">
+      <h2 class="section-title">Local reach</h2>
+      <p><a href="https://www.facebook.com/groups/mallacootanow">Mallacoota Now</a> is a popular Facebook group for residents and visitors. From 01/01/2026 to 19/12/2026, its daily viewer counts totalled 2.75 million (including repeat viewers, not unique people).</p>
+      <p>My <a href="https://www.youtube.com/@mallacoota2020">@mallacoota2020</a> channel and photo and video library show Mallacoota and the surrounding region to people planning a visit.</p>
+    </section>
+    <section class="glass-card sheen content-block">
+      <h2 class="section-title">Download the booklets</h2>
+      <div class="offer-grid">
+        <div>
+          <h3>Local businesses</h3>
+          <p>For food, retail, services and trades.</p>
+          <a class="btn btn-ghost" href="/pdf/love-mallacoota-general-A4.pdf">Business booklet (PDF)</a>
+        </div>
+        <div>
+          <h3>Accommodation</h3>
+          <p>For motels, cabins, holiday houses and single Airbnbs.</p>
+          <a class="btn btn-ghost" href="/pdf/love-mallacoota-accommodation-A4.pdf">Accommodation booklet (PDF)</a>
+        </div>
+      </div>
+      <p>Print either booklet on A4 landscape, actual size, double-sided, flipping on the short edge, then fold in half.</p>
+    </section>
+    <section class="glass-card sheen content-block">
+      <h2 class="section-title">Have a chat with Colin</h2>
+      <p>Call or text <a href="tel:+61419415000">0419 415 000</a>, or email <a href="mailto:coota@lovemallacoota.au">coota@lovemallacoota.au</a>. No obligation.</p>
+    </section>
+  </main>
+</BaseLayout>
+<style>
+  .offer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: 1rem 1.5rem;
+    margin-block: 1.25rem;
+  }
+  .offer-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    margin-block: 1.25rem;
+  }
+  ol { padding-inline-start: 1.5rem; }
+  li { margin-block: .5rem; }
+</style>

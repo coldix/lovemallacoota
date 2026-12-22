@@ -306,6 +306,7 @@ the method is ever needed again: `git log --all -- tools/import-nas-images.mjs`.
 - [`docs/GOVERNMENT.md`](docs/GOVERNMENT.md) - Official listings and where their data comes from.
 - [`docs/coordinates-wanted.md`](docs/coordinates-wanted.md) - Listings whose map pin is missing or unverified, and how to send one.
 - [`docs/DIRECTORY-SUBMISSIONS.md`](docs/DIRECTORY-SUBMISSIONS.md) - How a business adds and maintains its own listing, and how verification dates are kept.
+- [`docs/marketing/business-booklets/README.md`](docs/marketing/business-booklets/README.md) - The general and accommodation booklets, and the public page at /business.html.
 - [`docs/INCORPORATED-ASSOCIATIONS.md`](docs/INCORPORATED-ASSOCIATIONS.md) - The Consumer Affairs Victoria register seed behind a third of the directory.
 - [`docs/ASSOCIATION-RESEARCH.md`](docs/ASSOCIATION-RESEARCH.md) - Research notes behind those listings. Contact details are never invented.
 - [`docs/archive/MISSION-COMMUNITY-DIRECTORY.md`](docs/archive/MISSION-COMMUNITY-DIRECTORY.md) - The brief for building out the directory.

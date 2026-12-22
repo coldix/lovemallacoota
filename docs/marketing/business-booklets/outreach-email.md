@@ -16,7 +16,13 @@ There are three options:
 
 If you're not listed, you can [add your business](https://lovemallacoota.au/add-listing.html) for free. If you're already there, [claim your listing](https://lovemallacoota.au/claim.html) and check the details. If you'd rather I help, just reply to this email.
 
-I'm also offering a free website review. I can put together a no-obligation sample rebuild of your basic site, or a new basic website if you don't have one. We'll agree pricing with you before the site goes live.
+Links from Love Mallacoota to your website help people discover your business. I'd love a link back from your website, but it is entirely voluntary.
+
+I'm also offering a free website review and a no-obligation sample rebuild, or a new basic site if you don't have one. I'm committed to making this venture work. We can agree a price and trial period, then run your new site with no upfront development fee.
+
+I'll send monthly traffic reports. Tell me if it's helping. If not, give me a chance to improve it. If you're happy, pay the agreed development fee. If not, pay nothing for website development.
+
+For suitable sites, I recommend Essential Site Care at $39 per month or $390 per year. We'll agree the right care plan and any separate third-party costs, such as domain registration, before you commit. Learn more at [domains.oze.au](https://domains.oze.au/websites.html).
 
 [For accommodation owners, include this paragraph: I also build direct online booking systems with a live calendar, even for a single Airbnb or holiday house. Have a look at my fictional resort demonstration at https://girl.oze.au/ to see what's possible. The idea is to help you take more direct bookings and avoid the platform commission on those bookings.]
 

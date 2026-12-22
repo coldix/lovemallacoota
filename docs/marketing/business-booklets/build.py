@@ -16,10 +16,12 @@ URLS = {
     "add": "https://lovemallacoota.au/add-listing.html",
     "claim": "https://lovemallacoota.au/claim.html",
     "girl": "https://girl.oze.au/",
+    "care": "https://domains.oze.au/websites.html",
 }
 JOBS = {
-    "general": [["directory", "add", "claim"], []],
-    "accommodation": [["home", "girl"], []],
+    # Each pair is in physical left-to-right order: [back, front], [2, 3].
+    "general": [["claim", "directory"], ["add", "care"]],
+    "accommodation": [["care", "home"], ["add", "girl"]],
 }
 
 
@@ -56,6 +58,11 @@ def check(path, expected_qrs):
         found = sorted(b.text for b in zxingcpp.read_barcodes(image))
         expected = sorted(URLS[k] for k in expected_qrs[i])
         assert found == expected, (path.name, i, found, expected)
+        # A phone should only see one code on each folded A5 panel.
+        for j, key in enumerate(expected_qrs[i]):
+            half = image.crop((j * image.width // 2, 0, (j + 1) * image.width // 2, image.height))
+            decoded = [b.text for b in zxingcpp.read_barcodes(half)]
+            assert decoded == [URLS[key]], (path.name, i, j, decoded, key)
         tp = page.get_textpage()
         boxes = [tp.get_charbox(k) for k in range(tp.count_chars())
                  if tp.get_text_range(k, 1).strip()]

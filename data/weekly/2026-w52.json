@@ -1,11 +1,11 @@
 {
   "week": "2026-w52",
-  "generatedAt": "2026-12-22T12:34:41.257Z",
+  "generatedAt": "2026-12-23T12:10:39.781Z",
   "weather": {
     "source": "Open-Meteo",
     "sourceUrl": "https://open-meteo.com/",
     "licence": "CC BY 4.0",
-    "fetchedAt": "2026-12-22T12:34:40.070Z",
+    "fetchedAt": "2026-12-23T12:10:38.621Z",
     "days": [
       {
         "date": "2026-12-21",
@@ -25,43 +25,43 @@
       },
       {
         "date": "2026-12-23",
-        "code": 95,
-        "summary": "Thunderstorms",
-        "maxC": 34.5,
+        "code": 81,
+        "summary": "Showers",
+        "maxC": 34.6,
         "minC": 14.8,
-        "rainMm": 21.1
+        "rainMm": 17.5
       },
       {
         "date": "2026-12-24",
         "code": 95,
         "summary": "Thunderstorms",
-        "maxC": 16.4,
-        "minC": 12.9,
-        "rainMm": 27.4
+        "maxC": 16.6,
+        "minC": 11.9,
+        "rainMm": 33
       },
       {
         "date": "2026-12-25",
-        "code": 81,
-        "summary": "Showers",
-        "maxC": 18.5,
-        "minC": 14.4,
-        "rainMm": 34.5
+        "code": 61,
+        "summary": "Light rain",
+        "maxC": 18.8,
+        "minC": 15.1,
+        "rainMm": 3.7
       },
       {
         "date": "2026-12-26",
-        "code": 81,
-        "summary": "Showers",
-        "maxC": 22.7,
-        "minC": 15.5,
-        "rainMm": 32.8
+        "code": 96,
+        "summary": "Thunderstorms with hail",
+        "maxC": 21.5,
+        "minC": 15.2,
+        "rainMm": 68.7
       },
       {
         "date": "2026-12-27",
-        "code": 95,
-        "summary": "Thunderstorms",
-        "maxC": 24.1,
-        "minC": 15.5,
-        "rainMm": 15
+        "code": 55,
+        "summary": "Heavy drizzle",
+        "maxC": 24.2,
+        "minC": 16.3,
+        "rainMm": 8.1
       }
     ]
   },
@@ -72,7 +72,7 @@
     "station": "model point near -37.54, 149.79",
     "datum": "mean sea level",
     "modelled": true,
-    "fetchedAt": "2026-12-22T12:34:40.458Z",
+    "fetchedAt": "2026-12-23T12:10:39.023Z",
     "extremes": [
       {
         "time": "2026-12-21T06:00",
@@ -942,14 +942,14 @@
     {
       "date": "Mon 21 Dec",
       "time": "10:00 am",
-      "title": "Toddler Music and Movement (Reclink)",
-      "location": ""
+      "title": "Pickleball",
+      "location": "Mallacoota Tennis Club"
     },
     {
       "date": "Mon 21 Dec",
       "time": "10:00 am",
-      "title": "Pickleball",
-      "location": "Mallacoota Tennis Club"
+      "title": "Toddler Music and Movement (Reclink)",
+      "location": ""
     },
     {
       "date": "Tue 22 Dec",
@@ -960,8 +960,8 @@
     {
       "date": "Tue 22 Dec",
       "time": "10:00 am",
-      "title": "Strength and Balance (a bit more support)",
-      "location": ""
+      "title": "Library - Rhyme time",
+      "location": "Mallacoota Service Centre and Library"
     },
     {
       "date": "Wed 23 Dec",
@@ -978,26 +978,26 @@
     {
       "date": "Thu 24 Dec",
       "time": "9:30 am",
-      "title": "Bushcare Weeding Group",
-      "location": ""
-    },
-    {
-      "date": "Thu 24 Dec",
-      "time": "9:30 am",
       "title": "Wilderness Collective (CCR)",
       "location": "The Oval"
     },
     {
-      "date": "Fri 25 Dec",
+      "date": "Thu 24 Dec",
       "time": "9:30 am",
-      "title": "Playgroup",
-      "location": "Mallacoota Preschool and Toy Library"
+      "title": "Bushcare Weeding Group",
+      "location": ""
     },
     {
       "date": "Fri 25 Dec",
       "time": "9:30 am",
       "title": "Croquet (Reclink)",
       "location": "Mallacoota Golf and Country Club"
+    },
+    {
+      "date": "Fri 25 Dec",
+      "time": "9:30 am",
+      "title": "Playgroup",
+      "location": "Mallacoota Preschool and Toy Library"
     },
     {
       "date": "Sat 26 Dec",

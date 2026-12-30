@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Build the two imposed A4 PDFs and verify every spread. AI: Codex."""
+"""Build the two imposed A4 PDFs and verify every spread. AI: Codex.
+
+Version 1.1.0, 30/12/2026 11:17 AEDT. AI: Claude Opus 5.6, high effort: the accommodation
+front cover QR opens the Stay list, and PDFs carry the version.
+"""
 import tempfile
 from pathlib import Path
 
@@ -11,7 +15,7 @@ from weasyprint import HTML
 HERE = Path(__file__).resolve().parent
 MM = 72 / 25.4
 URLS = {
-    "home": "https://lovemallacoota.au/",
+    "stay": "https://lovemallacoota.au/accom.html",
     "directory": "https://lovemallacoota.au/directory.html",
     "add": "https://lovemallacoota.au/add-listing.html",
     "claim": "https://lovemallacoota.au/claim.html",
@@ -21,7 +25,7 @@ URLS = {
 JOBS = {
     # Each pair is in physical left-to-right order: [back, front], [2, 3].
     "general": [["claim", "directory"], ["add", "care"]],
-    "accommodation": [["care", "home"], ["add", "girl"]],
+    "accommodation": [["care", "stay"], ["add", "girl"]],
 }
 
 

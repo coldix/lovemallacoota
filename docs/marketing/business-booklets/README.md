@@ -1,6 +1,9 @@
 # Love Mallacoota business booklets
 
-AI: Codex | 22/12/2026
+Version 1.1.0, 30/12/2026 11:17 AEDT. AI: Claude Opus 5.6, high effort. First version: Codex, 22/12/2026.
+
+Change log:
+- v1.1.0, 30/12/2026 11:17 AEDT: reviewed with the markets stall pieces as one set, at Colin's request. The $39 plan is now called Self-Edit, the name on the Oze Domains page ("Essential Site Care" isn't on it). Plainer Facebook figures. The accommodation front QR opens the Stay list instead of the home page. The care plan address matches its QR code. One voice ("tell me"), and business.html added to both back pages.
 
 ## Plan and audience
 
@@ -10,7 +13,7 @@ Two single-sheet folded handouts for Colin's local business outreach:
 
 No third booklet yet. A separate community group/event handout could make sense when that audience has its own brief; it doesn't need the business sales pitch.
 
-Each booklet has four A5 panels, laid out in the same imposed order as the named markets v2 stallholder reference. The front introduces the offer, the inside explains it, and the back provides contact details. Each A5 panel has exactly one QR code, with ample separation and a printed URL or destination label. General: directory, add, care plans, claim. Accommodation: home, add, GIRL demo, care plans; claim remains a printed link. Use the existing Love Mallacoota emblem and inlet-inspired colours on white to save ink and make the type easy to read. The accommodation interior uses the existing GIRL emblem.
+Each booklet has four A5 panels, laid out in the same imposed order as the named markets v2 stallholder reference. The front introduces the offer, the inside explains it, and the back provides contact details. Each A5 panel has exactly one QR code, with ample separation and a printed URL or destination label. General: directory, add, care plans, claim. Accommodation: Stay list, add, GIRL demo, care plans; claim remains a printed link. Use the existing Love Mallacoota emblem and inlet-inspired colours on white to save ink and make the type easy to read. The accommodation interior uses the existing GIRL emblem.
 
 ## Public page and promotion
 
@@ -54,7 +57,7 @@ Linux: install the WeasyPrint system dependencies (Pango, fontconfig and fonts) 
 - Contact: `docs/outreach/promotional-material.md` and `data/directory/colin-dixon.json`.
 - Listings: `docs/DIRECTORY.md`, `docs/DIRECTORY-SUBMISSIONS.md` and the current add form support free listing, claiming and one self-service photo. Photo listing and premium are outreach offers, not new self-service tiers implemented by these files. Talk to Colin about additional photos, prices and details. Basic and photo listings remain free; any premium cost is agreed first.
 - Reach: Colin supplied the 22/12/2026 Facebook Group Insights export. The 353 rows in Daily Numbers dated 01/01/2026 to 19/12/2026 sum to 2,751,093 in the Viewed column. This is a cumulative daily count, not unique individuals. Members--City lists Melbourne at 2,855. Neither figure establishes a comparative tourist audience ranking. The source spreadsheet contains member and post information and is not committed. The booklets use the aggregate figures, not an unverified superlative. `data/social-links.json` and `src/components/SiteFooter.astro` confirm MallacootaNow and @mallacoota2020.
-- Website review is free. The revised offer provides a no-obligation sample rebuild or basic new site, with price and trial period agreed before going live, no upfront development fee, monthly traffic reports, an opportunity to improve the site, and no development fee if the customer is still dissatisfied. The agreed fee is payable if the customer is satisfied. Third-party costs and suitable care plans are agreed separately; Essential Site Care ($39/month or $390/year for suitable sites) is recommended, not required. Oze Domains' [website and care page](https://domains.oze.au/websites.html) confirms those prices; the QR links directly to that page. A reciprocal link is welcome but not required. Colin also confirmed the one-photo online limit and evidence-based reach wording.
+- Website review is free. The revised offer provides a no-obligation sample rebuild or basic new site, with price and trial period agreed before going live, no upfront development fee, monthly traffic reports, an opportunity to improve the site, and no development fee if the customer is still dissatisfied. The agreed fee is payable if the customer is satisfied. Third-party costs and suitable care plans are agreed separately. The booklets say care plans start at $39/month or $390/year with Self-Edit; a plan is not required. Oze Domains' [website and care page](https://domains.oze.au/websites.html) showed that plan name and those prices on 30/12/2026 (page v2.12.1); the QR links directly to that page. A reciprocal link is welcome but not required. Colin also confirmed the one-photo online limit and evidence-based reach wording.
 - The GIRL demo is fictional, not a real resort. Booking functionality and scalability are based on Colin's brief; the system itself has not been tested or changed here. Direct bookings avoid the intermediary platform commission on those bookings, not all possible costs. “Trivago tax” is Colin's informal term for OTA commissions, not a literal tax.
 
 ## Build verification

@@ -1,8 +1,9 @@
 # Love Mallacoota business booklets
 
-Version 1.1.0, 30/12/2026 11:17 AEDT. AI: Claude Opus 5.6, high effort. First version: Codex, 22/12/2026.
+Version 1.1.1, 30/12/2026 12:27 AEDT. AI: Claude Opus 5.6, high effort. First version: Codex, 22/12/2026.
 
 Change log:
+- v1.1.1, 30/12/2026 12:27 AEDT: the outreach email draft says Self-Edit too (still a draft, not sent), and the unused `assets/qr-home.svg` is deleted, both on Colin's word. No change to the print files.
 - v1.1.0, 30/12/2026 11:17 AEDT: reviewed with the markets stall pieces as one set, at Colin's request. The $39 plan is now called Self-Edit, the name on the Oze Domains page ("Essential Site Care" isn't on it). Plainer Facebook figures. The accommodation front QR opens the Stay list instead of the home page. The care plan address matches its QR code. One voice ("tell me"), and business.html added to both back pages.
 
 ## Plan and audience

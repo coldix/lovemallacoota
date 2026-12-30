@@ -1,4 +1,4 @@
-/* AI: Codex. A4 landscape, imposed for a single A5 fold.
+/* AI: Codex. Version 1.1.0, 30/12/2026 11:17 AEDT, AI: Claude Opus 5.6, high effort. A4 landscape, imposed for a single A5 fold.
    Based on the markets v2 layout; coastal colours from Love Mallacoota. */
 @page { size: A4 landscape; margin: 0; }
 :root { --ink: #14212e; --teal: #0b5f75; --orange: #ad4c19; --line: #bad4db; }
@@ -44,7 +44,8 @@ a { color: var(--teal); text-decoration: none; }
 .cover h1 { font-size: 29pt; }
 .cover .lead { font-size: 14pt; }
 .cover .url { font-size: 23pt; }
-.cover-scan { display: flex; align-items: center; gap: 4mm; text-align: left; font-size: 11pt; }
+.cover-scan { display: flex; align-items: center; justify-content: center; gap: 4mm; text-align: left; font-size: 14pt; }
+.cover-scan p { white-space: nowrap; }
 .cover-scan img { width: 29mm; height: 29mm; flex: none; }
 .separated { margin-top: 5mm; margin-bottom: 2mm; }
 .separated img { width: 31mm; height: 31mm; }

@@ -1,68 +1,68 @@
 {
   "week": "2026-12",
-  "generatedAt": "2027-01-01T13:32:04.769Z",
+  "generatedAt": "2027-01-02T12:04:36.772Z",
   "start": "2027-01-02",
   "end": "2027-01-08",
   "weather": {
     "source": "Open-Meteo",
     "sourceUrl": "https://open-meteo.com/",
     "licence": "CC BY 4.0",
-    "fetchedAt": "2027-01-01T13:32:04.063Z",
+    "fetchedAt": "2027-01-02T12:04:35.884Z",
     "days": [
       {
         "date": "2027-01-02",
-        "code": 2,
-        "summary": "Partly cloudy",
-        "maxC": 22.4,
-        "minC": 11,
+        "code": 1,
+        "summary": "Mostly clear",
+        "maxC": 24,
+        "minC": 10.6,
         "rainMm": 0
       },
       {
         "date": "2027-01-03",
         "code": 3,
         "summary": "Overcast",
-        "maxC": 21.1,
-        "minC": 14.8,
+        "maxC": 21.5,
+        "minC": 15.6,
         "rainMm": 0
       },
       {
         "date": "2027-01-04",
         "code": 51,
         "summary": "Light drizzle",
-        "maxC": 21.2,
-        "minC": 15.3,
-        "rainMm": 0.1
+        "maxC": 21.1,
+        "minC": 15.1,
+        "rainMm": 0.3
       },
       {
         "date": "2027-01-05",
-        "code": 3,
-        "summary": "Overcast",
-        "maxC": 26,
-        "minC": 14.5,
-        "rainMm": 0
+        "code": 51,
+        "summary": "Light drizzle",
+        "maxC": 25.4,
+        "minC": 14.3,
+        "rainMm": 0.2
       },
       {
         "date": "2027-01-06",
-        "code": 2,
-        "summary": "Partly cloudy",
-        "maxC": 33.7,
-        "minC": 18,
+        "code": 1,
+        "summary": "Mostly clear",
+        "maxC": 34.2,
+        "minC": 16.8,
         "rainMm": 0
       },
       {
         "date": "2027-01-07",
         "code": 3,
         "summary": "Overcast",
-        "maxC": 21.1,
-        "minC": 13.2,
+        "maxC": 21.2,
+        "minC": 14.1,
         "rainMm": 0
       },
       {
         "date": "2027-01-08",
-        "code": 0,
-        "summary": "Clear",
-        "maxC": 26.8,
-        "minC": 13.2,
+        "code": 1,
+        "summary": "Mostly clear",
+        "maxC": 27.2,
+        "minC": 14.1,
         "rainMm": 0
       }
     ]
@@ -74,7 +74,7 @@
     "station": "model point near -37.58, 149.75",
     "datum": "mean sea level",
     "modelled": true,
-    "fetchedAt": "2027-01-01T13:32:04.178Z",
+    "fetchedAt": "2027-01-02T12:04:36.008Z",
     "extremes": [
       {
         "time": "2027-01-02T05:00",
@@ -1009,14 +1009,14 @@
     {
       "date": "Thu 7 Jan",
       "time": "9:30 am",
-      "title": "Bushcare Weeding Group",
-      "location": ""
+      "title": "Wilderness Collective (CCR)",
+      "location": "The Oval"
     },
     {
       "date": "Thu 7 Jan",
       "time": "9:30 am",
-      "title": "Wilderness Collective (CCR)",
-      "location": "The Oval"
+      "title": "Bushcare Weeding Group",
+      "location": ""
     },
     {
       "date": "Fri 8 Jan",

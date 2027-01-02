@@ -1,11 +1,11 @@
 {
   "week": "2026-w53",
-  "generatedAt": "2027-01-01T13:32:04.013Z",
+  "generatedAt": "2027-01-02T12:04:35.821Z",
   "weather": {
     "source": "Open-Meteo",
     "sourceUrl": "https://open-meteo.com/",
     "licence": "CC BY 4.0",
-    "fetchedAt": "2027-01-01T13:32:02.853Z",
+    "fetchedAt": "2027-01-02T12:04:34.590Z",
     "days": [
       {
         "date": "2026-12-28",
@@ -49,18 +49,18 @@
       },
       {
         "date": "2027-01-02",
-        "code": 2,
-        "summary": "Partly cloudy",
-        "maxC": 22.4,
-        "minC": 11,
+        "code": 1,
+        "summary": "Mostly clear",
+        "maxC": 24,
+        "minC": 10.6,
         "rainMm": 0
       },
       {
         "date": "2027-01-03",
         "code": 3,
         "summary": "Overcast",
-        "maxC": 21.1,
-        "minC": 14.8,
+        "maxC": 21.5,
+        "minC": 15.6,
         "rainMm": 0
       }
     ]
@@ -72,7 +72,7 @@
     "station": "model point near -37.58, 149.75",
     "datum": "mean sea level",
     "modelled": true,
-    "fetchedAt": "2027-01-01T13:32:03.317Z",
+    "fetchedAt": "2027-01-02T12:04:35.098Z",
     "extremes": [
       {
         "time": "2026-12-28T01:00",
@@ -965,8 +965,8 @@
     {
       "date": "Tue 29 Dec",
       "time": "10:00 am",
-      "title": "Library - Rhyme time",
-      "location": "Mallacoota Service Centre and Library"
+      "title": "Strength and Balance (a bit more support)",
+      "location": ""
     },
     {
       "date": "Wed 30 Dec",
@@ -1019,14 +1019,14 @@
     {
       "date": "Sun 3 Jan",
       "time": "9:00 am",
-      "title": "Social Tennis",
-      "location": "Mallacoota Tennis Club"
+      "title": "Church Service - St Peters",
+      "location": "St Peters Church"
     },
     {
       "date": "Sun 3 Jan",
       "time": "9:00 am",
-      "title": "Church Service - St Peters",
-      "location": "St Peters Church"
+      "title": "Social Tennis",
+      "location": "Mallacoota Tennis Club"
     }
   ],
   "trail": {
